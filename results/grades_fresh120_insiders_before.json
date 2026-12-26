@@ -1,0 +1,72 @@
+{
+"qst_0082": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0104": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0252": {
+"reason": "Misses specific 30-min/single-tenant criteria; incorrectly implies all Sev2 require full postmortem.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0325": {
+"reason": "Correctly identifies all core items pushed to v1 and kept in MVP.",
+"aligned": "yes",
+"facts": 7,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0367": {
+"reason": "Incorrect update cadence (hourly vs 30min) and missing specific escalation criteria.",
+"aligned": "no",
+"facts": 2,
+"share": 0.118,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0222": {
+"reason": "Incorrect page title; does not match the gold answer's specific Confluence page name.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0386": {
+"reason": "Correctly identifies the PromQL label refactor and the hotfix details.",
+"aligned": "yes",
+"facts": 3,
+"share": 0.429,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0100": {
+"reason": "Incorrect specific parameters (batch size vs tokens) and mentions soft eviction instead of disabling.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0194": {
+"reason": "Correctly identifies stale token-broker mapping, scope filtering, and 403 error cause.",
+"aligned": "yes",
+"facts": 6,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0166": {
+"reason": "Correctly states the target date of end of Q1 2027.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+}
+}

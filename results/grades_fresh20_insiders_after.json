@@ -1,0 +1,72 @@
+{
+"qst_0082": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0222": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0104": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0252": {
+"reason": "Candidate omits the specific 30-minute impact duration rule required by the gold answer.",
+"aligned": "no",
+"facts": 2,
+"share": 0.5,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0325": {
+"reason": "Candidate omits non-email 2FA options pushed to v1, missing a key detail.",
+"aligned": "no",
+"facts": 6,
+"share": 0.857,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0367": {
+"reason": "Candidate contradicts gold on update cadence and credits wording specifics.",
+"aligned": "no",
+"facts": 2,
+"share": 0.118,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0386": {
+"reason": "Candidate correctly identifies the PromQL label change and hotfix details.",
+"aligned": "yes",
+"facts": 3,
+"share": 0.429,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0100": {
+"reason": "Candidate cites incorrect specific values for batching limits compared to gold.",
+"aligned": "no",
+"facts": 2,
+"share": 0.5,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0194": {
+"reason": "Candidate correctly explains the scope filtering and stale table issue.",
+"aligned": "yes",
+"facts": 6,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0166": {
+"reason": "Candidate matches the gold answer's target date and conditions.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+}
+}

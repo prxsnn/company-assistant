@@ -1,0 +1,2937 @@
+[
+{
+"question_id": "qst_0001",
+"kind": "insider",
+"person": "ava_chen"
+},
+{
+"question_id": "qst_0001",
+"kind": "outsider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0002",
+"kind": "insider",
+"person": "neha_kapoor"
+},
+{
+"question_id": "qst_0002",
+"kind": "outsider",
+"person": "isabelle_laurent"
+},
+{
+"question_id": "qst_0003",
+"kind": "insider",
+"person": "julian_moore"
+},
+{
+"question_id": "qst_0003",
+"kind": "outsider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0004",
+"kind": "insider",
+"person": "amina_yusuf"
+},
+{
+"question_id": "qst_0004",
+"kind": "outsider",
+"person": "peter_holtz"
+},
+{
+"question_id": "qst_0005",
+"kind": "insider",
+"person": "monica_patel"
+},
+{
+"question_id": "qst_0005",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0006",
+"kind": "insider",
+"person": "kimberly_park"
+},
+{
+"question_id": "qst_0006",
+"kind": "outsider",
+"person": "wei_chen"
+},
+{
+"question_id": "qst_0007",
+"kind": "outsider",
+"person": "peter_holtz"
+},
+{
+"question_id": "qst_0008",
+"kind": "outsider",
+"person": "quentin_harris"
+},
+{
+"question_id": "qst_0009",
+"kind": "insider",
+"person": "karthik_iyer"
+},
+{
+"question_id": "qst_0009",
+"kind": "outsider",
+"person": "rina_kobayashi"
+},
+{
+"question_id": "qst_0010",
+"kind": "insider",
+"person": "leila_farouk"
+},
+{
+"question_id": "qst_0010",
+"kind": "outsider",
+"person": "bruno_silva"
+},
+{
+"question_id": "qst_0012",
+"kind": "insider",
+"person": "sana_farid"
+},
+{
+"question_id": "qst_0012",
+"kind": "outsider",
+"person": "isabelle_laurent"
+},
+{
+"question_id": "qst_0014",
+"kind": "insider",
+"person": "kimberly_park"
+},
+{
+"question_id": "qst_0014",
+"kind": "outsider",
+"person": "jacob_stein"
+},
+{
+"question_id": "qst_0015",
+"kind": "insider",
+"person": "camila_reyes"
+},
+{
+"question_id": "qst_0015",
+"kind": "outsider",
+"person": "tomas_novak"
+},
+{
+"question_id": "qst_0017",
+"kind": "insider",
+"person": "priya_natarajan"
+},
+{
+"question_id": "qst_0017",
+"kind": "outsider",
+"person": "natalie_chen"
+},
+{
+"question_id": "qst_0018",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0018",
+"kind": "outsider",
+"person": "samantha_roy"
+},
+{
+"question_id": "qst_0020",
+"kind": "insider",
+"person": "marcus_reed"
+},
+{
+"question_id": "qst_0020",
+"kind": "outsider",
+"person": "isabelle_laurent"
+},
+{
+"question_id": "qst_0022",
+"kind": "insider",
+"person": "kevin_osei"
+},
+{
+"question_id": "qst_0022",
+"kind": "outsider",
+"person": "dylan_brooks"
+},
+{
+"question_id": "qst_0024",
+"kind": "insider",
+"person": "brian_murphy"
+},
+{
+"question_id": "qst_0024",
+"kind": "outsider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0025",
+"kind": "insider",
+"person": "priya_shah"
+},
+{
+"question_id": "qst_0025",
+"kind": "outsider",
+"person": "anika_gupta"
+},
+{
+"question_id": "qst_0026",
+"kind": "insider",
+"person": "sean_gallagher"
+},
+{
+"question_id": "qst_0026",
+"kind": "outsider",
+"person": "sahana_iyer"
+},
+{
+"question_id": "qst_0027",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0027",
+"kind": "outsider",
+"person": "miles_thornton"
+},
+{
+"question_id": "qst_0030",
+"kind": "insider",
+"person": "dana_lo"
+},
+{
+"question_id": "qst_0030",
+"kind": "outsider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0031",
+"kind": "insider",
+"person": "maya_srinivasan"
+},
+{
+"question_id": "qst_0031",
+"kind": "outsider",
+"person": "henry_cho"
+},
+{
+"question_id": "qst_0032",
+"kind": "insider",
+"person": "anika_gupta"
+},
+{
+"question_id": "qst_0032",
+"kind": "outsider",
+"person": "soojin_lee"
+},
+{
+"question_id": "qst_0033",
+"kind": "insider",
+"person": "isabelle_laurent"
+},
+{
+"question_id": "qst_0033",
+"kind": "outsider",
+"person": "sonia_bhandari"
+},
+{
+"question_id": "qst_0034",
+"kind": "insider",
+"person": "nina_petrova"
+},
+{
+"question_id": "qst_0034",
+"kind": "outsider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0035",
+"kind": "insider",
+"person": "rafael_mendes"
+},
+{
+"question_id": "qst_0035",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0036",
+"kind": "insider",
+"person": "jasmine_liu"
+},
+{
+"question_id": "qst_0036",
+"kind": "outsider",
+"person": "karthik_iyer"
+},
+{
+"question_id": "qst_0037",
+"kind": "insider",
+"person": "kimberly_park"
+},
+{
+"question_id": "qst_0037",
+"kind": "outsider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0038",
+"kind": "insider",
+"person": "lauren_bishop"
+},
+{
+"question_id": "qst_0038",
+"kind": "outsider",
+"person": "daniela_costa"
+},
+{
+"question_id": "qst_0039",
+"kind": "insider",
+"person": "maya_srinivasan"
+},
+{
+"question_id": "qst_0039",
+"kind": "outsider",
+"person": "noura_el_khoury"
+},
+{
+"question_id": "qst_0041",
+"kind": "insider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0041",
+"kind": "outsider",
+"person": "ravi_menon"
+},
+{
+"question_id": "qst_0042",
+"kind": "insider",
+"person": "fatima_noor"
+},
+{
+"question_id": "qst_0042",
+"kind": "outsider",
+"person": "wei_chen"
+},
+{
+"question_id": "qst_0043",
+"kind": "insider",
+"person": "hannah_schmitt"
+},
+{
+"question_id": "qst_0043",
+"kind": "outsider",
+"person": "henry_cho"
+},
+{
+"question_id": "qst_0044",
+"kind": "insider",
+"person": "lauren_bishop"
+},
+{
+"question_id": "qst_0044",
+"kind": "outsider",
+"person": "ibrahim_khan"
+},
+{
+"question_id": "qst_0045",
+"kind": "insider",
+"person": "benji_okafor"
+},
+{
+"question_id": "qst_0045",
+"kind": "outsider",
+"person": "jorge_ramirez"
+},
+{
+"question_id": "qst_0046",
+"kind": "insider",
+"person": "vivek_kulkarni"
+},
+{
+"question_id": "qst_0046",
+"kind": "outsider",
+"person": "daniela_costa"
+},
+{
+"question_id": "qst_0047",
+"kind": "outsider",
+"person": "kaitlyn_nguyen"
+},
+{
+"question_id": "qst_0048",
+"kind": "insider",
+"person": "chris_osei"
+},
+{
+"question_id": "qst_0048",
+"kind": "outsider",
+"person": "noura_el_khoury"
+},
+{
+"question_id": "qst_0049",
+"kind": "insider",
+"person": "karthik_iyer"
+},
+{
+"question_id": "qst_0049",
+"kind": "outsider",
+"person": "hannah_schmitt"
+},
+{
+"question_id": "qst_0050",
+"kind": "insider",
+"person": "dev_patel"
+},
+{
+"question_id": "qst_0050",
+"kind": "outsider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0052",
+"kind": "insider",
+"person": "nina_petrova"
+},
+{
+"question_id": "qst_0052",
+"kind": "outsider",
+"person": "soojin_lee"
+},
+{
+"question_id": "qst_0054",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0054",
+"kind": "outsider",
+"person": "dana_lo"
+},
+{
+"question_id": "qst_0055",
+"kind": "insider",
+"person": "rishi_malhotra"
+},
+{
+"question_id": "qst_0055",
+"kind": "outsider",
+"person": "miguel_santos"
+},
+{
+"question_id": "qst_0057",
+"kind": "outsider",
+"person": "noura_el_khoury"
+},
+{
+"question_id": "qst_0058",
+"kind": "insider",
+"person": "connor_obrien"
+},
+{
+"question_id": "qst_0058",
+"kind": "outsider",
+"person": "grace_kim"
+},
+{
+"question_id": "qst_0059",
+"kind": "insider",
+"person": "rafael_mendes"
+},
+{
+"question_id": "qst_0059",
+"kind": "outsider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0060",
+"kind": "insider",
+"person": "julian_moore"
+},
+{
+"question_id": "qst_0060",
+"kind": "outsider",
+"person": "rachel_kim"
+},
+{
+"question_id": "qst_0061",
+"kind": "insider",
+"person": "sara_al_masri"
+},
+{
+"question_id": "qst_0061",
+"kind": "outsider",
+"person": "fatima_noor"
+},
+{
+"question_id": "qst_0062",
+"kind": "insider",
+"person": "priya_natarajan"
+},
+{
+"question_id": "qst_0062",
+"kind": "outsider",
+"person": "fiona_mccarthy"
+},
+{
+"question_id": "qst_0063",
+"kind": "insider",
+"person": "dev_patel"
+},
+{
+"question_id": "qst_0063",
+"kind": "outsider",
+"person": "olga_petrov"
+},
+{
+"question_id": "qst_0065",
+"kind": "insider",
+"person": "monica_patel"
+},
+{
+"question_id": "qst_0065",
+"kind": "outsider",
+"person": "bruno_silva"
+},
+{
+"question_id": "qst_0066",
+"kind": "insider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0066",
+"kind": "outsider",
+"person": "diego_santos"
+},
+{
+"question_id": "qst_0067",
+"kind": "insider",
+"person": "sabrina_james"
+},
+{
+"question_id": "qst_0067",
+"kind": "outsider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0068",
+"kind": "insider",
+"person": "sabrina_james"
+},
+{
+"question_id": "qst_0068",
+"kind": "outsider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0069",
+"kind": "insider",
+"person": "ethan_park"
+},
+{
+"question_id": "qst_0069",
+"kind": "outsider",
+"person": "ravi_menon"
+},
+{
+"question_id": "qst_0070",
+"kind": "insider",
+"person": "maya_srinivasan"
+},
+{
+"question_id": "qst_0070",
+"kind": "outsider",
+"person": "kevin_osei"
+},
+{
+"question_id": "qst_0071",
+"kind": "insider",
+"person": "olga_petrov"
+},
+{
+"question_id": "qst_0071",
+"kind": "outsider",
+"person": "diego_fernandez"
+},
+{
+"question_id": "qst_0072",
+"kind": "insider",
+"person": "maya_srinivasan"
+},
+{
+"question_id": "qst_0072",
+"kind": "outsider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0073",
+"kind": "insider",
+"person": "laura_bennett"
+},
+{
+"question_id": "qst_0073",
+"kind": "outsider",
+"person": "kimberly_park"
+},
+{
+"question_id": "qst_0074",
+"kind": "insider",
+"person": "mateo_alvarez"
+},
+{
+"question_id": "qst_0074",
+"kind": "outsider",
+"person": "amina_yusuf"
+},
+{
+"question_id": "qst_0075",
+"kind": "insider",
+"person": "claire_dubois"
+},
+{
+"question_id": "qst_0075",
+"kind": "outsider",
+"person": "dev_patel"
+},
+{
+"question_id": "qst_0077",
+"kind": "insider",
+"person": "chloe_martin"
+},
+{
+"question_id": "qst_0077",
+"kind": "outsider",
+"person": "isabelle_laurent"
+},
+{
+"question_id": "qst_0078",
+"kind": "insider",
+"person": "maya_srinivasan"
+},
+{
+"question_id": "qst_0078",
+"kind": "outsider",
+"person": "nikhil_sharma"
+},
+{
+"question_id": "qst_0079",
+"kind": "insider",
+"person": "kimberly_park"
+},
+{
+"question_id": "qst_0079",
+"kind": "outsider",
+"person": "selene_huang"
+},
+{
+"question_id": "qst_0080",
+"kind": "insider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0080",
+"kind": "outsider",
+"person": "avery_johnson"
+},
+{
+"question_id": "qst_0081",
+"kind": "insider",
+"person": "neha_kapoor"
+},
+{
+"question_id": "qst_0081",
+"kind": "outsider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0084",
+"kind": "insider",
+"person": "mina_haddad"
+},
+{
+"question_id": "qst_0084",
+"kind": "outsider",
+"person": "liam_orourke"
+},
+{
+"question_id": "qst_0085",
+"kind": "outsider",
+"person": "lukas_meyer"
+},
+{
+"question_id": "qst_0087",
+"kind": "insider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0087",
+"kind": "outsider",
+"person": "marcus_reed"
+},
+{
+"question_id": "qst_0089",
+"kind": "insider",
+"person": "robert_king"
+},
+{
+"question_id": "qst_0089",
+"kind": "outsider",
+"person": "ethan_wallace"
+},
+{
+"question_id": "qst_0090",
+"kind": "insider",
+"person": "lukas_meyer"
+},
+{
+"question_id": "qst_0090",
+"kind": "outsider",
+"person": "allison_grant"
+},
+{
+"question_id": "qst_0091",
+"kind": "insider",
+"person": "jasmine_liu"
+},
+{
+"question_id": "qst_0091",
+"kind": "outsider",
+"person": "jonas_weber"
+},
+{
+"question_id": "qst_0093",
+"kind": "insider",
+"person": "tyler_benson"
+},
+{
+"question_id": "qst_0093",
+"kind": "outsider",
+"person": "elena_popov"
+},
+{
+"question_id": "qst_0094",
+"kind": "insider",
+"person": "evelyn_hart"
+},
+{
+"question_id": "qst_0094",
+"kind": "outsider",
+"person": "jada_williams"
+},
+{
+"question_id": "qst_0095",
+"kind": "insider",
+"person": "zachary_hill"
+},
+{
+"question_id": "qst_0095",
+"kind": "outsider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0097",
+"kind": "insider",
+"person": "alicia_perez"
+},
+{
+"question_id": "qst_0097",
+"kind": "outsider",
+"person": "dev_patel"
+},
+{
+"question_id": "qst_0098",
+"kind": "insider",
+"person": "lauren_bishop"
+},
+{
+"question_id": "qst_0098",
+"kind": "outsider",
+"person": "anika_gupta"
+},
+{
+"question_id": "qst_0101",
+"kind": "insider",
+"person": "rachel_kim"
+},
+{
+"question_id": "qst_0101",
+"kind": "outsider",
+"person": "gabe_wilson"
+},
+{
+"question_id": "qst_0103",
+"kind": "insider",
+"person": "tessa_morgan"
+},
+{
+"question_id": "qst_0103",
+"kind": "outsider",
+"person": "emily_stone"
+},
+{
+"question_id": "qst_0104",
+"kind": "insider",
+"person": "jasmine_liu"
+},
+{
+"question_id": "qst_0104",
+"kind": "outsider",
+"person": "nina_petrova"
+},
+{
+"question_id": "qst_0105",
+"kind": "insider",
+"person": "alex_martinez"
+},
+{
+"question_id": "qst_0105",
+"kind": "outsider",
+"person": "marcus_lin"
+},
+{
+"question_id": "qst_0106",
+"kind": "insider",
+"person": "kimberly_park"
+},
+{
+"question_id": "qst_0106",
+"kind": "outsider",
+"person": "rina_kobayashi"
+},
+{
+"question_id": "qst_0107",
+"kind": "insider",
+"person": "tyler_benson"
+},
+{
+"question_id": "qst_0107",
+"kind": "outsider",
+"person": "noah_patel"
+},
+{
+"question_id": "qst_0109",
+"kind": "insider",
+"person": "hannah_schmitt"
+},
+{
+"question_id": "qst_0109",
+"kind": "outsider",
+"person": "jin_woo_park"
+},
+{
+"question_id": "qst_0111",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0111",
+"kind": "outsider",
+"person": "rishi_malhotra"
+},
+{
+"question_id": "qst_0112",
+"kind": "outsider",
+"person": "hanae_suzuki"
+},
+{
+"question_id": "qst_0113",
+"kind": "insider",
+"person": "camila_reyes"
+},
+{
+"question_id": "qst_0113",
+"kind": "outsider",
+"person": "harish_reddy"
+},
+{
+"question_id": "qst_0114",
+"kind": "insider",
+"person": "aditya_rao"
+},
+{
+"question_id": "qst_0114",
+"kind": "outsider",
+"person": "bruno_silva"
+},
+{
+"question_id": "qst_0115",
+"kind": "insider",
+"person": "benji_okafor"
+},
+{
+"question_id": "qst_0115",
+"kind": "outsider",
+"person": "rishi_malhotra"
+},
+{
+"question_id": "qst_0116",
+"kind": "outsider",
+"person": "owen_phillips"
+},
+{
+"question_id": "qst_0119",
+"kind": "insider",
+"person": "michael_grant"
+},
+{
+"question_id": "qst_0119",
+"kind": "outsider",
+"person": "julian_moore"
+},
+{
+"question_id": "qst_0120",
+"kind": "insider",
+"person": "neha_kapoor"
+},
+{
+"question_id": "qst_0120",
+"kind": "outsider",
+"person": "daniel_carter"
+},
+{
+"question_id": "qst_0121",
+"kind": "insider",
+"person": "soojin_lee"
+},
+{
+"question_id": "qst_0121",
+"kind": "outsider",
+"person": "kira_volkov"
+},
+{
+"question_id": "qst_0122",
+"kind": "insider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0122",
+"kind": "outsider",
+"person": "connor_obrien"
+},
+{
+"question_id": "qst_0123",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0123",
+"kind": "outsider",
+"person": "olivia_grant"
+},
+{
+"question_id": "qst_0124",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0124",
+"kind": "outsider",
+"person": "karthik_iyer"
+},
+{
+"question_id": "qst_0125",
+"kind": "insider",
+"person": "dana_lo"
+},
+{
+"question_id": "qst_0125",
+"kind": "outsider",
+"person": "grace_oconnor"
+},
+{
+"question_id": "qst_0126",
+"kind": "insider",
+"person": "dev_patel"
+},
+{
+"question_id": "qst_0126",
+"kind": "outsider",
+"person": "hannah_rivera"
+},
+{
+"question_id": "qst_0127",
+"kind": "insider",
+"person": "nora_ahmed"
+},
+{
+"question_id": "qst_0127",
+"kind": "outsider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0130",
+"kind": "insider",
+"person": "lukas_meyer"
+},
+{
+"question_id": "qst_0130",
+"kind": "outsider",
+"person": "isabella_rossi"
+},
+{
+"question_id": "qst_0131",
+"kind": "insider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0131",
+"kind": "outsider",
+"person": "brian_murphy"
+},
+{
+"question_id": "qst_0134",
+"kind": "outsider",
+"person": "hassan_mirza"
+},
+{
+"question_id": "qst_0135",
+"kind": "insider",
+"person": "chloe_martin"
+},
+{
+"question_id": "qst_0135",
+"kind": "outsider",
+"person": "ethan_wallace"
+},
+{
+"question_id": "qst_0137",
+"kind": "insider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0137",
+"kind": "outsider",
+"person": "isabella_rossi"
+},
+{
+"question_id": "qst_0138",
+"kind": "insider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0138",
+"kind": "outsider",
+"person": "kira_volkov"
+},
+{
+"question_id": "qst_0139",
+"kind": "insider",
+"person": "miguel_santos"
+},
+{
+"question_id": "qst_0139",
+"kind": "outsider",
+"person": "keiko_yamamoto"
+},
+{
+"question_id": "qst_0140",
+"kind": "insider",
+"person": "fiona_mccarthy"
+},
+{
+"question_id": "qst_0140",
+"kind": "outsider",
+"person": "priya_shah"
+},
+{
+"question_id": "qst_0141",
+"kind": "outsider",
+"person": "vikram_singh"
+},
+{
+"question_id": "qst_0142",
+"kind": "insider",
+"person": "diego_fernandez"
+},
+{
+"question_id": "qst_0142",
+"kind": "outsider",
+"person": "robert_king"
+},
+{
+"question_id": "qst_0145",
+"kind": "insider",
+"person": "priya_natarajan"
+},
+{
+"question_id": "qst_0145",
+"kind": "outsider",
+"person": "olga_petrov"
+},
+{
+"question_id": "qst_0146",
+"kind": "insider",
+"person": "robert_king"
+},
+{
+"question_id": "qst_0146",
+"kind": "outsider",
+"person": "isabelle_laurent"
+},
+{
+"question_id": "qst_0147",
+"kind": "insider",
+"person": "priya_natarajan"
+},
+{
+"question_id": "qst_0147",
+"kind": "outsider",
+"person": "diego_fernandez"
+},
+{
+"question_id": "qst_0148",
+"kind": "insider",
+"person": "arjun_desai"
+},
+{
+"question_id": "qst_0148",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0151",
+"kind": "insider",
+"person": "julian_moore"
+},
+{
+"question_id": "qst_0151",
+"kind": "outsider",
+"person": "soojin_lee"
+},
+{
+"question_id": "qst_0154",
+"kind": "insider",
+"person": "emily_stone"
+},
+{
+"question_id": "qst_0154",
+"kind": "outsider",
+"person": "jordan_lee"
+},
+{
+"question_id": "qst_0155",
+"kind": "outsider",
+"person": "olga_petrov"
+},
+{
+"question_id": "qst_0156",
+"kind": "insider",
+"person": "chris_osei"
+},
+{
+"question_id": "qst_0156",
+"kind": "outsider",
+"person": "quentin_harris"
+},
+{
+"question_id": "qst_0158",
+"kind": "insider",
+"person": "harish_reddy"
+},
+{
+"question_id": "qst_0158",
+"kind": "outsider",
+"person": "rachel_kim"
+},
+{
+"question_id": "qst_0160",
+"kind": "insider",
+"person": "matthew_collins"
+},
+{
+"question_id": "qst_0160",
+"kind": "outsider",
+"person": "laura_bennett"
+},
+{
+"question_id": "qst_0161",
+"kind": "insider",
+"person": "daniel_carter"
+},
+{
+"question_id": "qst_0161",
+"kind": "outsider",
+"person": "jasmine_liu"
+},
+{
+"question_id": "qst_0162",
+"kind": "insider",
+"person": "selene_huang"
+},
+{
+"question_id": "qst_0162",
+"kind": "outsider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0163",
+"kind": "insider",
+"person": "natalie_chen"
+},
+{
+"question_id": "qst_0163",
+"kind": "outsider",
+"person": "kevin_osei"
+},
+{
+"question_id": "qst_0164",
+"kind": "insider",
+"person": "mateo_alvarez"
+},
+{
+"question_id": "qst_0164",
+"kind": "outsider",
+"person": "nina_petrova"
+},
+{
+"question_id": "qst_0165",
+"kind": "insider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0165",
+"kind": "outsider",
+"person": "gabe_wilson"
+},
+{
+"question_id": "qst_0166",
+"kind": "insider",
+"person": "jasmine_liu"
+},
+{
+"question_id": "qst_0166",
+"kind": "outsider",
+"person": "claire_dubois"
+},
+{
+"question_id": "qst_0167",
+"kind": "insider",
+"person": "matthew_collins"
+},
+{
+"question_id": "qst_0167",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0168",
+"kind": "insider",
+"person": "naomi_feldman"
+},
+{
+"question_id": "qst_0168",
+"kind": "outsider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0169",
+"kind": "insider",
+"person": "alex_martinez"
+},
+{
+"question_id": "qst_0169",
+"kind": "outsider",
+"person": "rafael_mendes"
+},
+{
+"question_id": "qst_0170",
+"kind": "insider",
+"person": "hannah_schmitt"
+},
+{
+"question_id": "qst_0170",
+"kind": "outsider",
+"person": "sahana_iyer"
+},
+{
+"question_id": "qst_0171",
+"kind": "insider",
+"person": "allison_grant"
+},
+{
+"question_id": "qst_0171",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0175",
+"kind": "insider",
+"person": "kira_thompson"
+},
+{
+"question_id": "qst_0175",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0177",
+"kind": "insider",
+"person": "karthik_iyer"
+},
+{
+"question_id": "qst_0177",
+"kind": "outsider",
+"person": "neha_kapoor"
+},
+{
+"question_id": "qst_0178",
+"kind": "insider",
+"person": "claire_dubois"
+},
+{
+"question_id": "qst_0178",
+"kind": "outsider",
+"person": "miguel_santos"
+},
+{
+"question_id": "qst_0179",
+"kind": "insider",
+"person": "camila_reyes"
+},
+{
+"question_id": "qst_0179",
+"kind": "outsider",
+"person": "chris_osei"
+},
+{
+"question_id": "qst_0180",
+"kind": "insider",
+"person": "maya_srinivasan"
+},
+{
+"question_id": "qst_0180",
+"kind": "outsider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0181",
+"kind": "insider",
+"person": "david_kim"
+},
+{
+"question_id": "qst_0181",
+"kind": "outsider",
+"person": "ethan_wallace"
+},
+{
+"question_id": "qst_0182",
+"kind": "insider",
+"person": "sofia_mendes"
+},
+{
+"question_id": "qst_0182",
+"kind": "outsider",
+"person": "yuki_sato"
+},
+{
+"question_id": "qst_0183",
+"kind": "insider",
+"person": "marcus_lin"
+},
+{
+"question_id": "qst_0183",
+"kind": "outsider",
+"person": "jin_woo_park"
+},
+{
+"question_id": "qst_0184",
+"kind": "insider",
+"person": "rishi_malhotra"
+},
+{
+"question_id": "qst_0184",
+"kind": "outsider",
+"person": "mei_lin"
+},
+{
+"question_id": "qst_0186",
+"kind": "outsider",
+"person": "mateusz_zielinski"
+},
+{
+"question_id": "qst_0187",
+"kind": "insider",
+"person": "hannah_rivera"
+},
+{
+"question_id": "qst_0187",
+"kind": "outsider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0188",
+"kind": "insider",
+"person": "jonas_weber"
+},
+{
+"question_id": "qst_0188",
+"kind": "outsider",
+"person": "victor_alvarez"
+},
+{
+"question_id": "qst_0189",
+"kind": "insider",
+"person": "jonas_weber"
+},
+{
+"question_id": "qst_0189",
+"kind": "outsider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0191",
+"kind": "insider",
+"person": "kevin_osei"
+},
+{
+"question_id": "qst_0191",
+"kind": "outsider",
+"person": "rishi_malhotra"
+},
+{
+"question_id": "qst_0192",
+"kind": "insider",
+"person": "amara_diallo"
+},
+{
+"question_id": "qst_0192",
+"kind": "outsider",
+"person": "avery_johnson"
+},
+{
+"question_id": "qst_0193",
+"kind": "insider",
+"person": "camila_reyes"
+},
+{
+"question_id": "qst_0193",
+"kind": "outsider",
+"person": "kevin_tran"
+},
+{
+"question_id": "qst_0194",
+"kind": "insider",
+"person": "nikhil_sharma"
+},
+{
+"question_id": "qst_0194",
+"kind": "outsider",
+"person": "hannah_schmitt"
+},
+{
+"question_id": "qst_0195",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0195",
+"kind": "outsider",
+"person": "tomas_novak"
+},
+{
+"question_id": "qst_0196",
+"kind": "insider",
+"person": "jordan_lee"
+},
+{
+"question_id": "qst_0196",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0197",
+"kind": "insider",
+"person": "matthew_collins"
+},
+{
+"question_id": "qst_0197",
+"kind": "outsider",
+"person": "kimberly_park"
+},
+{
+"question_id": "qst_0198",
+"kind": "insider",
+"person": "keiko_yamamoto"
+},
+{
+"question_id": "qst_0198",
+"kind": "outsider",
+"person": "rishi_malhotra"
+},
+{
+"question_id": "qst_0199",
+"kind": "outsider",
+"person": "evan_scott"
+},
+{
+"question_id": "qst_0200",
+"kind": "outsider",
+"person": "vanessa_ortiz"
+},
+{
+"question_id": "qst_0202",
+"kind": "insider",
+"person": "evan_scott"
+},
+{
+"question_id": "qst_0202",
+"kind": "outsider",
+"person": "marcus_reed"
+},
+{
+"question_id": "qst_0204",
+"kind": "insider",
+"person": "jorge_ramirez"
+},
+{
+"question_id": "qst_0204",
+"kind": "outsider",
+"person": "sergio_alvarez"
+},
+{
+"question_id": "qst_0206",
+"kind": "insider",
+"person": "lauren_bishop"
+},
+{
+"question_id": "qst_0206",
+"kind": "outsider",
+"person": "fatima_noor"
+},
+{
+"question_id": "qst_0207",
+"kind": "insider",
+"person": "aisha_rahman"
+},
+{
+"question_id": "qst_0207",
+"kind": "outsider",
+"person": "grace_oconnor"
+},
+{
+"question_id": "qst_0208",
+"kind": "insider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0208",
+"kind": "outsider",
+"person": "aisha_bello"
+},
+{
+"question_id": "qst_0209",
+"kind": "insider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0209",
+"kind": "outsider",
+"person": "marcus_reed"
+},
+{
+"question_id": "qst_0211",
+"kind": "insider",
+"person": "claire_dubois"
+},
+{
+"question_id": "qst_0211",
+"kind": "outsider",
+"person": "emily_stone"
+},
+{
+"question_id": "qst_0212",
+"kind": "insider",
+"person": "kimberly_park"
+},
+{
+"question_id": "qst_0212",
+"kind": "outsider",
+"person": "hanae_suzuki"
+},
+{
+"question_id": "qst_0213",
+"kind": "insider",
+"person": "ava_chen"
+},
+{
+"question_id": "qst_0213",
+"kind": "outsider",
+"person": "noah_patel"
+},
+{
+"question_id": "qst_0214",
+"kind": "insider",
+"person": "nikhil_sharma"
+},
+{
+"question_id": "qst_0214",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0215",
+"kind": "insider",
+"person": "grace_kim"
+},
+{
+"question_id": "qst_0215",
+"kind": "outsider",
+"person": "dev_patel"
+},
+{
+"question_id": "qst_0217",
+"kind": "insider",
+"person": "nadia_rahman"
+},
+{
+"question_id": "qst_0217",
+"kind": "outsider",
+"person": "paula_mendes"
+},
+{
+"question_id": "qst_0218",
+"kind": "insider",
+"person": "paula_mendes"
+},
+{
+"question_id": "qst_0218",
+"kind": "outsider",
+"person": "sofia_mendes"
+},
+{
+"question_id": "qst_0219",
+"kind": "insider",
+"person": "laura_bennett"
+},
+{
+"question_id": "qst_0219",
+"kind": "outsider",
+"person": "hanae_suzuki"
+},
+{
+"question_id": "qst_0225",
+"kind": "outsider",
+"person": "brian_murphy"
+},
+{
+"question_id": "qst_0227",
+"kind": "insider",
+"person": "monica_patel"
+},
+{
+"question_id": "qst_0227",
+"kind": "outsider",
+"person": "svetlana_petrenko"
+},
+{
+"question_id": "qst_0229",
+"kind": "insider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0229",
+"kind": "outsider",
+"person": "emily_stone"
+},
+{
+"question_id": "qst_0230",
+"kind": "insider",
+"person": "ethan_park"
+},
+{
+"question_id": "qst_0230",
+"kind": "outsider",
+"person": "amina_yusuf"
+},
+{
+"question_id": "qst_0231",
+"kind": "insider",
+"person": "hannah_schmitt"
+},
+{
+"question_id": "qst_0231",
+"kind": "outsider",
+"person": "lukas_meyer"
+},
+{
+"question_id": "qst_0232",
+"kind": "insider",
+"person": "marcus_reed"
+},
+{
+"question_id": "qst_0232",
+"kind": "outsider",
+"person": "grace_oconnor"
+},
+{
+"question_id": "qst_0233",
+"kind": "insider",
+"person": "evelyn_hart"
+},
+{
+"question_id": "qst_0233",
+"kind": "outsider",
+"person": "sana_farid"
+},
+{
+"question_id": "qst_0235",
+"kind": "insider",
+"person": "laura_bennett"
+},
+{
+"question_id": "qst_0235",
+"kind": "outsider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0237",
+"kind": "insider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0237",
+"kind": "outsider",
+"person": "hanae_suzuki"
+},
+{
+"question_id": "qst_0238",
+"kind": "insider",
+"person": "ethan_park"
+},
+{
+"question_id": "qst_0238",
+"kind": "outsider",
+"person": "devon_price"
+},
+{
+"question_id": "qst_0239",
+"kind": "insider",
+"person": "soojin_lee"
+},
+{
+"question_id": "qst_0239",
+"kind": "outsider",
+"person": "naomi_feldman"
+},
+{
+"question_id": "qst_0240",
+"kind": "insider",
+"person": "hanae_suzuki"
+},
+{
+"question_id": "qst_0240",
+"kind": "outsider",
+"person": "miguel_santos"
+},
+{
+"question_id": "qst_0241",
+"kind": "insider",
+"person": "leila_farouk"
+},
+{
+"question_id": "qst_0241",
+"kind": "outsider",
+"person": "sofia_mendes"
+},
+{
+"question_id": "qst_0242",
+"kind": "insider",
+"person": "diego_fernandez"
+},
+{
+"question_id": "qst_0242",
+"kind": "outsider",
+"person": "zachary_hill"
+},
+{
+"question_id": "qst_0243",
+"kind": "insider",
+"person": "vanessa_ortiz"
+},
+{
+"question_id": "qst_0243",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0244",
+"kind": "insider",
+"person": "daniel_carter"
+},
+{
+"question_id": "qst_0244",
+"kind": "outsider",
+"person": "lauren_bishop"
+},
+{
+"question_id": "qst_0245",
+"kind": "insider",
+"person": "amina_yusuf"
+},
+{
+"question_id": "qst_0245",
+"kind": "outsider",
+"person": "hannah_rivera"
+},
+{
+"question_id": "qst_0246",
+"kind": "insider",
+"person": "julian_moore"
+},
+{
+"question_id": "qst_0246",
+"kind": "outsider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0247",
+"kind": "insider",
+"person": "vivek_kulkarni"
+},
+{
+"question_id": "qst_0247",
+"kind": "outsider",
+"person": "daniel_carter"
+},
+{
+"question_id": "qst_0248",
+"kind": "insider",
+"person": "sergio_alvarez"
+},
+{
+"question_id": "qst_0248",
+"kind": "outsider",
+"person": "brian_murphy"
+},
+{
+"question_id": "qst_0250",
+"kind": "insider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0250",
+"kind": "outsider",
+"person": "sara_al_masri"
+},
+{
+"question_id": "qst_0251",
+"kind": "insider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0251",
+"kind": "outsider",
+"person": "elliot_price"
+},
+{
+"question_id": "qst_0253",
+"kind": "insider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0253",
+"kind": "outsider",
+"person": "christine_wong"
+},
+{
+"question_id": "qst_0254",
+"kind": "insider",
+"person": "jorge_ramirez"
+},
+{
+"question_id": "qst_0254",
+"kind": "outsider",
+"person": "kevin_osei"
+},
+{
+"question_id": "qst_0255",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0255",
+"kind": "outsider",
+"person": "alicia_perez"
+},
+{
+"question_id": "qst_0256",
+"kind": "insider",
+"person": "rachel_kim"
+},
+{
+"question_id": "qst_0256",
+"kind": "outsider",
+"person": "ethan_wallace"
+},
+{
+"question_id": "qst_0257",
+"kind": "insider",
+"person": "marcus_lin"
+},
+{
+"question_id": "qst_0257",
+"kind": "outsider",
+"person": "jamal_pierce"
+},
+{
+"question_id": "qst_0258",
+"kind": "insider",
+"person": "jamal_pierce"
+},
+{
+"question_id": "qst_0258",
+"kind": "outsider",
+"person": "simran_kaur"
+},
+{
+"question_id": "qst_0260",
+"kind": "insider",
+"person": "aparna_reddy"
+},
+{
+"question_id": "qst_0260",
+"kind": "outsider",
+"person": "rafael_mendes"
+},
+{
+"question_id": "qst_0261",
+"kind": "insider",
+"person": "priyanka_bose"
+},
+{
+"question_id": "qst_0261",
+"kind": "outsider",
+"person": "grace_oconnor"
+},
+{
+"question_id": "qst_0262",
+"kind": "insider",
+"person": "fiona_mccarthy"
+},
+{
+"question_id": "qst_0262",
+"kind": "outsider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0263",
+"kind": "insider",
+"person": "tomas_novak"
+},
+{
+"question_id": "qst_0263",
+"kind": "outsider",
+"person": "soojin_lee"
+},
+{
+"question_id": "qst_0264",
+"kind": "insider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0264",
+"kind": "outsider",
+"person": "allison_grant"
+},
+{
+"question_id": "qst_0265",
+"kind": "insider",
+"person": "chloe_martin"
+},
+{
+"question_id": "qst_0265",
+"kind": "outsider",
+"person": "avery_johnson"
+},
+{
+"question_id": "qst_0266",
+"kind": "insider",
+"person": "sana_farid"
+},
+{
+"question_id": "qst_0266",
+"kind": "outsider",
+"person": "simran_kaur"
+},
+{
+"question_id": "qst_0268",
+"kind": "insider",
+"person": "cole_summers"
+},
+{
+"question_id": "qst_0268",
+"kind": "outsider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0269",
+"kind": "insider",
+"person": "devon_price"
+},
+{
+"question_id": "qst_0269",
+"kind": "outsider",
+"person": "evan_scott"
+},
+{
+"question_id": "qst_0270",
+"kind": "insider",
+"person": "marcus_lin"
+},
+{
+"question_id": "qst_0270",
+"kind": "outsider",
+"person": "priya_shah"
+},
+{
+"question_id": "qst_0271",
+"kind": "insider",
+"person": "sergio_costa"
+},
+{
+"question_id": "qst_0271",
+"kind": "outsider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0274",
+"kind": "insider",
+"person": "camila_reyes"
+},
+{
+"question_id": "qst_0274",
+"kind": "outsider",
+"person": "grace_kim"
+},
+{
+"question_id": "qst_0275",
+"kind": "insider",
+"person": "emily_stone"
+},
+{
+"question_id": "qst_0275",
+"kind": "outsider",
+"person": "zachary_hill"
+},
+{
+"question_id": "qst_0276",
+"kind": "insider",
+"person": "renee_sullivan"
+},
+{
+"question_id": "qst_0276",
+"kind": "outsider",
+"person": "evan_scott"
+},
+{
+"question_id": "qst_0277",
+"kind": "insider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0277",
+"kind": "outsider",
+"person": "kira_volkov"
+},
+{
+"question_id": "qst_0278",
+"kind": "insider",
+"person": "kira_volkov"
+},
+{
+"question_id": "qst_0278",
+"kind": "outsider",
+"person": "hannah_schmitt"
+},
+{
+"question_id": "qst_0280",
+"kind": "insider",
+"person": "ava_chen"
+},
+{
+"question_id": "qst_0280",
+"kind": "outsider",
+"person": "tomas_novak"
+},
+{
+"question_id": "qst_0281",
+"kind": "insider",
+"person": "karthik_iyer"
+},
+{
+"question_id": "qst_0281",
+"kind": "outsider",
+"person": "dana_lo"
+},
+{
+"question_id": "qst_0282",
+"kind": "insider",
+"person": "emily_zhao"
+},
+{
+"question_id": "qst_0282",
+"kind": "outsider",
+"person": "diego_fernandez"
+},
+{
+"question_id": "qst_0283",
+"kind": "outsider",
+"person": "chris_osei"
+},
+{
+"question_id": "qst_0284",
+"kind": "insider",
+"person": "laura_bennett"
+},
+{
+"question_id": "qst_0284",
+"kind": "outsider",
+"person": "noah_patel"
+},
+{
+"question_id": "qst_0285",
+"kind": "insider",
+"person": "wei_chen"
+},
+{
+"question_id": "qst_0285",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0286",
+"kind": "insider",
+"person": "ethan_wallace"
+},
+{
+"question_id": "qst_0286",
+"kind": "outsider",
+"person": "lauren_bishop"
+},
+{
+"question_id": "qst_0287",
+"kind": "insider",
+"person": "simran_kaur"
+},
+{
+"question_id": "qst_0287",
+"kind": "outsider",
+"person": "olivia_grant"
+},
+{
+"question_id": "qst_0288",
+"kind": "insider",
+"person": "priyom_das"
+},
+{
+"question_id": "qst_0288",
+"kind": "outsider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0289",
+"kind": "insider",
+"person": "jordan_lee"
+},
+{
+"question_id": "qst_0289",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0290",
+"kind": "insider",
+"person": "sergio_costa"
+},
+{
+"question_id": "qst_0290",
+"kind": "outsider",
+"person": "rachel_kim"
+},
+{
+"question_id": "qst_0291",
+"kind": "insider",
+"person": "alex_martinez"
+},
+{
+"question_id": "qst_0291",
+"kind": "outsider",
+"person": "owen_phillips"
+},
+{
+"question_id": "qst_0292",
+"kind": "insider",
+"person": "ava_chen"
+},
+{
+"question_id": "qst_0292",
+"kind": "outsider",
+"person": "owen_phillips"
+},
+{
+"question_id": "qst_0293",
+"kind": "insider",
+"person": "samantha_roy"
+},
+{
+"question_id": "qst_0293",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0296",
+"kind": "insider",
+"person": "hyejin_park"
+},
+{
+"question_id": "qst_0296",
+"kind": "outsider",
+"person": "christine_wong"
+},
+{
+"question_id": "qst_0297",
+"kind": "outsider",
+"person": "marcus_reed"
+},
+{
+"question_id": "qst_0298",
+"kind": "insider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0298",
+"kind": "outsider",
+"person": "brian_murphy"
+},
+{
+"question_id": "qst_0299",
+"kind": "insider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0299",
+"kind": "outsider",
+"person": "vivek_kulkarni"
+},
+{
+"question_id": "qst_0300",
+"kind": "insider",
+"person": "evelyn_hart"
+},
+{
+"question_id": "qst_0300",
+"kind": "outsider",
+"person": "claire_dubois"
+},
+{
+"question_id": "qst_0301",
+"kind": "insider",
+"person": "kira_thompson"
+},
+{
+"question_id": "qst_0301",
+"kind": "outsider",
+"person": "isabelle_laurent"
+},
+{
+"question_id": "qst_0302",
+"kind": "insider",
+"person": "mateo_alvarez"
+},
+{
+"question_id": "qst_0302",
+"kind": "outsider",
+"person": "hassan_mirza"
+},
+{
+"question_id": "qst_0303",
+"kind": "insider",
+"person": "vikram_singh"
+},
+{
+"question_id": "qst_0303",
+"kind": "outsider",
+"person": "jorge_ramirez"
+},
+{
+"question_id": "qst_0304",
+"kind": "insider",
+"person": "neha_kapoor"
+},
+{
+"question_id": "qst_0304",
+"kind": "outsider",
+"person": "victor_alvarez"
+},
+{
+"question_id": "qst_0307",
+"kind": "insider",
+"person": "soojin_lee"
+},
+{
+"question_id": "qst_0307",
+"kind": "outsider",
+"person": "kira_volkov"
+},
+{
+"question_id": "qst_0308",
+"kind": "insider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0308",
+"kind": "outsider",
+"person": "maya_srinivasan"
+},
+{
+"question_id": "qst_0310",
+"kind": "insider",
+"person": "lauren_bishop"
+},
+{
+"question_id": "qst_0310",
+"kind": "outsider",
+"person": "daniel_carter"
+},
+{
+"question_id": "qst_0311",
+"kind": "insider",
+"person": "mateo_alvarez"
+},
+{
+"question_id": "qst_0311",
+"kind": "outsider",
+"person": "sara_al_masri"
+},
+{
+"question_id": "qst_0312",
+"kind": "insider",
+"person": "aparna_reddy"
+},
+{
+"question_id": "qst_0312",
+"kind": "outsider",
+"person": "quentin_harris"
+},
+{
+"question_id": "qst_0313",
+"kind": "insider",
+"person": "claire_dubois"
+},
+{
+"question_id": "qst_0313",
+"kind": "outsider",
+"person": "priya_shah"
+},
+{
+"question_id": "qst_0314",
+"kind": "insider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0314",
+"kind": "outsider",
+"person": "aisha_bello"
+},
+{
+"question_id": "qst_0315",
+"kind": "insider",
+"person": "vivek_kulkarni"
+},
+{
+"question_id": "qst_0315",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0316",
+"kind": "insider",
+"person": "neha_kapoor"
+},
+{
+"question_id": "qst_0316",
+"kind": "outsider",
+"person": "daniel_carter"
+},
+{
+"question_id": "qst_0317",
+"kind": "insider",
+"person": "tomas_novak"
+},
+{
+"question_id": "qst_0317",
+"kind": "outsider",
+"person": "priya_shah"
+},
+{
+"question_id": "qst_0318",
+"kind": "insider",
+"person": "robert_king"
+},
+{
+"question_id": "qst_0318",
+"kind": "outsider",
+"person": "fatima_noor"
+},
+{
+"question_id": "qst_0320",
+"kind": "insider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0320",
+"kind": "outsider",
+"person": "monica_patel"
+},
+{
+"question_id": "qst_0321",
+"kind": "insider",
+"person": "rina_kobayashi"
+},
+{
+"question_id": "qst_0321",
+"kind": "outsider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0322",
+"kind": "insider",
+"person": "aisha_rahman"
+},
+{
+"question_id": "qst_0322",
+"kind": "outsider",
+"person": "miguel_santos"
+},
+{
+"question_id": "qst_0323",
+"kind": "insider",
+"person": "camila_reyes"
+},
+{
+"question_id": "qst_0323",
+"kind": "outsider",
+"person": "diego_fernandez"
+},
+{
+"question_id": "qst_0324",
+"kind": "insider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0324",
+"kind": "outsider",
+"person": "emily_stone"
+},
+{
+"question_id": "qst_0326",
+"kind": "insider",
+"person": "robert_king"
+},
+{
+"question_id": "qst_0326",
+"kind": "outsider",
+"person": "hyejin_park"
+},
+{
+"question_id": "qst_0328",
+"kind": "insider",
+"person": "camila_reyes"
+},
+{
+"question_id": "qst_0328",
+"kind": "outsider",
+"person": "harish_reddy"
+},
+{
+"question_id": "qst_0329",
+"kind": "insider",
+"person": "jorge_ramirez"
+},
+{
+"question_id": "qst_0329",
+"kind": "outsider",
+"person": "rina_kobayashi"
+},
+{
+"question_id": "qst_0331",
+"kind": "insider",
+"person": "michael_nguyen"
+},
+{
+"question_id": "qst_0331",
+"kind": "outsider",
+"person": "sofia_mendes"
+},
+{
+"question_id": "qst_0333",
+"kind": "insider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0333",
+"kind": "outsider",
+"person": "renee_sullivan"
+},
+{
+"question_id": "qst_0335",
+"kind": "insider",
+"person": "marissa_cole"
+},
+{
+"question_id": "qst_0335",
+"kind": "outsider",
+"person": "fiona_mccarthy"
+},
+{
+"question_id": "qst_0336",
+"kind": "insider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0336",
+"kind": "outsider",
+"person": "camila_reyes"
+},
+{
+"question_id": "qst_0337",
+"kind": "insider",
+"person": "jada_williams"
+},
+{
+"question_id": "qst_0337",
+"kind": "outsider",
+"person": "sofia_mendes"
+},
+{
+"question_id": "qst_0339",
+"kind": "insider",
+"person": "jordan_lee"
+},
+{
+"question_id": "qst_0339",
+"kind": "outsider",
+"person": "bruno_silva"
+},
+{
+"question_id": "qst_0342",
+"kind": "insider",
+"person": "priya_natarajan"
+},
+{
+"question_id": "qst_0342",
+"kind": "outsider",
+"person": "tyler_benson"
+},
+{
+"question_id": "qst_0345",
+"kind": "insider",
+"person": "sofia_mendes"
+},
+{
+"question_id": "qst_0345",
+"kind": "outsider",
+"person": "emily_stone"
+},
+{
+"question_id": "qst_0346",
+"kind": "outsider",
+"person": "grace_oconnor"
+},
+{
+"question_id": "qst_0350",
+"kind": "insider",
+"person": "logan_wright"
+},
+{
+"question_id": "qst_0350",
+"kind": "outsider",
+"person": "david_kim"
+},
+{
+"question_id": "qst_0354",
+"kind": "insider",
+"person": "ava_chen"
+},
+{
+"question_id": "qst_0354",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0355",
+"kind": "insider",
+"person": "lukas_meyer"
+},
+{
+"question_id": "qst_0355",
+"kind": "outsider",
+"person": "renee_sullivan"
+},
+{
+"question_id": "qst_0359",
+"kind": "insider",
+"person": "priya_natarajan"
+},
+{
+"question_id": "qst_0359",
+"kind": "outsider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0368",
+"kind": "insider",
+"person": "vikram_singh"
+},
+{
+"question_id": "qst_0368",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0372",
+"kind": "insider",
+"person": "sofia_ivanova"
+},
+{
+"question_id": "qst_0372",
+"kind": "outsider",
+"person": "amina_yusuf"
+},
+{
+"question_id": "qst_0380",
+"kind": "insider",
+"person": "kevin_osei"
+},
+{
+"question_id": "qst_0380",
+"kind": "outsider",
+"person": "jorge_ramirez"
+},
+{
+"question_id": "qst_0382",
+"kind": "insider",
+"person": "jacob_stein"
+},
+{
+"question_id": "qst_0382",
+"kind": "outsider",
+"person": "bruno_silva"
+},
+{
+"question_id": "qst_0383",
+"kind": "insider",
+"person": "diego_ramos"
+},
+{
+"question_id": "qst_0383",
+"kind": "outsider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0387",
+"kind": "insider",
+"person": "henry_cho"
+},
+{
+"question_id": "qst_0387",
+"kind": "outsider",
+"person": "emily_stone"
+},
+{
+"question_id": "qst_0388",
+"kind": "insider",
+"person": "tessa_morgan"
+},
+{
+"question_id": "qst_0388",
+"kind": "outsider",
+"person": "bruno_silva"
+},
+{
+"question_id": "qst_0389",
+"kind": "insider",
+"person": "talia_benson"
+},
+{
+"question_id": "qst_0389",
+"kind": "outsider",
+"person": "sofia_mendes"
+},
+{
+"question_id": "qst_0391",
+"kind": "insider",
+"person": "matthew_collins"
+},
+{
+"question_id": "qst_0391",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0392",
+"kind": "insider",
+"person": "connor_obrien"
+},
+{
+"question_id": "qst_0392",
+"kind": "outsider",
+"person": "diego_fernandez"
+},
+{
+"question_id": "qst_0393",
+"kind": "insider",
+"person": "lukas_meyer"
+},
+{
+"question_id": "qst_0393",
+"kind": "outsider",
+"person": "bruno_silva"
+},
+{
+"question_id": "qst_0395",
+"kind": "insider",
+"person": "kenji_nakamura"
+},
+{
+"question_id": "qst_0395",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0396",
+"kind": "insider",
+"person": "lukas_meyer"
+},
+{
+"question_id": "qst_0396",
+"kind": "outsider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0398",
+"kind": "insider",
+"person": "omar_el_sayed"
+},
+{
+"question_id": "qst_0398",
+"kind": "outsider",
+"person": "amina_yusuf"
+},
+{
+"question_id": "qst_0407",
+"kind": "insider",
+"person": "diego_ramos"
+},
+{
+"question_id": "qst_0407",
+"kind": "outsider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0409",
+"kind": "insider",
+"person": "sana_farid"
+},
+{
+"question_id": "qst_0409",
+"kind": "outsider",
+"person": "amina_yusuf"
+},
+{
+"question_id": "qst_0411",
+"kind": "insider",
+"person": "jordan_blake"
+},
+{
+"question_id": "qst_0411",
+"kind": "outsider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0413",
+"kind": "insider",
+"person": "leila_farouk"
+},
+{
+"question_id": "qst_0413",
+"kind": "outsider",
+"person": "natalie_chen"
+},
+{
+"question_id": "qst_0416",
+"kind": "insider",
+"person": "priya_natarajan"
+},
+{
+"question_id": "qst_0416",
+"kind": "outsider",
+"person": "jean_paul_laurent"
+},
+{
+"question_id": "qst_0422",
+"kind": "insider",
+"person": "priya_natarajan"
+},
+{
+"question_id": "qst_0422",
+"kind": "outsider",
+"person": "fatima_noor"
+},
+{
+"question_id": "qst_0427",
+"kind": "insider",
+"person": "vanessa_ortiz"
+},
+{
+"question_id": "qst_0427",
+"kind": "outsider",
+"person": "kira_thompson"
+},
+{
+"question_id": "qst_0428",
+"kind": "insider",
+"person": "neha_kapoor"
+},
+{
+"question_id": "qst_0428",
+"kind": "outsider",
+"person": "sofia_ivanova"
+},
+{
+"question_id": "qst_0429",
+"kind": "insider",
+"person": "robert_king"
+},
+{
+"question_id": "qst_0429",
+"kind": "outsider",
+"person": "rohan_mehta"
+},
+{
+"question_id": "qst_0430",
+"kind": "insider",
+"person": "lauren_bishop"
+},
+{
+"question_id": "qst_0430",
+"kind": "outsider",
+"person": "amara_diallo"
+},
+{
+"question_id": "qst_0434",
+"kind": "insider",
+"person": "jasmine_liu"
+},
+{
+"question_id": "qst_0434",
+"kind": "outsider",
+"person": "devon_price"
+},
+{
+"question_id": "qst_0449",
+"kind": "insider",
+"person": "sonia_bhandari"
+},
+{
+"question_id": "qst_0449",
+"kind": "outsider",
+"person": "daniela_costa"
+},
+{
+"question_id": "qst_0450",
+"kind": "insider",
+"person": "colin_odonnell"
+},
+{
+"question_id": "qst_0450",
+"kind": "outsider",
+"person": "felix_schneider"
+},
+{
+"question_id": "qst_0452",
+"kind": "insider",
+"person": "markus_klein"
+},
+{
+"question_id": "qst_0452",
+"kind": "outsider",
+"person": "matthew_collins"
+},
+{
+"question_id": "qst_0453",
+"kind": "insider",
+"person": "soojin_lee"
+},
+{
+"question_id": "qst_0453",
+"kind": "outsider",
+"person": "jordan_lee"
+},
+{
+"question_id": "qst_0454",
+"kind": "insider",
+"person": "grace_kim"
+},
+{
+"question_id": "qst_0454",
+"kind": "outsider",
+"person": "amina_yusuf"
+},
+{
+"question_id": "qst_0460",
+"kind": "insider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0460",
+"kind": "outsider",
+"person": "ines_carvalho"
+},
+{
+"question_id": "qst_0461",
+"kind": "insider",
+"person": "thomas_baird"
+},
+{
+"question_id": "qst_0461",
+"kind": "outsider",
+"person": "jorge_ramirez"
+},
+{
+"question_id": "qst_0462",
+"kind": "insider",
+"person": "stephanie_nguyen"
+},
+{
+"question_id": "qst_0462",
+"kind": "outsider",
+"person": "ben_carter"
+},
+{
+"question_id": "qst_0467",
+"kind": "insider",
+"person": "benji_okafor"
+},
+{
+"question_id": "qst_0467",
+"kind": "outsider",
+"person": "rishi_malhotra"
+},
+{
+"question_id": "qst_0470",
+"kind": "insider",
+"person": "aly_nguyen"
+},
+{
+"question_id": "qst_0470",
+"kind": "outsider",
+"person": "amina_yusuf"
+}
+]

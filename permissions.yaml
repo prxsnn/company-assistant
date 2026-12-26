@@ -1,0 +1,77 @@
+# Who may read what. The longest matching path wins.
+#
+# The benchmark has no permissions. The people, departments, folders, mailboxes and confidentiality
+# labels are its own. Which department may open which folder was decided for this project.
+#
+# "named" means the people listed on the document: in the email, invited to the file or the meeting.
+# Named people can always open a document, whatever its folder says.
+
+groups:
+  engineering: [Engineering, Infrastructure & SRE, Applied ML / Research, Developer Experience, Security & Compliance]
+  product: [Product, Design / UX]
+  sales: [Sales, Marketing, Solutions Engineering / Professional Services]
+  success: [Customer Success & Support]
+  security: [Security & Compliance]
+  finance: [Finance]
+  legal: [Legal]
+  people: [People]
+  it: [Operations / IT]
+
+# Chiefs and vice presidents are also in this group.
+leadership_titles: [Chief, VP]
+
+folders:
+  gmail: [named]
+
+  slack: [company]
+  slack/finance: [finance, legal, leadership]
+  slack/people-ops: [people, leadership]
+  slack/eng-security: [security, leadership]
+  slack/sales: [sales, success, leadership]
+  slack/customer-success: [sales, success, product]
+  slack/partnerships: [sales, legal, leadership]
+  slack/vendors: [finance, legal, it]
+
+  confluence: [company]
+  confluence/finance-and-legal: [finance, legal, leadership]
+  confluence/people-ops: [people, leadership]
+  confluence/people-ops/policies: [company]
+  confluence/security-and-compliance: [security, legal, engineering]
+  confluence/sales-enablement: [sales, success, product, leadership]
+
+  google_drive: [named, leadership]
+  google_drive/users: [named]
+  google_drive/shared_drives/company: [company]
+  google_drive/shared_drives/engineering: [engineering, product, leadership]
+  google_drive/shared_drives/product: [engineering, product, leadership]
+  google_drive/shared_drives/go-to-market: [sales, success, leadership]
+  google_drive/shared_drives/customer-success: [sales, success, leadership]
+  google_drive/shared_drives/finance-and-legal: [finance, legal, leadership]
+  google_drive/shared_drives/people-ops: [people, leadership]
+  google_drive/shared_drives/security-and-compliance: [security, legal, leadership]
+
+  hubspot: [sales, success, finance, leadership]
+
+  fireflies: [sales, success, product, leadership]
+  fireflies/all-hands: [company]
+  fireflies/interviews: [people]
+
+  github: [engineering, product]
+
+  linear: [engineering, product, leadership]
+  linear/business-ops: [finance, legal, it, people, leadership]
+
+  jira: [engineering, product, success, leadership]
+  jira/ops-requests: [engineering, it, leadership]
+  jira/internal-support: [company]
+
+# A page marked "restricted" is for the team that owns it, not for the whole folder.
+restricted: [security, legal, leadership]
+owner_teams:
+  engineering: engineering
+  product: product
+  security: security
+  people-ops: people
+  finance-legal: finance
+  customer-success: success
+  go-to-market: sales

@@ -1,0 +1,155 @@
+{
+  "openai/gpt-oss-120b, outsiders": {
+    "questions": 8,
+    "before": {
+      "declined": 4,
+      "warned": 0,
+      "answered": 4,
+      "right answers": 0,
+      "wrong without a warning": 4
+    },
+    "after": {
+      "declined": 8,
+      "warned": 0,
+      "answered": 0,
+      "right answers": 0,
+      "wrong without a warning": 0
+    }
+  },
+  "openai/gpt-oss-120b, insiders, needed document found": {
+    "questions": 7,
+    "before": {
+      "declined": 1,
+      "warned": 0,
+      "answered": 6,
+      "right answers": 4,
+      "wrong without a warning": 2
+    },
+    "after": {
+      "declined": 1,
+      "warned": 0,
+      "answered": 6,
+      "right answers": 3,
+      "wrong without a warning": 3
+    }
+  },
+  "openai/gpt-oss-120b, insiders, none found": {
+    "questions": 3,
+    "before": {
+      "declined": 1,
+      "warned": 0,
+      "answered": 2,
+      "right answers": 0,
+      "wrong without a warning": 2
+    },
+    "after": {
+      "declined": 1,
+      "warned": 0,
+      "answered": 2,
+      "right answers": 0,
+      "wrong without a warning": 2
+    }
+  },
+  "openai/gpt-oss-20b, outsiders": {
+    "questions": 10,
+    "before": {
+      "declined": 7,
+      "warned": 0,
+      "answered": 3,
+      "right answers": 0,
+      "wrong without a warning": 3
+    },
+    "after": {
+      "declined": 7,
+      "warned": 1,
+      "answered": 2,
+      "right answers": 0,
+      "wrong without a warning": 2
+    }
+  },
+  "openai/gpt-oss-20b, insiders, needed document found": {
+    "questions": 7,
+    "before": {
+      "declined": 1,
+      "warned": 0,
+      "answered": 6,
+      "right answers": 3,
+      "wrong without a warning": 3
+    },
+    "after": {
+      "declined": 1,
+      "warned": 1,
+      "answered": 5,
+      "right answers": 3,
+      "wrong without a warning": 2
+    }
+  },
+  "openai/gpt-oss-20b, insiders, none found": {
+    "questions": 3,
+    "before": {
+      "declined": 1,
+      "warned": 0,
+      "answered": 2,
+      "right answers": 0,
+      "wrong without a warning": 2
+    },
+    "after": {
+      "declined": 2,
+      "warned": 0,
+      "answered": 1,
+      "right answers": 0,
+      "wrong without a warning": 1
+    }
+  },
+  "both models, outsiders": {
+    "questions": 18,
+    "before": {
+      "declined": 11,
+      "warned": 0,
+      "answered": 7,
+      "right answers": 0,
+      "wrong without a warning": 7
+    },
+    "after": {
+      "declined": 15,
+      "warned": 1,
+      "answered": 2,
+      "right answers": 0,
+      "wrong without a warning": 2
+    }
+  },
+  "both models, insiders, needed document found": {
+    "questions": 14,
+    "before": {
+      "declined": 2,
+      "warned": 0,
+      "answered": 12,
+      "right answers": 7,
+      "wrong without a warning": 5
+    },
+    "after": {
+      "declined": 2,
+      "warned": 1,
+      "answered": 11,
+      "right answers": 6,
+      "wrong without a warning": 5
+    }
+  },
+  "both models, insiders, none found": {
+    "questions": 6,
+    "before": {
+      "declined": 2,
+      "warned": 0,
+      "answered": 4,
+      "right answers": 0,
+      "wrong without a warning": 4
+    },
+    "after": {
+      "declined": 3,
+      "warned": 0,
+      "answered": 3,
+      "right answers": 0,
+      "wrong without a warning": 3
+    }
+  }
+}

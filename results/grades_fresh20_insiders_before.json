@@ -1,0 +1,72 @@
+{
+"qst_0082": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0104": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0252": {
+"reason": "Candidate incorrectly states Sev2 requires full postmortem; gold says only multi-tenant Sev2.",
+"aligned": "no",
+"facts": 2,
+"share": 0.5,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0325": {
+"reason": "Candidate lists different items for MVP and v1 than the gold answer.",
+"aligned": "no",
+"facts": 1,
+"share": 0.143,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0367": {
+"reason": "Candidate misses specific escalation criteria, cadence details, and exact credits wording.",
+"aligned": "no",
+"facts": 3,
+"share": 0.176,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0222": {
+"reason": "Candidate provides incorrect page titles instead of 'Operational Flows and Policy Gallery'.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0386": {
+"reason": "Candidate correctly identifies the PromQL label change and the hotfix details.",
+"aligned": "yes",
+"facts": 3,
+"share": 0.429,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0100": {
+"reason": "Candidate provides incorrect specific parameter values and actions compared to gold.",
+"aligned": "no",
+"facts": 1,
+"share": 0.25,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0194": {
+"reason": "Candidate correctly explains the scope filtering issue and 403 error cause.",
+"aligned": "yes",
+"facts": 5,
+"share": 0.833,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0166": {
+"reason": "Candidate provides the correct target date.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+}
+}

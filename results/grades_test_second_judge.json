@@ -1,0 +1,660 @@
+{
+"qst_0490": {
+"reason": "declined",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "rule"
+},
+"qst_0477": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0070": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0486": {
+"reason": "declined",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "rule"
+},
+"qst_0439": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0214": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0253": {
+"reason": "Matches peak load and response time targets exactly.",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0428": {
+"reason": "Lists incorrect breakpoints not matching gold answer.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0163": {
+"reason": "Correctly states 90% and 70% thresholds.",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0403": {
+"reason": "Correct ID format but wrong cadence and TTL.",
+"aligned": "no",
+"facts": 1,
+"share": 0.143,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0470": {
+"reason": "Includes all proposed strategies correctly.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0126": {
+"reason": "Matches the 15-30 minute timeframe.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0170": {
+"reason": "Matches the <300ms p95 goal.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0273": {
+"reason": "Matches all three launch stage dates.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0037": {
+"reason": "Correctly identifies backpressure, retries, and config change.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0244": {
+"reason": "Attributes cause to tenant binding, not issuer mismatch.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0372": {
+"reason": "Correctly identifies ADR-022, 409 status, and fields.",
+"aligned": "yes",
+"facts": 13,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0443": {
+"reason": "Lists all five specific communication threads.",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0324": {
+"reason": "Candidate contradicts gold on uptime and JIRA ticket details.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0311": {
+"reason": "Candidate matches meeting time and Redwood commitments.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0411": {
+"reason": "Candidate correctly states the 30% target.",
+"aligned": "yes",
+"facts": 1,
+"share": 0.2,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0194": {
+"reason": "Candidate correctly identifies scope issues and stale cache/mapping causes.",
+"aligned": "yes",
+"facts": 6,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0166": {
+"reason": "Candidate matches the procurement target date and conditions.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0461": {
+"reason": "Candidate includes all required schedule and routine details.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0199": {
+"reason": "Candidate correctly identifies cross-tenant cache collision risks.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0325": {
+"reason": "Candidate misses cross-tenant dedupe and non-email 2FA deferrals.",
+"aligned": "no",
+"facts": 5,
+"share": 0.714,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0252": {
+"reason": "Candidate accurately describes DPM criteria and full postmortem triggers.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0100": {
+"reason": "Candidate describes a different fix (prefix cache) than gold (batching).",
+"aligned": "no",
+"facts": 1,
+"share": 0.25,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0386": {
+"reason": "Candidate correctly identifies the PromQL label refactor and hotfix.",
+"aligned": "yes",
+"facts": 3,
+"share": 0.429,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0104": {
+"reason": "Candidate fails to provide the specific 1-hour daily time.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0367": {
+"reason": "Misses specific telemetry thresholds, exact credits wording, and specific decision timeline.",
+"aligned": "no",
+"facts": 4,
+"share": 0.235,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0082": {
+"reason": "Identifies wrong cause (KV cache hit-rate vs route table asymmetry) and wrong date.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0222": {
+"reason": "Invents page titles instead of naming the correct 'Operational Flows and Policy Gallery'.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0295": {
+"reason": "Correctly identifies version v2.4.1 and helm revision 3.",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0058": {
+"reason": "Correctly identifies the 4 million evaluations per minute burst capacity.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0358": {
+"reason": "Misses specific completeness ratio thresholds, specific table names, and named escalation contacts.",
+"aligned": "no",
+"facts": 3,
+"share": 0.15,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0048": {
+"reason": "Correctly lists the initial weights: 50%, 30%, and 20%.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0258": {
+"reason": "Accurately describes the trigger, churn, and disk pressure causes.",
+"aligned": "yes",
+"facts": 6,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0120": {
+"reason": "Correctly lists DPA, sub-processor list, and SOC2 summary pack.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0270": {
+"reason": "Correctly identifies NordBank AB and the date range 2025-02-15 to 2025-05-31.",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0164": {
+"reason": "Lists incorrect escalation triggers (milestones/engagement vs artifact/access/meetings).",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0391": {
+"reason": "Correctly identifies the TTL change, write-stall bug, and specific mitigations.",
+"aligned": "yes",
+"facts": 6,
+"share": 0.6,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0251": {
+"reason": "Candidate contradicts gold on throughput and latency targets.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0111": {
+"reason": "Candidate matches gold precision and latency thresholds.",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0060": {
+"reason": "Candidate correctly identifies root cause and proposed fix.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0366": {
+"reason": "Candidate misses specific checks and mislabels circuit breaker code.",
+"aligned": "no",
+"facts": 1,
+"share": 0.143,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0300": {
+"reason": "Candidate claims data missing; gold provides specific cost.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0135": {
+"reason": "Candidate describes different rollback steps than gold.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0316": {
+"reason": "Candidate misses billing info present in gold.",
+"aligned": "no",
+"facts": 2,
+"share": 0.667,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0027": {
+"reason": "Candidate matches the 4-hour timing.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0425": {
+"reason": "Candidate misses specific integrity values and optionality.",
+"aligned": "no",
+"facts": 3,
+"share": 0.375,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0398": {
+"reason": "Candidate misses specific dates and workaround details.",
+"aligned": "no",
+"facts": 3,
+"share": 0.231,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0288": {
+"reason": "Candidate matches the 10% exception.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0275": {
+"reason": "Candidate contradicts retention periods and grouping method.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0157": {
+"reason": "Candidate matches gold answer exactly.",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0017": {
+"reason": "Candidate matches all percentages and tiers in gold answer.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0040": {
+"reason": "Candidate matches all retention windows and conditions.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0015": {
+"reason": "Missing median latency and specific concern details.",
+"aligned": "no",
+"facts": 2,
+"share": 0.5,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0463": {
+"reason": "Candidate matches the start time.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0310": {
+"reason": "Missing checkpoint meeting dates required by query.",
+"aligned": "no",
+"facts": 1,
+"share": 0.5,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0341": {
+"reason": "Contradicts gold on denial reason (quota vs budget).",
+"aligned": "no",
+"facts": 6,
+"share": 0.6,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0293": {
+"reason": "Contradicts gold on lifetime (30 vs 14 days).",
+"aligned": "no",
+"facts": 1,
+"share": 0.25,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0332": {
+"reason": "Candidate includes all required acceptance criteria and PM asks.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0056": {
+"reason": "Candidate matches the MTU change and suspicion.",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0385": {
+"reason": "Candidate covers cause and key mitigations accurately.",
+"aligned": "yes",
+"facts": 10,
+"share": 0.667,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0094": {
+"reason": "Candidate matches the recommended emergency action.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0210": {
+"reason": "Candidate matches all formulas, thresholds, and action mappings in the gold answer.",
+"aligned": "yes",
+"facts": 8,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0151": {
+"reason": "Candidate correctly identifies the sudoers change, permission denial, and exit code 126.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0259": {
+"reason": "Candidate lists all required top-level files and their conditions accurately.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0333": {
+"reason": "Candidate correctly states latency but fails to provide the upload deadline (Friday).",
+"aligned": "no",
+"facts": 1,
+"share": 0.5,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0498": {
+"reason": "Candidate correctly states the query is not fully answerable from available documents.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0117": {
+"reason": "Candidate claims information is missing, contradicting the gold answer which provides it.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0430": {
+"reason": "Candidate misses key details about Dedicated/Private support and default fallback behavior.",
+"aligned": "no",
+"facts": 3,
+"share": 0.429,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0106": {
+"reason": "Candidate lists the exact three baseline metrics specified in the gold answer.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0278": {
+"reason": "Candidate misses the critical requirement to map data at the invoice_item_id level.",
+"aligned": "no",
+"facts": 2,
+"share": 0.5,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0269": {
+"reason": "Candidate covers most UI requirements including dimensions, actions, and cost estimation.",
+"aligned": "yes",
+"facts": 12,
+"share": 0.8,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0378": {
+"reason": "Candidate provides incorrect cooldown durations and confidence thresholds compared to gold.",
+"aligned": "no",
+"facts": 6,
+"share": 0.462,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0059": {
+"reason": "Candidate provides the exact time window specified in the gold answer.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0186": {
+"reason": "Candidate contradicts gold on storage (SSD vs Redis) and TTL (7d vs 30d).",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0098": {
+"reason": "Candidate matches all core details of the gold answer.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0395": {
+"reason": "Candidate attributes cause to Cloudflare/whitespace, not gzip re-encoding as in gold.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0353": {
+"reason": "Candidate uses wrong baseline keys and min-sample numbers compared to gold.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0172": {
+"reason": "Candidate correctly identifies the header value and mismatch logic.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0339": {
+"reason": "Candidate matches thresholds, windows, and label inclusion details.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0294": {
+"reason": "Candidate lists all required fields and formats correctly.",
+"aligned": "yes",
+"facts": 7,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0127": {
+"reason": "Candidate accurately describes the four-phase rollout plan.",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0006": {
+"reason": "Candidate omits the 5th priority signal (control plane degradation).",
+"aligned": "no",
+"facts": 4,
+"share": 0.667,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0007": {
+"reason": "Candidate provides the correct average scores for both builds.",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0249": {
+"reason": "Candidate describes GKE/kubeadm setup, not the specific EKS checklist in gold.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0462": {
+"reason": "Candidate correctly identifies the firmware version, date, and NFC regression.",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0012": {
+"reason": "Identifies correct switch, firmware version, and proxy-ARP root cause.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0285": {
+"reason": "Misses SLO Sentinel, EWMA, and specific Green/Yellow/Red states.",
+"aligned": "no",
+"facts": 2,
+"share": 0.2,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0239": {
+"reason": "Includes all required compliance items: SOC2, SSO, logs, KMS.",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0073": {
+"reason": "Matches the specific credit memo amount exactly.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+}
+}

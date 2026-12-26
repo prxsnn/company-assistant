@@ -1,0 +1,660 @@
+{
+"qst_0253": {
+"reason": "Matches both load and latency",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0428": {
+"reason": "Incorrect breakpoints",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0163": {
+"reason": "Correct thresholds",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0403": {
+"reason": "Wrong cadence and TTL",
+"aligned": "no",
+"facts": 1,
+"share": 0.143,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0470": {
+"reason": "All three strategies present",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0126": {
+"reason": "Matches time range",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0170": {
+"reason": "Matches latency goal",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0273": {
+"reason": "Dates match",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0037": {
+"reason": "All facts included",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0244": {
+"reason": "Different cause given",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0372": {
+"reason": "Comprehensive contract and enforcement",
+"aligned": "yes",
+"facts": 12,
+"share": 0.923,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0443": {
+"reason": "covers all threads",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0324": {
+"reason": "incorrect numbers",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0311": {
+"reason": "matches both details",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0411": {
+"reason": "correct percentage",
+"aligned": "yes",
+"facts": 1,
+"share": 0.2,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0194": {
+"reason": "matches cause details",
+"aligned": "yes",
+"facts": 5,
+"share": 0.833,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0166": {
+"reason": "matches target date",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0461": {
+"reason": "includes all routine facts",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0199": {
+"reason": "risk description matches",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0325": {
+"reason": "Matches core info, missing cross-tenant dedupe",
+"aligned": "yes",
+"facts": 6,
+"share": 0.857,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0252": {
+"reason": "Accurately restates rule and conditions",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0100": {
+"reason": "Incorrect change details, not matching gold",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0386": {
+"reason": "Matches cause and hotfix, no prohibited info",
+"aligned": "yes",
+"facts": 4,
+"share": 0.571,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0104": {
+"reason": "Does not provide the 1 hour per day info",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0367": {
+"reason": "Partial, missing many specifics and cadence details",
+"aligned": "no",
+"facts": 2,
+"share": 0.118,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0082": {
+"reason": "Incorrect incident cause, unrelated details",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0222": {
+"reason": "Mentions different page, not the exact Confluence title",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0295": {
+"reason": "Matches version and revision",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0058": {
+"reason": "Matches peak burst capacity",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0358": {
+"reason": "Partial, missing many detailed steps and specifics",
+"aligned": "no",
+"facts": 3,
+"share": 0.15,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0048": {
+"reason": "Matches weights correctly",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0258": {
+"reason": "Matches all details",
+"aligned": "yes",
+"facts": 6,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0120": {
+"reason": "All required documents listed",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0270": {
+"reason": "Correct client and dates",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0164": {
+"reason": "Different escalation conditions",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0391": {
+"reason": "Trigger and mitigations match",
+"aligned": "yes",
+"facts": 6,
+"share": 0.6,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0251": {
+"reason": "Incorrect performance targets",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0111": {
+"reason": "Matches precision and latency",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0060": {
+"reason": "Matches cause and fix",
+"aligned": "yes",
+"facts": 2,
+"share": 0.667,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0366": {
+"reason": "Missing initial GPU check",
+"aligned": "no",
+"facts": 4,
+"share": 0.571,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0300": {
+"reason": "Provides unrelated cost info",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0135": {
+"reason": "Different rollback steps",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0316": {
+"reason": "Storage fee billing missing",
+"aligned": "no",
+"facts": 2,
+"share": 0.667,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0490": {
+"reason": "declined",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "rule"
+},
+"qst_0477": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0070": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0486": {
+"reason": "declined",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "rule"
+},
+"qst_0439": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0214": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0027": {
+"reason": "Matches gold",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0425": {
+"reason": "Missing optional and values",
+"aligned": "yes",
+"facts": 3,
+"share": 0.375,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0398": {
+"reason": "Missing specific rollout dates",
+"aligned": "no",
+"facts": 3,
+"share": 0.231,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0288": {
+"reason": "Matches gold",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0275": {
+"reason": "Many details differ",
+"aligned": "no",
+"facts": 2,
+"share": 0.167,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0157": {
+"reason": "Matches gold",
+"aligned": "yes",
+"facts": 1,
+"share": 0.5,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0017": {
+"reason": "Matches gold",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0040": {
+"reason": "Matches gold",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0015": {
+"reason": "Core info present",
+"aligned": "yes",
+"facts": 1,
+"share": 0.25,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0463": {
+"reason": "Matches gold",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0310": {
+"reason": "Missing checkpoint dates",
+"aligned": "no",
+"facts": 1,
+"share": 0.5,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0341": {
+"reason": "Adds incorrect quota cause",
+"aligned": "no",
+"facts": 4,
+"share": 0.4,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0293": {
+"reason": "Lifetime and warning mismatch",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0332": {
+"reason": "Matches all criteria",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0056": {
+"reason": "Correct MTU detail",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0385": {
+"reason": "Comprehensive correct answer",
+"aligned": "yes",
+"facts": 10,
+"share": 0.667,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0094": {
+"reason": "Includes required API call",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0210": {
+"reason": "Exact formula and mapping",
+"aligned": "yes",
+"facts": 8,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0151": {
+"reason": "Accurate sudo change explanation",
+"aligned": "yes",
+"facts": 3,
+"share": 0.75,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0259": {
+"reason": "Lists required top\u2011level files",
+"aligned": "yes",
+"facts": 3,
+"share": 0.75,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0333": {
+"reason": "Missing upload day",
+"aligned": "no",
+"facts": 1,
+"share": 0.5,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0498": {
+"reason": "States answer not fully available",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0117": {
+"reason": "Does not provide rollout info",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0430": {
+"reason": "Missing Private/Dedicated details",
+"aligned": "no",
+"facts": 3,
+"share": 0.429,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0106": {
+"reason": "Matches core metrics",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0278": {
+"reason": "Missing line-level export detail",
+"aligned": "no",
+"facts": 1,
+"share": 0.25,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0269": {
+"reason": "Core requirements present",
+"aligned": "yes",
+"facts": 12,
+"share": 0.8,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0378": {
+"reason": "Cooldown values differ",
+"aligned": "no",
+"facts": 4,
+"share": 0.308,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0059": {
+"reason": "Exact time window given",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0186": {
+"reason": "TTL and store details differ",
+"aligned": "no",
+"facts": 1,
+"share": 0.5,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0098": {
+"reason": "Matches pseudonymization method",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0395": {
+"reason": "Correct root cause and fix",
+"aligned": "yes",
+"facts": 3,
+"share": 0.375,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0353": {
+"reason": "Key and sample specs differ",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0172": {
+"reason": "Header value matches",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0339": {
+"reason": "Drift thresholds and label rule match",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0294": {
+"reason": "Trace format matches",
+"aligned": "yes",
+"facts": 7,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0127": {
+"reason": "Matches gold and all facts",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0006": {
+"reason": "Missing control plane fact",
+"aligned": "no",
+"facts": 4,
+"share": 0.667,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0007": {
+"reason": "Matches gold and facts",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0249": {
+"reason": "Missing many checklist facts",
+"aligned": "no",
+"facts": 2,
+"share": 0.167,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0462": {
+"reason": "Matches gold and facts",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0012": {
+"reason": "Matches gold and facts",
+"aligned": "yes",
+"facts": 4,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0285": {
+"reason": "Missing several key facts",
+"aligned": "no",
+"facts": 3,
+"share": 0.3,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0239": {
+"reason": "Missing some required items",
+"aligned": "no",
+"facts": 3,
+"share": 0.75,
+"judge": "groq:openai/gpt-oss-120b"
+},
+"qst_0073": {
+"reason": "Matches gold and fact",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:openai/gpt-oss-120b"
+}
+}

@@ -1,0 +1,72 @@
+{
+"qst_0082": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0104": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0252": {
+"reason": "Candidate misses specific 30-minute threshold and Sev1 requirement.",
+"aligned": "no",
+"facts": 2,
+"share": 0.5,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0325": {
+"reason": "Misses non-email 2FA deferral to v1.",
+"aligned": "no",
+"facts": 6,
+"share": 0.857,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0367": {
+"reason": "Incorrect update cadence and missing specific credits wording.",
+"aligned": "no",
+"facts": 3,
+"share": 0.176,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0222": {
+"reason": "Incorrect page title.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0386": {
+"reason": "Correctly identifies cause and hotfix details.",
+"aligned": "yes",
+"facts": 3,
+"share": 0.429,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0100": {
+"reason": "Describes different mitigation than gold answer.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0194": {
+"reason": "Correctly explains scope issue and root cause.",
+"aligned": "yes",
+"facts": 6,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0166": {
+"reason": "Matches gold answer date and conditions.",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "groq:qwen/qwen3.8-27b"
+}
+}

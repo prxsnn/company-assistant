@@ -1,0 +1,72 @@
+{
+"qst_0208": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0007": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0245": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0044": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0104": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0045": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0318": {
+"reason": "declined",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "rule"
+},
+"qst_0059": {
+"reason": "Candidate provides incorrect date and time window.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0204": {
+"reason": "Candidate misses specific deadlines, parties, and POC duration.",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "groq:qwen/qwen3.8-27b"
+},
+"qst_0265": {
+"reason": "Candidate omits specific reindexing and backfill details.",
+"aligned": "no",
+"facts": 1,
+"share": 0.2,
+"judge": "groq:qwen/qwen3.8-27b"
+}
+}

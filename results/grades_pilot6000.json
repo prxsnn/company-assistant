@@ -1,0 +1,121 @@
+{
+"qst_0458": {
+"reason": "Matches gold answer frequencies for both plants",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0264": {
+"reason": "URL truncated but matches demo time and packet",
+"aligned": "yes",
+"facts": 2,
+"share": 0.667,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0327": {
+"reason": "Correct units but wrong Confluence file reference",
+"aligned": "no",
+"facts": 1,
+"share": 0.5,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0071": {
+"reason": "Matches out-of-scope item and separate ticket",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0198": {
+"reason": "Answer is about unrelated cookie/session issue",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0004": {
+"reason": "Covers pending state, retry, sync message",
+"aligned": "yes",
+"facts": 4,
+"share": 0.667,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0380": {
+"reason": "Correct header but wrong proxy behavior (retry stripped vs turn off)",
+"aligned": "no",
+"facts": 2,
+"share": 0.4,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0143": {
+"reason": "Answer is about SSE end marker, not MTU mitigation",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0438": {
+"reason": "Correct team, count, and incident IDs",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0108": {
+"reason": "Empty answer, no information provided",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0254": {
+"reason": "Wrong account name and details differ from gold",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0009": {
+"reason": "Matches discount, credit, seat fee, SLO",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0291": {
+"reason": "Answer about eval metrics, not cold/warm start stability",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0479": {
+"reason": "Covers usage thresholds, security, capacity triggers",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0013": {
+"reason": "Matches two-phase rotation, timings, rollback",
+"aligned": "yes",
+"facts": 10,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0392": {
+"reason": "Matches root cause and both mitigations; no contradicting facts",
+"aligned": "yes",
+"facts": 7,
+"share": 0.583,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0053": {
+"reason": "Matches allowlist tiers, caps, and forbidden labels",
+"aligned": "yes",
+"facts": 6,
+"share": 0.857,
+"judge": "z-ai/glm-5.3:free"
+}
+}

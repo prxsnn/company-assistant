@@ -1,0 +1,107 @@
+{
+"qst_0001": {
+"reason": "Claims current default is 5 MB per file, conflicting with gold's 10 MiB",
+"aligned": "no",
+"facts": 2,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0179": {
+"reason": "Correctly explains cause; omits ~200ms latency/timeout detail",
+"aligned": "yes",
+"facts": 6,
+"share": 0.857,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0458": {
+"reason": "Matches gold watering schedule exactly",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0481": {
+"reason": "Correctly states account IDs and budget values not available",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0404": {
+"reason": "Denies bypass header exists, contradicting gold X-RW-Cache-Mode",
+"aligned": "no",
+"facts": 2,
+"share": 0.286,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0301": {
+"reason": "Missing second threshold (p99 latency 2x baseline); substitutes different alert",
+"aligned": "no",
+"facts": 2,
+"share": 0.667,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0412": {
+"reason": "Matches ~96% vs ~89% and attributes to canonicalization",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0479": {
+"reason": "Covers usage thresholds, security, and SLA/capacity triggers",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0438": {
+"reason": "Correct team, count, and incident IDs",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0108": {
+"reason": "Empty answer; 4GB estimate not found",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0254": {
+"reason": "Describes wrong account (Slate Needle, not Copper Kite Works)",
+"aligned": "no",
+"facts": 7,
+"share": 0.583,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0013": {
+"reason": "Covers both phases, cutover, monitoring, and rollback correctly",
+"aligned": "yes",
+"facts": 10,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0291": {
+"reason": "Does not state 3 cold-start/5 warm-start stability requirement",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0009": {
+"reason": "Core package matches; omits seat fee and 99.9% SLO details",
+"aligned": "yes",
+"facts": 4,
+"share": 0.8,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0364": {
+"reason": "Gives event names, required fields, and SIEM drop causes; minor naming format differences",
+"aligned": "yes",
+"facts": 11,
+"share": 0.786,
+"judge": "z-ai/glm-5.3:free"
+}
+}

@@ -1,0 +1,12 @@
+.git
+.github
+.venv
+data
+docs
+index*
+results
+scripts
+tests
+**/__pycache__
+.env
+audit.jsonl

@@ -1,0 +1,170 @@
+{
+"qst_0179": {
+"reason": "Captures core cause and latency; omits heartbeat lag and EU-edge issues",
+"aligned": "yes",
+"facts": 5,
+"share": 0.714,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0481": {
+"reason": "Correctly caveats that exact budget values are unavailable",
+"aligned": "yes",
+"facts": 1,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0001": {
+"reason": "Conflicts: says 5MB per part instead of 10 MiB per file",
+"aligned": "no",
+"facts": 1,
+"share": 0.5,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0412": {
+"reason": "Matches ~96% vs ~89% with canonicalization attribution",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0458": {
+"reason": "Matches 4-6 weeks for both plants",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0404": {
+"reason": "Denies documented bypass header; seq length missing",
+"aligned": "no",
+"facts": 1,
+"share": 0.143,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0009": {
+"reason": "Matches all package details and context",
+"aligned": "yes",
+"facts": 5,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0291": {
+"reason": "Does not address cold/warm-start stability requirement",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0438": {
+"reason": "Correct team, incidents, and IDs",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0108": {
+"reason": "Empty answer; ~4GB figure not provided",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0013": {
+"reason": "Loosely matches two-phase rotation but lacks specific details",
+"aligned": "yes",
+"facts": 1,
+"share": 0.1,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0479": {
+"reason": "Covers usage thresholds, security, and capacity triggers",
+"aligned": "yes",
+"facts": 3,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0327": {
+"reason": "Primitives correct but Confluence file path missing",
+"aligned": "no",
+"facts": 1,
+"share": 0.5,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0004": {
+"reason": "Matches pending-state handling recommendation",
+"aligned": "yes",
+"facts": 5,
+"share": 0.833,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0143": {
+"reason": "Wrong mitigation; no MTU lowering mentioned",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0392": {
+"reason": "Matches root cause and both mitigations",
+"aligned": "yes",
+"facts": 7,
+"share": 0.583,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0071": {
+"reason": "Correctly states out-of-scope item and separate ticket",
+"aligned": "yes",
+"facts": 2,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0364": {
+"reason": "Event names and fields conflict with gold taxonomy",
+"aligned": "no",
+"facts": 3,
+"share": 0.214,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0380": {
+"reason": "Header name and opt-in default match; missing proxy 4xx detail",
+"aligned": "yes",
+"facts": 4,
+"share": 0.8,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0301": {
+"reason": "Wrong thresholds; only 45-minute breach matches",
+"aligned": "no",
+"facts": 1,
+"share": 0.333,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0053": {
+"reason": "Allowlist, caps, and forbidden labels all match",
+"aligned": "yes",
+"facts": 7,
+"share": 1.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0198": {
+"reason": "Describes proxy buffering fix, not SSE terminal event injection",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0264": {
+"reason": "Wrong location and no confirmed demo slot",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+},
+"qst_0254": {
+"reason": "Describes different account (Inkbridge), not Copper Kite Works",
+"aligned": "no",
+"facts": 0,
+"share": 0.0,
+"judge": "z-ai/glm-5.3:free"
+}
+}

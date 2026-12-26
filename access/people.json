@@ -1,0 +1,1359 @@
+{
+ "ava_chen": {
+  "name": "Ava Chen",
+  "title": "Chief Technology Officer",
+  "department": "Engineering",
+  "groups": [
+   "engineering",
+   "leadership"
+  ]
+ },
+ "mateo_alvarez": {
+  "name": "Mateo Alvarez",
+  "title": "VP Engineering, Runtime",
+  "department": "Engineering",
+  "groups": [
+   "engineering",
+   "leadership"
+  ]
+ },
+ "priya_natarajan": {
+  "name": "Priya Natarajan",
+  "title": "VP Engineering, Platform",
+  "department": "Engineering",
+  "groups": [
+   "engineering",
+   "leadership"
+  ]
+ },
+ "dylan_brooks": {
+  "name": "Dylan Brooks",
+  "title": "Director of Engineering, Console & Tooling",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "hiro_tanaka": {
+  "name": "Hiro Tanaka",
+  "title": "Engineering Manager, Runtime Kernels",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "sofia_ivanova": {
+  "name": "Sofia Ivanova",
+  "title": "Engineering Manager, Runtime Scheduling",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "ethan_park": {
+  "name": "Ethan Park",
+  "title": "Engineering Manager, Platform Control Plane",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "mina_haddad": {
+  "name": "Mina Haddad",
+  "title": "Engineering Manager, Smart Routing",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "logan_wright": {
+  "name": "Logan Wright",
+  "title": "Engineering Manager, Telemetry & Analytics Platform",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "chloe_martin": {
+  "name": "Chloe Martin",
+  "title": "Engineering Manager, Console Backend",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "noah_patel": {
+  "name": "Noah Patel",
+  "title": "Senior Staff Software Engineer",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "grace_kim": {
+  "name": "Grace Kim",
+  "title": "Staff Software Engineer, GPU Kernels",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "omar_el_sayed": {
+  "name": "Omar El-Sayed",
+  "title": "Staff Software Engineer, Runtime",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "lena_fischer": {
+  "name": "Lena Fischer",
+  "title": "Staff Software Engineer, Scheduling",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "marcus_reed": {
+  "name": "Marcus Reed",
+  "title": "Senior Software Engineer, Runtime",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "yuki_sato": {
+  "name": "Yuki Sato",
+  "title": "Senior Software Engineer, GPU Kernels",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "anika_gupta": {
+  "name": "Anika Gupta",
+  "title": "Senior Software Engineer, Runtime",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "julian_moore": {
+  "name": "Julian Moore",
+  "title": "Software Engineer, Runtime",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "isabella_rossi": {
+  "name": "Isabella Rossi",
+  "title": "Software Engineer, GPU Kernels",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "benji_okafor": {
+  "name": "Benji Okafor",
+  "title": "Senior Software Engineer, Control Plane",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "kaitlyn_nguyen": {
+  "name": "Kaitlyn Nguyen",
+  "title": "Senior Software Engineer, Platform",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "ravi_menon": {
+  "name": "Ravi Menon",
+  "title": "Staff Software Engineer, Routing",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "elena_popov": {
+  "name": "Elena Popov",
+  "title": "Senior Software Engineer, Smart Routing",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "zachary_hill": {
+  "name": "Zachary Hill",
+  "title": "Software Engineer, Platform",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "nadia_rahman": {
+  "name": "Nadia Rahman",
+  "title": "Staff Software Engineer, Telemetry",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "caleb_johnson": {
+  "name": "Caleb Johnson",
+  "title": "Senior Software Engineer, Observability Data",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "mei_lin": {
+  "name": "Mei Lin",
+  "title": "Data Engineer",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "thomas_baird": {
+  "name": "Thomas Baird",
+  "title": "Software Engineer, Telemetry",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "jada_williams": {
+  "name": "Jada Williams",
+  "title": "Staff Software Engineer, Console",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "felix_schneider": {
+  "name": "Felix Schneider",
+  "title": "Senior Software Engineer, Console",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "hannah_rivera": {
+  "name": "Hannah Rivera",
+  "title": "Software Engineer, Console",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "devon_price": {
+  "name": "Devon Price",
+  "title": "Software Engineer, Internal Tools",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "leila_farouk": {
+  "name": "Leila Farouk",
+  "title": "QA Automation Engineer",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "connor_obrien": {
+  "name": "Connor O'Brien",
+  "title": "Release Engineering Lead",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "sahana_iyer": {
+  "name": "Sahana Iyer",
+  "title": "Build & CI Engineer",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "peter_holtz": {
+  "name": "Peter Holtz",
+  "title": "Site Reliability Engineer (Embedded)",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "amara_diallo": {
+  "name": "Amara Diallo",
+  "title": "Software Engineer, API Gateway",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "cole_summers": {
+  "name": "Cole Summers",
+  "title": "Senior Software Engineer, Quotas & Billing Hooks",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "ines_carvalho": {
+  "name": "Ines Carvalho",
+  "title": "Software Engineer, Platform",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "jordan_lee": {
+  "name": "Jordan Lee",
+  "title": "Senior Software Engineer, Policy Engine",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "svetlana_petrenko": {
+  "name": "Svetlana Petrenko",
+  "title": "Software Engineer, Console Integrations",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "quentin_harris": {
+  "name": "Quentin Harris",
+  "title": "Software Engineer, Model Catalog",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "rina_kobayashi": {
+  "name": "Rina Kobayashi",
+  "title": "Software Engineer, Performance Benchmarks",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "michael_nguyen": {
+  "name": "Michael Nguyen",
+  "title": "Software Engineer, Control Plane",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "talia_benson": {
+  "name": "Talia Benson",
+  "title": "Engineering Program Manager",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "samir_qureshi": {
+  "name": "Samir Qureshi",
+  "title": "Senior Software Engineer, Runtime",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "kira_volkov": {
+  "name": "Kira Volkov",
+  "title": "Software Engineer, Runtime",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "diego_santos": {
+  "name": "Diego Santos",
+  "title": "Senior Software Engineer, Platform",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "alyssa_monroe": {
+  "name": "Alyssa Monroe",
+  "title": "Software Engineer, Platform",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "vikram_singh": {
+  "name": "Vikram Singh",
+  "title": "Staff Software Engineer, Data Plane",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "emily_zhao": {
+  "name": "Emily Zhao",
+  "title": "Senior Software Engineer, Data Plane",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "robert_king": {
+  "name": "Robert King",
+  "title": "Software Engineer, Data Plane",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "nora_ahmed": {
+  "name": "Nora Ahmed",
+  "title": "Senior Software Engineer, Console",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "jin_woo_park": {
+  "name": "Jin Woo Park",
+  "title": "Software Engineer, Console",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "sara_al_masri": {
+  "name": "Sara Al-Masri",
+  "title": "Software Engineer, Internal Tools",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "brian_murphy": {
+  "name": "Brian Murphy",
+  "title": "Senior Software Engineer, API",
+  "department": "Engineering",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "neha_kapoor": {
+  "name": "Neha Kapoor",
+  "title": "VP Infrastructure & Reliability",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering",
+   "leadership"
+  ]
+ },
+ "sean_gallagher": {
+  "name": "Sean Gallagher",
+  "title": "Director of Site Reliability Engineering",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "irene_choi": {
+  "name": "Irene Choi",
+  "title": "Director of Infrastructure Engineering",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "rafael_mendes": {
+  "name": "Rafael Mendes",
+  "title": "SRE Manager",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "vanessa_ortiz": {
+  "name": "Vanessa Ortiz",
+  "title": "Infrastructure Engineering Manager, Fleet",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "miles_thornton": {
+  "name": "Miles Thornton",
+  "title": "Staff Site Reliability Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "aisha_bello": {
+  "name": "Aisha Bello",
+  "title": "Senior Site Reliability Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "tomas_novak": {
+  "name": "Tom\u00e1\u0161 Nov\u00e1k",
+  "title": "Senior Site Reliability Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "christine_wong": {
+  "name": "Christine Wong",
+  "title": "Site Reliability Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "jacob_stein": {
+  "name": "Jacob Stein",
+  "title": "Site Reliability Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "nina_petrova": {
+  "name": "Nina Petrova",
+  "title": "Staff Infrastructure Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "jamal_pierce": {
+  "name": "Jamal Pierce",
+  "title": "Senior Infrastructure Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "keiko_yamamoto": {
+  "name": "Keiko Yamamoto",
+  "title": "Senior Infrastructure Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "gabe_wilson": {
+  "name": "Gabe Wilson",
+  "title": "Infrastructure Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "samantha_roy": {
+  "name": "Samantha Roy",
+  "title": "Infrastructure Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "victor_alvarez": {
+  "name": "Victor Alvarez",
+  "title": "Network Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "allison_grant": {
+  "name": "Allison Grant",
+  "title": "Senior Observability Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "sergio_costa": {
+  "name": "Sergio Costa",
+  "title": "Observability Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "fiona_mccarthy": {
+  "name": "Fiona McCarthy",
+  "title": "Security Operations Engineer",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "harish_reddy": {
+  "name": "Harish Reddy",
+  "title": "Capacity Operations Lead",
+  "department": "Infrastructure & SRE",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "maya_srinivasan": {
+  "name": "Dr. Maya Srinivasan",
+  "title": "VP Applied ML",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering",
+   "leadership"
+  ]
+ },
+ "jonas_weber": {
+  "name": "Jonas Weber",
+  "title": "Director, Performance & Evals",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "karthik_iyer": {
+  "name": "Karthik Iyer",
+  "title": "Applied ML Manager",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "selene_huang": {
+  "name": "Selene Huang",
+  "title": "Staff Applied Scientist",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "arjun_desai": {
+  "name": "Arjun Desai",
+  "title": "Staff Applied ML Engineer",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "olivia_grant": {
+  "name": "Olivia Grant",
+  "title": "Senior Applied ML Engineer",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "hassan_mirza": {
+  "name": "Hassan Mirza",
+  "title": "Senior Applied ML Engineer",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "claire_dubois": {
+  "name": "Claire Dubois",
+  "title": "Senior Research Engineer",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "diego_ramos": {
+  "name": "Diego Ramos",
+  "title": "Applied Scientist",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "yara_haddad": {
+  "name": "Yara Haddad",
+  "title": "Applied ML Engineer",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "kevin_tran": {
+  "name": "Kevin Tran",
+  "title": "Machine Learning Engineer",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "priyanka_bose": {
+  "name": "Priyanka Bose",
+  "title": "Research Engineer",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "matthew_collins": {
+  "name": "Matthew Collins",
+  "title": "Applied ML Engineer",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "sana_farid": {
+  "name": "Sana Farid",
+  "title": "Evals Data Scientist",
+  "department": "Applied ML / Research",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "evelyn_hart": {
+  "name": "Evelyn Hart",
+  "title": "Chief Product Officer",
+  "department": "Product",
+  "groups": [
+   "leadership",
+   "product"
+  ]
+ },
+ "nikhil_sharma": {
+  "name": "Nikhil Sharma",
+  "title": "Director of Product, Hosted API",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "marissa_cole": {
+  "name": "Marissa Cole",
+  "title": "Director of Product, Console & Rollouts",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "aditya_rao": {
+  "name": "Aditya Rao",
+  "title": "Director of Product, Optimize",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "lauren_bishop": {
+  "name": "Lauren Bishop",
+  "title": "Director of Product, Dedicated",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "vivek_kulkarni": {
+  "name": "Vivek Kulkarni",
+  "title": "Director of Product, Private Deployments",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "naomi_feldman": {
+  "name": "Naomi Feldman",
+  "title": "Director of Product, Security & Compliance",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "henry_cho": {
+  "name": "Henry Cho",
+  "title": "Senior Product Manager",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "paula_mendes": {
+  "name": "Paula Mendes",
+  "title": "Senior Product Manager",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "chris_osei": {
+  "name": "Chris Osei",
+  "title": "Product Operations Manager",
+  "department": "Product",
+  "groups": [
+   "product"
+  ]
+ },
+ "tessa_morgan": {
+  "name": "Tessa Morgan",
+  "title": "Head of Product Design",
+  "department": "Design / UX",
+  "groups": [
+   "product"
+  ]
+ },
+ "kenji_nakamura": {
+  "name": "Kenji Nakamura",
+  "title": "Senior Product Designer",
+  "department": "Design / UX",
+  "groups": [
+   "product"
+  ]
+ },
+ "alicia_perez": {
+  "name": "Alicia Perez",
+  "title": "Product Designer",
+  "department": "Design / UX",
+  "groups": [
+   "product"
+  ]
+ },
+ "george_mbatha": {
+  "name": "George Mbatha",
+  "title": "UX Researcher",
+  "department": "Design / UX",
+  "groups": [
+   "product"
+  ]
+ },
+ "svetlana_orlov": {
+  "name": "Svetlana Orlov",
+  "title": "Design Systems Engineer",
+  "department": "Design / UX",
+  "groups": [
+   "product"
+  ]
+ },
+ "alex_martinez": {
+  "name": "Alex Martinez",
+  "title": "VP Developer Experience",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering",
+   "leadership"
+  ]
+ },
+ "monica_patel": {
+  "name": "Monica Patel",
+  "title": "Director, SDK Engineering",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "elliot_price": {
+  "name": "Elliot Price",
+  "title": "Director, Technical Documentation",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "renee_sullivan": {
+  "name": "Renee Sullivan",
+  "title": "Senior Developer Advocate",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "ibrahim_khan": {
+  "name": "Ibrahim Khan",
+  "title": "Staff Software Engineer, SDKs",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "dana_lo": {
+  "name": "Dana Lo",
+  "title": "Senior Software Engineer, SDKs",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "mateusz_zielinski": {
+  "name": "Mateusz Zielinski",
+  "title": "Senior Software Engineer, SDKs",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "sabrina_james": {
+  "name": "Sabrina James",
+  "title": "Software Engineer, SDKs",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "wei_chen": {
+  "name": "Wei Chen",
+  "title": "Senior Technical Writer",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "kira_thompson": {
+  "name": "Kira Thompson",
+  "title": "Technical Writer",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "jean_paul_laurent": {
+  "name": "Jean-Paul Laurent",
+  "title": "Developer Educator",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "sonia_bhandari": {
+  "name": "Sonia Bhandari",
+  "title": "Developer Programs Manager",
+  "department": "Developer Experience",
+  "groups": [
+   "engineering"
+  ]
+ },
+ "markus_klein": {
+  "name": "Markus Klein",
+  "title": "Director, Solutions Engineering",
+  "department": "Solutions Engineering / Professional Services",
+  "groups": [
+   "sales"
+  ]
+ },
+ "simran_kaur": {
+  "name": "Simran Kaur",
+  "title": "Solutions Architect",
+  "department": "Solutions Engineering / Professional Services",
+  "groups": [
+   "sales"
+  ]
+ },
+ "colin_odonnell": {
+  "name": "Colin O'Donnell",
+  "title": "Senior Solutions Engineer",
+  "department": "Solutions Engineering / Professional Services",
+  "groups": [
+   "sales"
+  ]
+ },
+ "fatima_noor": {
+  "name": "Fatima Noor",
+  "title": "Senior Solutions Engineer",
+  "department": "Solutions Engineering / Professional Services",
+  "groups": [
+   "sales"
+  ]
+ },
+ "evan_scott": {
+  "name": "Evan Scott",
+  "title": "Solutions Engineer",
+  "department": "Solutions Engineering / Professional Services",
+  "groups": [
+   "sales"
+  ]
+ },
+ "hyejin_park": {
+  "name": "Hyejin Park",
+  "title": "Solutions Engineer",
+  "department": "Solutions Engineering / Professional Services",
+  "groups": [
+   "sales"
+  ]
+ },
+ "bruno_silva": {
+  "name": "Bruno Silva",
+  "title": "Professional Services Engineer",
+  "department": "Solutions Engineering / Professional Services",
+  "groups": [
+   "sales"
+  ]
+ },
+ "amina_yusuf": {
+  "name": "Amina Yusuf",
+  "title": "Professional Services Engineer",
+  "department": "Solutions Engineering / Professional Services",
+  "groups": [
+   "sales"
+  ]
+ },
+ "jordan_blake": {
+  "name": "Jordan Blake",
+  "title": "Chief Revenue Officer",
+  "department": "Sales",
+  "groups": [
+   "leadership",
+   "sales"
+  ]
+ },
+ "stephanie_nguyen": {
+  "name": "Stephanie Nguyen",
+  "title": "VP Sales, North America",
+  "department": "Sales",
+  "groups": [
+   "leadership",
+   "sales"
+  ]
+ },
+ "lukas_meyer": {
+  "name": "Lukas Meyer",
+  "title": "VP Sales, EMEA",
+  "department": "Sales",
+  "groups": [
+   "leadership",
+   "sales"
+  ]
+ },
+ "avery_johnson": {
+  "name": "Avery Johnson",
+  "title": "Enterprise Account Executive",
+  "department": "Sales",
+  "groups": [
+   "sales"
+  ]
+ },
+ "priyom_das": {
+  "name": "Priyom Das",
+  "title": "Enterprise Account Executive",
+  "department": "Sales",
+  "groups": [
+   "sales"
+  ]
+ },
+ "hannah_schmitt": {
+  "name": "Hannah Schmitt",
+  "title": "Enterprise Account Executive",
+  "department": "Sales",
+  "groups": [
+   "sales"
+  ]
+ },
+ "diego_fernandez": {
+  "name": "Diego Fernandez",
+  "title": "Account Executive",
+  "department": "Sales",
+  "groups": [
+   "sales"
+  ]
+ },
+ "grace_oconnor": {
+  "name": "Grace O'Connor",
+  "title": "Sales Development Manager",
+  "department": "Sales",
+  "groups": [
+   "sales"
+  ]
+ },
+ "rohan_mehta": {
+  "name": "Rohan Mehta",
+  "title": "Sales Development Representative",
+  "department": "Sales",
+  "groups": [
+   "sales"
+  ]
+ },
+ "isabelle_laurent": {
+  "name": "Isabelle Laurent",
+  "title": "Sales Operations Analyst",
+  "department": "Sales",
+  "groups": [
+   "sales"
+  ]
+ },
+ "camila_reyes": {
+  "name": "Camila Reyes",
+  "title": "VP Marketing",
+  "department": "Marketing",
+  "groups": [
+   "leadership",
+   "sales"
+  ]
+ },
+ "ben_carter": {
+  "name": "Ben Carter",
+  "title": "Director of Growth Marketing",
+  "department": "Marketing",
+  "groups": [
+   "sales"
+  ]
+ },
+ "soojin_lee": {
+  "name": "Soojin Lee",
+  "title": "Director of Product Marketing",
+  "department": "Marketing",
+  "groups": [
+   "sales"
+  ]
+ },
+ "ethan_wallace": {
+  "name": "Ethan Wallace",
+  "title": "Content Marketing Manager",
+  "department": "Marketing",
+  "groups": [
+   "sales"
+  ]
+ },
+ "noura_el_khoury": {
+  "name": "Noura El-Khoury",
+  "title": "Community & Events Manager",
+  "department": "Marketing",
+  "groups": [
+   "sales"
+  ]
+ },
+ "tyler_benson": {
+  "name": "Tyler Benson",
+  "title": "Marketing Operations Specialist",
+  "department": "Marketing",
+  "groups": [
+   "sales"
+  ]
+ },
+ "jasmine_liu": {
+  "name": "Jasmine Liu",
+  "title": "VP Customer Success",
+  "department": "Customer Success & Support",
+  "groups": [
+   "leadership",
+   "success"
+  ]
+ },
+ "dev_patel": {
+  "name": "Dev Patel",
+  "title": "Director, Customer Support",
+  "department": "Customer Success & Support",
+  "groups": [
+   "success"
+  ]
+ },
+ "rachel_kim": {
+  "name": "Rachel Kim",
+  "title": "Director, Customer Success (Enterprise)",
+  "department": "Customer Success & Support",
+  "groups": [
+   "success"
+  ]
+ },
+ "miguel_santos": {
+  "name": "Miguel Santos",
+  "title": "Senior Customer Success Manager",
+  "department": "Customer Success & Support",
+  "groups": [
+   "success"
+  ]
+ },
+ "aparna_reddy": {
+  "name": "Aparna Reddy",
+  "title": "Customer Success Manager",
+  "department": "Customer Success & Support",
+  "groups": [
+   "success"
+  ]
+ },
+ "owen_phillips": {
+  "name": "Owen Phillips",
+  "title": "Senior Support Engineer",
+  "department": "Customer Success & Support",
+  "groups": [
+   "success"
+  ]
+ },
+ "priya_shah": {
+  "name": "Priya Shah",
+  "title": "Support Engineer",
+  "department": "Customer Success & Support",
+  "groups": [
+   "success"
+  ]
+ },
+ "liam_orourke": {
+  "name": "Liam O'Rourke",
+  "title": "Technical Account Manager",
+  "department": "Customer Success & Support",
+  "groups": [
+   "success"
+  ]
+ },
+ "aisha_rahman": {
+  "name": "Dr. Aisha Rahman",
+  "title": "Chief Information Security Officer",
+  "department": "Security & Compliance",
+  "groups": [
+   "engineering",
+   "leadership",
+   "security"
+  ]
+ },
+ "marcus_lin": {
+  "name": "Marcus Lin",
+  "title": "Director, Security Engineering",
+  "department": "Security & Compliance",
+  "groups": [
+   "engineering",
+   "security"
+  ]
+ },
+ "olga_petrov": {
+  "name": "Olga Petrov",
+  "title": "GRC Director",
+  "department": "Security & Compliance",
+  "groups": [
+   "engineering",
+   "security"
+  ]
+ },
+ "kevin_osei": {
+  "name": "Kevin Osei",
+  "title": "Senior Security Engineer",
+  "department": "Security & Compliance",
+  "groups": [
+   "engineering",
+   "security"
+  ]
+ },
+ "hanae_suzuki": {
+  "name": "Hanae Suzuki",
+  "title": "Security Engineer",
+  "department": "Security & Compliance",
+  "groups": [
+   "engineering",
+   "security"
+  ]
+ },
+ "daniel_carter": {
+  "name": "Daniel Carter",
+  "title": "Compliance Analyst",
+  "department": "Security & Compliance",
+  "groups": [
+   "engineering",
+   "security"
+  ]
+ },
+ "laura_bennett": {
+  "name": "Laura Bennett",
+  "title": "Chief Financial Officer",
+  "department": "Finance",
+  "groups": [
+   "finance",
+   "leadership"
+  ]
+ },
+ "rishi_malhotra": {
+  "name": "Rishi Malhotra",
+  "title": "Director, FP&A",
+  "department": "Finance",
+  "groups": [
+   "finance"
+  ]
+ },
+ "emily_stone": {
+  "name": "Emily Stone",
+  "title": "Senior Accountant",
+  "department": "Finance",
+  "groups": [
+   "finance"
+  ]
+ },
+ "jorge_ramirez": {
+  "name": "Jorge Ramirez",
+  "title": "Procurement Manager",
+  "department": "Finance",
+  "groups": [
+   "finance"
+  ]
+ },
+ "kimberly_park": {
+  "name": "Kimberly Park",
+  "title": "VP People",
+  "department": "People",
+  "groups": [
+   "leadership",
+   "people"
+  ]
+ },
+ "sergio_alvarez": {
+  "name": "Sergio Alvarez",
+  "title": "Director, Talent Acquisition",
+  "department": "People",
+  "groups": [
+   "people"
+  ]
+ },
+ "aly_nguyen": {
+  "name": "Aly Nguyen",
+  "title": "HR Business Partner",
+  "department": "People",
+  "groups": [
+   "people"
+  ]
+ },
+ "daniela_costa": {
+  "name": "Daniela Costa",
+  "title": "People Operations Manager",
+  "department": "People",
+  "groups": [
+   "people"
+  ]
+ },
+ "michael_grant": {
+  "name": "Michael Grant",
+  "title": "General Counsel",
+  "department": "Legal",
+  "groups": [
+   "legal"
+  ]
+ },
+ "sofia_mendes": {
+  "name": "Sofia Mendes",
+  "title": "Commercial Counsel",
+  "department": "Legal",
+  "groups": [
+   "legal"
+  ]
+ },
+ "david_kim": {
+  "name": "David Kim",
+  "title": "Director, IT & Business Systems",
+  "department": "Operations / IT",
+  "groups": [
+   "it"
+  ]
+ },
+ "natalie_chen": {
+  "name": "Natalie Chen",
+  "title": "IT Systems Administrator",
+  "department": "Operations / IT",
+  "groups": [
+   "it"
+  ]
+ }
+}
