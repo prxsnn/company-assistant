@@ -19,12 +19,12 @@ from typing import TypedDict
 
 from langgraph.graph import END, START, StateGraph
 
-from .answer import SYSTEM, Answer, ModelError, Source, Writer, check, prompt
-from .library import Library
-from .rerank import best_passage
+from .answer import SYSTEM, Answer, ModelError, Source, Writer, check, named, prompt
+from .library import Hit, Library
+from .reading import share_room
 
-READ = 8  # documents given to the model
-WINDOW = 6000  # characters of each, which is most documents as a whole
+READ = 8  # documents that the model may read from
+ROOM = 19_200  # characters of all of them together, which fits the minute of a free plan
 WORDS = """Employees ask questions about documents inside a company that runs an LLM inference cloud \
 (hosted API, dedicated clusters, GPUs, enterprise customers). The search engine matches words, and \
 people often describe things in other words than the documents do.
@@ -67,11 +67,11 @@ class Assistant:
         writer: Writer,
         extra_words: bool = True,
         repair: bool = True,
-        window: int = WINDOW,
+        room: int = ROOM,
     ):
         self.library, self.writer = library, writer
         self.extra_words, self.repair = extra_words, repair
-        self.window = window
+        self.room = room
         self.known_words: dict[str, asyncio.Future[list[str]]] = {}
         graph = StateGraph(State)
         graph.add_node("words", self._words)
@@ -117,20 +117,25 @@ class Assistant:
         begin = time.perf_counter()
         person, question = state["person"], state["question"]
         found = await asyncio.to_thread(self.library.search, person, question, READ, state["extra"])
+        texts = [(hit, self.library.text(person, hit.number)) for hit in found.hits]
+        # None: access was taken away, or the document removed, since the search.
+        texts = [(hit, text) for hit, text in texts if text is not None]
         sources, ids = [], []
-        for hit in found.hits:
-            text = self.library.text(person, hit.number)
-            if text is None:
-                continue  # access was taken away, or the document removed, since the search
-            passage = best_passage(self.library.lexical, question, text, self.window)
-            kind = f"{hit.source} ({hit.status})" if hit.status else hit.source
-            sources.append(Source(hit.number, hit.title, kind, hit.changed, passage))
-            ids.append(hit.id)
+        for (hit, _), shown in zip(texts, self._shown(person, question, texts), strict=True):
+            if shown:
+                kind = f"{hit.source} ({hit.status})" if hit.status else hit.source
+                sources.append(Source(hit.number, hit.title, kind, hit.changed, shown))
+                ids.append(hit.id)
         step = _step(
             "search", begin, readable=found.readable, ms=found.ms,
             found=ids,
         )  # fmt: skip
         return {"sources": sources, "trace": [*state["trace"], step]}
+
+    def _shown(self, person: str, question: str, found: list[tuple[Hit, str]]) -> list[str]:
+        """The part of each document that the model reads."""
+        documents = [(hit.score, text) for hit, text in found]
+        return share_room(self.library.seen_by(person), question, documents, self.room)
 
     async def _write(self, state: State) -> State:
         begin = time.perf_counter()
@@ -150,12 +155,18 @@ class Assistant:
         return out
 
     async def _check(self, state: State) -> State:
-        answer = check(state["reply"], state["question"], state["sources"])
+        begin, sources = time.perf_counter(), state["sources"]
+        answer = check(state["reply"], state["question"], sources)
+        if not answer.declined:
+            use = [sources[n - 1].number for n in named(state["reply"], len(sources))]
+            answer.fit = await asyncio.to_thread(
+                self.library.fit, state["person"], state["question"], use
+            )
         problems = [c.problem for c in answer.claims if c.problem]
-        step = {
-            "step": "check", "declined": answer.declined, "problems": problems,
-            "not_stated": answer.not_stated,
-        }  # fmt: skip
+        step = _step(
+            "check", begin, declined=answer.declined, problems=problems,
+            not_stated=answer.not_stated, fit=answer.fit,
+        )  # fmt: skip
         return {"answer": answer, "trace": [*state["trace"], step]}
 
     def _after_search(self, state: State) -> str:

@@ -1,0 +1,198 @@
+run,question_id,type,right,declined,failed,flagged,flagged_now,cites,gold_found,gold,facts_seen,facts_all,nobody,closed,facts_told,cause
+after,qst_0043,basic,False,False,False,False,False,True,0,1,0,5,False,False,0,search missed a needed document
+after,qst_0197,semantic,False,False,False,True,True,True,0,1,2,6,False,False,0,search missed a needed document
+after,qst_0149,basic,False,False,False,False,False,True,1,1,1,1,False,False,0,"facts were there, model wrong"
+after,qst_0397,constrained,False,False,False,False,False,True,1,2,5,16,False,False,3,search missed a needed document
+after,qst_0433,completeness,False,False,False,True,True,True,2,6,8,12,False,False,0,search missed a needed document
+after,qst_0233,semantic,False,True,False,True,False,False,1,1,0,3,False,False,0,"document found, facts not among the text shown"
+after,qst_0360,project_related,False,False,False,True,True,True,2,2,4,7,False,False,2,"document found, facts not among the text shown"
+after,qst_0162,basic,False,True,False,True,False,False,1,1,5,5,False,False,0,"facts were there, model declined"
+after,qst_0394,constrained,False,False,False,True,True,True,2,2,12,16,False,False,7,"document found, facts not among the text shown"
+after,qst_0141,basic,False,True,False,True,False,False,0,1,2,3,True,False,0,no employee may open a needed document
+after,qst_0267,semantic,False,False,False,True,True,True,0,1,1,4,False,False,0,search missed a needed document
+after,qst_0376,project_related,False,False,False,True,False,True,2,3,7,13,False,False,4,search missed a needed document
+after,qst_0134,basic,False,True,False,True,False,False,0,1,0,2,True,False,0,no employee may open a needed document
+after,qst_0441,completeness,False,False,False,False,False,True,3,6,31,45,False,False,8,search missed a needed document
+after,qst_0226,semantic,False,True,False,True,False,False,1,1,3,3,False,False,0,"facts were there, model declined"
+after,qst_0248,semantic,False,False,False,True,True,True,0,1,2,2,False,False,0,"facts were there, model wrong"
+after,qst_0189,semantic,False,False,False,False,False,False,0,1,2,5,False,False,0,search missed a needed document
+after,qst_0374,project_related,False,False,False,True,True,True,2,3,4,13,False,False,6,search missed a needed document
+after,qst_0256,semantic,False,False,False,False,False,True,0,1,0,3,False,False,0,search missed a needed document
+after,qst_0105,basic,False,False,False,False,False,True,0,1,0,5,False,False,0,search missed a needed document
+after,qst_0445,completeness,False,False,False,True,True,True,3,8,19,40,False,False,12,search missed a needed document
+after,qst_0475,high_level,False,False,False,False,False,True,0,0,4,4,False,False,0,"facts were there, model wrong"
+after,qst_0348,project_related,False,False,False,False,False,False,3,4,8,11,False,False,5,search missed a needed document
+after,qst_0247,semantic,False,False,True,False,False,False,1,1,2,3,False,False,0,"document found, facts not among the text shown"
+after,qst_0220,semantic,False,False,False,True,True,True,1,1,1,4,False,False,1,"document found, facts not among the text shown"
+after,qst_0457,miscellaneous,False,False,False,False,False,False,1,1,4,4,False,False,3,"facts were there, model wrong"
+after,qst_0401,constrained,False,False,False,False,False,True,1,1,4,9,False,False,3,"document found, facts not among the text shown"
+after,qst_0432,completeness,False,True,False,True,False,False,4,6,1,1,False,False,0,"facts were there, model declined"
+after,qst_0201,semantic,False,True,False,True,False,False,0,1,0,3,False,False,0,search missed a needed document
+after,qst_0344,project_related,False,False,False,True,False,False,3,4,2,10,False,False,3,search missed a needed document
+after,qst_0219,semantic,False,True,False,True,False,False,0,1,0,1,False,False,0,search missed a needed document
+after,qst_0092,basic,False,False,False,False,False,True,0,1,1,3,False,False,0,search missed a needed document
+after,qst_0277,semantic,False,False,False,True,False,False,0,1,2,4,False,False,0,search missed a needed document
+after,qst_0346,project_related,False,False,False,False,False,True,2,3,3,7,True,False,0,no employee may open a needed document
+after,qst_0190,semantic,False,True,False,True,False,False,0,1,0,2,False,False,0,search missed a needed document
+after,qst_0437,completeness,False,True,False,True,False,False,0,9,0,2,False,False,0,search missed a needed document
+after,qst_0077,basic,False,False,False,False,False,True,0,1,0,1,False,False,0,search missed a needed document
+after,qst_0079,basic,False,False,False,True,False,False,1,1,4,4,False,False,3,"facts were there, model wrong"
+after,qst_0112,basic,False,True,False,True,False,False,0,1,0,1,True,False,0,no employee may open a needed document
+after,qst_0262,semantic,False,True,False,True,False,False,0,1,2,10,False,False,0,search missed a needed document
+after,qst_0377,project_related,False,False,False,False,False,True,3,6,8,15,False,False,4,search missed a needed document
+after,qst_0016,basic,False,False,False,False,False,True,0,1,1,1,False,False,0,"facts were there, model wrong"
+after,qst_0260,semantic,False,True,False,True,False,False,0,1,1,2,False,False,0,search missed a needed document
+after,qst_0061,basic,False,False,False,False,False,True,0,1,2,3,False,False,0,search missed a needed document
+after,qst_0268,semantic,False,False,False,False,False,True,1,1,0,4,False,False,0,"document found, facts not among the text shown"
+after,qst_0351,project_related,False,False,False,True,True,True,3,4,6,11,False,False,5,search missed a needed document
+after,qst_0121,basic,False,False,False,False,False,True,0,1,0,1,False,False,0,search missed a needed document
+after,qst_0302,intra_document_reasoning,False,False,False,False,False,False,1,1,3,3,False,False,2,"facts were there, model wrong"
+after,qst_0429,conflicting_info,False,False,False,False,False,True,2,2,4,8,False,False,2,"document found, facts not among the text shown"
+after,qst_0187,semantic,False,False,False,False,False,True,0,1,1,3,False,False,2,search missed a needed document
+after,qst_0480,high_level,False,True,False,True,False,False,0,0,0,1,False,False,0,"document found, facts not among the text shown"
+after,qst_0298,semantic,False,False,False,False,False,True,0,1,1,2,False,False,0,search missed a needed document
+after,qst_0369,project_related,False,False,False,True,True,True,2,6,6,9,False,False,5,search missed a needed document
+after,qst_0444,completeness,False,False,False,True,True,True,2,6,28,43,False,True,18,search missed a needed document
+after,qst_0200,semantic,False,True,False,True,False,False,0,1,0,2,True,False,0,no employee may open a needed document
+after,qst_0370,project_related,False,True,False,True,False,False,2,5,5,24,False,False,0,search missed a needed document
+after,qst_0263,semantic,False,False,False,False,False,True,0,1,1,2,False,False,2,search missed a needed document
+after,qst_0405,constrained,False,False,False,False,False,True,1,2,1,6,False,False,2,search missed a needed document
+after,qst_0240,semantic,False,False,False,False,False,True,0,1,1,4,False,False,0,search missed a needed document
+after,qst_0423,conflicting_info,False,False,False,False,False,True,2,2,3,5,False,False,1,"document found, facts not among the text shown"
+after,qst_0448,completeness,False,True,False,True,False,False,0,7,0,3,False,True,0,search missed a needed document
+after,qst_0147,basic,False,True,False,True,False,False,0,1,0,2,False,False,0,search missed a needed document
+after,qst_0178,semantic,False,True,False,True,False,False,0,1,0,2,False,False,0,search missed a needed document
+after,qst_0002,basic,False,False,False,False,False,True,0,1,0,2,False,False,0,search missed a needed document
+after,qst_0309,intra_document_reasoning,False,False,False,False,False,False,1,1,1,3,False,False,1,"document found, facts not among the text shown"
+after,qst_0257,semantic,False,True,False,True,False,False,1,1,0,4,False,False,0,"document found, facts not among the text shown"
+after,qst_0471,high_level,False,False,False,False,False,True,0,0,1,1,False,False,0,"facts were there, model wrong"
+after,qst_0065,basic,False,True,False,True,False,False,1,1,2,2,False,False,0,"facts were there, model declined"
+after,qst_0356,project_related,False,False,False,False,False,True,2,4,3,4,False,False,3,search missed a needed document
+after,qst_0413,conflicting_info,False,False,False,False,False,True,2,2,1,8,False,False,3,"document found, facts not among the text shown"
+after,qst_0243,semantic,False,False,False,False,False,False,0,1,0,3,False,False,0,search missed a needed document
+after,qst_0064,basic,False,False,False,False,False,True,0,1,3,3,False,False,0,"facts were there, model wrong"
+after,qst_0110,basic,False,False,False,False,False,True,1,1,1,2,False,False,2,"document found, facts not among the text shown"
+after,qst_0250,semantic,False,True,False,True,False,False,0,1,0,2,False,False,0,search missed a needed document
+after,qst_0362,project_related,False,False,False,True,True,True,1,9,4,13,False,False,2,search missed a needed document
+after,qst_0074,basic,False,False,False,True,False,False,1,1,3,3,False,False,2,"facts were there, model wrong"
+after,qst_0272,semantic,False,False,False,False,False,True,1,1,1,1,False,False,0,"facts were there, model wrong"
+before,qst_0043,basic,False,False,False,True,True,True,0,1,0,5,False,False,0,search missed a needed document
+before,qst_0359,project_related,False,False,False,True,True,True,5,6,8,12,False,False,1,search missed a needed document
+before,qst_0197,semantic,False,False,False,False,False,True,0,1,3,6,False,False,0,search missed a needed document
+before,qst_0149,basic,False,False,False,False,False,True,1,1,1,1,False,False,0,"facts were there, model wrong"
+before,qst_0397,constrained,False,False,False,False,False,True,1,2,3,16,False,False,3,search missed a needed document
+before,qst_0031,basic,False,True,False,True,False,False,1,1,2,4,False,False,0,"document found, facts not among the text shown"
+before,qst_0433,completeness,False,True,False,True,False,False,2,6,11,12,False,False,0,search missed a needed document
+before,qst_0152,basic,False,True,False,True,False,False,1,1,1,2,False,False,0,"document found, facts not among the text shown"
+before,qst_0233,semantic,False,False,True,False,False,False,1,1,1,3,False,False,0,"document found, facts not among the text shown"
+before,qst_0138,basic,False,False,False,False,False,True,1,1,1,1,False,False,1,"facts were there, model wrong"
+before,qst_0360,project_related,False,False,False,True,False,False,2,2,4,7,False,False,2,"document found, facts not among the text shown"
+before,qst_0162,basic,False,True,False,True,False,False,1,1,5,5,False,False,0,"facts were there, model declined"
+before,qst_0305,intra_document_reasoning,False,False,False,False,False,True,1,1,3,3,False,False,2,"facts were there, model wrong"
+before,qst_0148,basic,False,False,False,False,False,True,1,1,1,3,False,False,0,"document found, facts not among the text shown"
+before,qst_0394,constrained,False,False,False,True,True,True,2,2,2,16,False,False,2,"document found, facts not among the text shown"
+before,qst_0211,semantic,False,False,False,False,False,True,1,1,2,2,False,False,0,"facts were there, model wrong"
+before,qst_0141,basic,False,True,False,True,False,False,0,1,2,3,True,False,0,no employee may open a needed document
+before,qst_0267,semantic,False,False,False,True,True,True,0,1,1,4,False,False,0,search missed a needed document
+before,qst_0376,project_related,False,False,False,True,True,True,2,3,7,13,False,False,3,search missed a needed document
+before,qst_0134,basic,False,False,False,False,False,False,0,1,0,2,True,False,0,no employee may open a needed document
+before,qst_0441,completeness,False,False,False,True,True,False,3,6,28,45,False,False,8,search missed a needed document
+before,qst_0226,semantic,False,True,False,True,False,False,1,1,3,3,False,False,0,"facts were there, model declined"
+before,qst_0142,basic,False,True,False,True,False,False,1,1,1,4,False,False,0,"document found, facts not among the text shown"
+before,qst_0326,intra_document_reasoning,False,False,False,False,False,False,1,1,2,2,False,False,1,"facts were there, model wrong"
+before,qst_0419,conflicting_info,False,True,False,True,False,False,2,2,0,6,False,False,0,"document found, facts not among the text shown"
+before,qst_0248,semantic,False,True,False,True,False,False,0,1,1,2,False,False,0,search missed a needed document
+before,qst_0390,constrained,False,False,False,False,False,True,2,2,4,13,False,False,4,"document found, facts not among the text shown"
+before,qst_0189,semantic,False,False,False,False,False,True,0,1,3,5,False,False,0,search missed a needed document
+before,qst_0374,project_related,False,False,False,True,False,False,2,3,2,13,False,False,0,search missed a needed document
+before,qst_0089,basic,False,False,False,False,False,True,1,1,4,4,False,False,3,"facts were there, model wrong"
+before,qst_0237,semantic,False,True,False,True,False,False,1,1,2,3,False,False,0,"document found, facts not among the text shown"
+before,qst_0338,intra_document_reasoning,False,True,False,True,False,False,1,1,1,3,False,False,0,"document found, facts not among the text shown"
+before,qst_0049,basic,False,True,False,True,False,False,1,1,0,1,False,False,0,"document found, facts not among the text shown"
+before,qst_0256,semantic,False,False,False,False,False,True,0,1,0,3,False,False,0,search missed a needed document
+before,qst_0105,basic,False,False,False,True,True,True,0,1,0,5,False,False,0,search missed a needed document
+before,qst_0445,completeness,False,False,False,True,True,True,3,8,16,40,False,False,14,search missed a needed document
+before,qst_0363,project_related,False,False,False,True,True,True,3,6,1,11,False,True,3,search missed a needed document
+before,qst_0407,constrained,False,False,False,False,False,True,1,1,5,12,False,False,3,"document found, facts not among the text shown"
+before,qst_0050,basic,False,False,False,True,True,True,1,1,3,3,False,False,2,"facts were there, model wrong"
+before,qst_0475,high_level,False,False,False,False,False,True,0,0,4,4,False,False,1,"facts were there, model wrong"
+before,qst_0426,conflicting_info,False,False,False,True,True,True,2,2,0,7,False,False,0,"document found, facts not among the text shown"
+before,qst_0319,intra_document_reasoning,False,False,False,True,True,True,1,1,1,3,False,False,2,"document found, facts not among the text shown"
+before,qst_0247,semantic,False,True,False,True,False,False,1,1,2,3,False,False,0,"document found, facts not among the text shown"
+before,qst_0348,project_related,False,False,False,False,False,True,3,4,9,11,False,False,4,search missed a needed document
+before,qst_0011,basic,False,True,False,True,False,False,1,1,1,1,False,False,0,"facts were there, model declined"
+before,qst_0220,semantic,False,True,False,True,False,False,1,1,3,4,False,False,0,"document found, facts not among the text shown"
+before,qst_0457,miscellaneous,False,False,False,False,False,False,1,1,4,4,False,False,3,"facts were there, model wrong"
+before,qst_0020,basic,False,False,False,False,False,True,1,1,2,3,False,False,1,"document found, facts not among the text shown"
+before,qst_0401,constrained,False,False,False,False,False,True,1,1,4,9,False,False,0,"document found, facts not among the text shown"
+before,qst_0023,basic,False,True,False,True,False,False,1,1,5,5,False,False,0,"facts were there, model declined"
+before,qst_0432,completeness,False,True,False,False,False,False,4,6,1,1,False,False,0,"facts were there, model declined"
+before,qst_0335,intra_document_reasoning,False,False,False,True,False,False,1,1,2,2,False,False,1,"facts were there, model wrong"
+before,qst_0201,semantic,False,True,False,True,False,False,0,1,0,3,False,False,0,search missed a needed document
+before,qst_0344,project_related,False,True,False,True,False,False,3,4,2,10,False,False,0,search missed a needed document
+before,qst_0018,basic,False,True,False,True,False,False,1,1,0,1,False,False,0,"document found, facts not among the text shown"
+before,qst_0219,semantic,False,True,False,True,False,False,0,1,0,1,False,False,0,search missed a needed document
+before,qst_0092,basic,False,False,False,True,True,False,0,1,2,3,False,False,0,search missed a needed document
+before,qst_0238,semantic,False,True,False,True,False,False,1,1,9,12,False,False,0,"document found, facts not among the text shown"
+before,qst_0322,intra_document_reasoning,False,False,False,False,False,False,1,1,1,2,False,False,1,"document found, facts not among the text shown"
+before,qst_0277,semantic,False,False,False,True,False,False,0,1,2,4,False,False,0,search missed a needed document
+before,qst_0346,project_related,False,False,False,True,True,True,2,3,4,7,True,False,1,no employee may open a needed document
+before,qst_0190,semantic,False,True,False,False,False,False,0,1,0,2,False,False,0,search missed a needed document
+before,qst_0437,completeness,False,True,False,True,False,False,0,9,0,2,False,False,0,search missed a needed document
+before,qst_0476,high_level,False,False,False,False,False,True,0,0,3,3,False,False,2,"facts were there, model wrong"
+before,qst_0077,basic,False,False,False,True,False,True,0,1,0,1,False,False,0,search missed a needed document
+before,qst_0284,semantic,False,True,False,True,False,False,1,1,1,1,False,False,0,"facts were there, model declined"
+before,qst_0180,semantic,False,False,False,True,True,True,1,1,0,3,False,False,0,"document found, facts not among the text shown"
+before,qst_0303,intra_document_reasoning,False,False,False,False,False,False,1,1,1,3,False,False,1,"document found, facts not among the text shown"
+before,qst_0112,basic,False,True,False,True,False,False,0,1,0,1,True,False,0,no employee may open a needed document
+before,qst_0393,constrained,False,False,False,False,False,True,2,2,5,9,False,False,3,"document found, facts not among the text shown"
+before,qst_0262,semantic,False,True,False,True,False,False,0,1,3,10,False,False,0,search missed a needed document
+before,qst_0418,conflicting_info,False,False,False,True,True,False,2,2,4,10,False,False,0,"document found, facts not among the text shown"
+before,qst_0132,basic,False,False,False,False,False,True,1,1,2,2,False,False,0,"facts were there, model wrong"
+before,qst_0193,semantic,False,True,False,True,False,False,1,1,1,1,False,False,0,"facts were there, model declined"
+before,qst_0377,project_related,False,False,False,False,False,True,3,6,7,15,False,False,3,search missed a needed document
+before,qst_0192,semantic,False,True,False,True,False,False,1,1,4,4,False,False,0,"facts were there, model declined"
+before,qst_0337,intra_document_reasoning,False,False,True,False,False,False,1,1,1,2,False,False,0,"document found, facts not among the text shown"
+before,qst_0016,basic,False,False,False,False,False,True,0,1,1,1,False,False,0,"facts were there, model wrong"
+before,qst_0402,constrained,False,True,False,True,False,False,2,2,10,15,False,False,0,"document found, facts not among the text shown"
+before,qst_0061,basic,False,False,False,False,False,True,0,1,2,3,False,False,0,search missed a needed document
+before,qst_0260,semantic,False,True,False,True,False,False,0,1,1,2,False,False,0,search missed a needed document
+before,qst_0351,project_related,False,False,False,True,True,True,3,4,9,11,False,False,0,search missed a needed document
+before,qst_0121,basic,False,False,False,True,False,False,0,1,0,1,False,False,0,search missed a needed document
+before,qst_0429,conflicting_info,False,False,False,False,False,False,2,2,2,8,False,False,2,"document found, facts not among the text shown"
+before,qst_0187,semantic,False,False,False,True,True,True,0,1,1,3,False,False,2,search missed a needed document
+before,qst_0480,high_level,False,True,False,True,False,False,0,0,0,1,False,False,0,"document found, facts not among the text shown"
+before,qst_0387,constrained,False,False,False,True,False,False,1,1,3,8,False,False,2,"document found, facts not among the text shown"
+before,qst_0298,semantic,False,False,False,False,False,True,0,1,1,2,False,False,0,search missed a needed document
+before,qst_0369,project_related,False,False,False,False,False,True,2,6,4,9,False,False,5,search missed a needed document
+before,qst_0444,completeness,False,False,False,True,True,True,2,6,26,43,False,True,14,search missed a needed document
+before,qst_0290,semantic,False,False,False,False,False,True,1,1,1,2,False,False,0,"document found, facts not among the text shown"
+before,qst_0200,semantic,False,True,False,True,False,False,0,1,0,2,True,False,0,no employee may open a needed document
+before,qst_0174,basic,False,True,False,True,False,False,1,1,2,11,False,False,0,"document found, facts not among the text shown"
+before,qst_0370,project_related,False,False,False,False,False,False,2,5,9,24,False,False,3,search missed a needed document
+before,qst_0263,semantic,False,False,False,False,False,True,0,1,2,2,False,False,1,"facts were there, model wrong"
+before,qst_0405,constrained,False,False,False,False,False,True,1,2,1,6,False,False,1,search missed a needed document
+before,qst_0240,semantic,False,True,False,True,False,False,0,1,1,4,False,False,0,search missed a needed document
+before,qst_0423,conflicting_info,False,False,False,False,False,True,2,2,3,5,False,False,1,"document found, facts not among the text shown"
+before,qst_0334,intra_document_reasoning,False,False,False,True,True,True,1,1,1,4,False,False,1,"document found, facts not among the text shown"
+before,qst_0075,basic,False,False,False,False,False,True,1,1,1,2,False,False,1,"document found, facts not among the text shown"
+before,qst_0448,completeness,False,True,False,True,False,False,0,7,0,3,False,True,0,search missed a needed document
+before,qst_0234,semantic,False,False,False,True,False,False,1,1,3,3,False,False,0,"facts were there, model wrong"
+before,qst_0487,info_not_found,False,False,False,True,True,True,0,0,0,1,False,False,0,answered a question that no document answers
+before,qst_0177,semantic,False,True,False,True,False,False,1,1,3,3,False,False,0,"facts were there, model declined"
+before,qst_0147,basic,False,True,False,True,False,False,0,1,0,2,False,False,0,search missed a needed document
+before,qst_0178,semantic,False,True,False,True,False,False,0,1,0,2,False,False,0,search missed a needed document
+before,qst_0002,basic,False,True,False,True,False,False,0,1,0,2,False,False,0,search missed a needed document
+before,qst_0471,high_level,False,False,False,False,False,False,0,0,1,1,False,False,0,"facts were there, model wrong"
+before,qst_0065,basic,False,False,False,True,False,False,1,1,0,2,False,False,0,"document found, facts not among the text shown"
+before,qst_0356,project_related,False,False,False,False,False,False,2,4,2,4,False,False,2,search missed a needed document
+before,qst_0036,basic,False,True,False,True,False,False,1,1,6,7,False,False,0,"document found, facts not among the text shown"
+before,qst_0413,conflicting_info,False,False,False,False,False,True,2,2,2,8,False,False,1,"document found, facts not among the text shown"
+before,qst_0243,semantic,False,True,False,True,False,False,0,1,0,3,False,False,0,search missed a needed document
+before,qst_0064,basic,False,False,False,False,False,True,0,1,3,3,False,False,0,"facts were there, model wrong"
+before,qst_0110,basic,False,True,False,True,False,False,1,1,0,2,False,False,0,"document found, facts not among the text shown"
+before,qst_0320,intra_document_reasoning,False,False,False,True,True,True,1,1,3,3,False,False,1,"facts were there, model wrong"
+before,qst_0250,semantic,False,True,False,True,False,False,0,1,0,2,False,False,0,search missed a needed document
+before,qst_0362,project_related,False,False,False,True,False,False,1,9,3,13,False,False,3,search missed a needed document
+before,qst_0074,basic,False,False,False,True,False,False,1,1,3,3,False,False,2,"facts were there, model wrong"
+before,qst_0272,semantic,False,True,False,True,False,False,1,1,1,1,False,False,0,"facts were there, model declined"

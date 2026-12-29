@@ -1,0 +1,381 @@
+{
+ "practice": {
+  "as it is": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 52,
+   "should be declined": 113,
+   "were declined": 68,
+   "precision of declining": 0.8,
+   "recall of declining": 0.602
+  },
+  "words 0.4": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 49,
+   "should be declined": 113,
+   "were declined": 71,
+   "precision of declining": 0.78,
+   "recall of declining": 0.628
+  },
+  "words 0.4 and model": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 52,
+   "should be declined": 113,
+   "were declined": 70,
+   "precision of declining": 0.805,
+   "recall of declining": 0.619
+  },
+  "words 0.4 or model": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 48,
+   "should be declined": 113,
+   "were declined": 80,
+   "precision of declining": 0.792,
+   "recall of declining": 0.708
+  },
+  "words 0.45": {
+   "right answers left": 98,
+   "could be answered": 168,
+   "wrong answers left there": 49,
+   "should be declined": 113,
+   "were declined": 76,
+   "precision of declining": 0.784,
+   "recall of declining": 0.673
+  },
+  "words 0.45 and model": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 52,
+   "should be declined": 113,
+   "were declined": 71,
+   "precision of declining": 0.807,
+   "recall of declining": 0.628
+  },
+  "words 0.45 or model": {
+   "right answers left": 98,
+   "could be answered": 168,
+   "wrong answers left there": 48,
+   "should be declined": 113,
+   "were declined": 84,
+   "precision of declining": 0.792,
+   "recall of declining": 0.743
+  },
+  "words 0.5": {
+   "right answers left": 94,
+   "could be answered": 168,
+   "wrong answers left there": 45,
+   "should be declined": 113,
+   "were declined": 81,
+   "precision of declining": 0.736,
+   "recall of declining": 0.717
+  },
+  "words 0.5 and model": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 52,
+   "should be declined": 113,
+   "were declined": 73,
+   "precision of declining": 0.811,
+   "recall of declining": 0.646
+  },
+  "words 0.5 or model": {
+   "right answers left": 94,
+   "could be answered": 168,
+   "wrong answers left there": 44,
+   "should be declined": 113,
+   "were declined": 87,
+   "precision of declining": 0.744,
+   "recall of declining": 0.77
+  },
+  "words 0.55": {
+   "right answers left": 88,
+   "could be answered": 168,
+   "wrong answers left there": 42,
+   "should be declined": 113,
+   "were declined": 85,
+   "precision of declining": 0.691,
+   "recall of declining": 0.752
+  },
+  "words 0.55 and model": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 52,
+   "should be declined": 113,
+   "were declined": 75,
+   "precision of declining": 0.815,
+   "recall of declining": 0.664
+  },
+  "words 0.55 or model": {
+   "right answers left": 88,
+   "could be answered": 168,
+   "wrong answers left there": 41,
+   "should be declined": 113,
+   "were declined": 89,
+   "precision of declining": 0.695,
+   "recall of declining": 0.788
+  },
+  "words 0.6": {
+   "right answers left": 85,
+   "could be answered": 168,
+   "wrong answers left there": 39,
+   "should be declined": 113,
+   "were declined": 88,
+   "precision of declining": 0.667,
+   "recall of declining": 0.779
+  },
+  "words 0.6 and model": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 52,
+   "should be declined": 113,
+   "were declined": 75,
+   "precision of declining": 0.815,
+   "recall of declining": 0.664
+  },
+  "words 0.6 or model": {
+   "right answers left": 85,
+   "could be answered": 168,
+   "wrong answers left there": 38,
+   "should be declined": 113,
+   "were declined": 92,
+   "precision of declining": 0.672,
+   "recall of declining": 0.814
+  },
+  "fit 1.9": {
+   "right answers left": 94,
+   "could be answered": 168,
+   "wrong answers left there": 48,
+   "should be declined": 113,
+   "were declined": 81,
+   "precision of declining": 0.757,
+   "recall of declining": 0.717
+  },
+  "fit 1.95": {
+   "right answers left": 94,
+   "could be answered": 168,
+   "wrong answers left there": 46,
+   "should be declined": 113,
+   "were declined": 81,
+   "precision of declining": 0.743,
+   "recall of declining": 0.717
+  },
+  "fit 2.0": {
+   "right answers left": 94,
+   "could be answered": 168,
+   "wrong answers left there": 44,
+   "should be declined": 113,
+   "were declined": 83,
+   "precision of declining": 0.735,
+   "recall of declining": 0.735
+  },
+  "fit 2.05": {
+   "right answers left": 94,
+   "could be answered": 168,
+   "wrong answers left there": 42,
+   "should be declined": 113,
+   "were declined": 86,
+   "precision of declining": 0.729,
+   "recall of declining": 0.761
+  },
+  "fit 2.1": {
+   "right answers left": 94,
+   "could be answered": 168,
+   "wrong answers left there": 42,
+   "should be declined": 113,
+   "were declined": 88,
+   "precision of declining": 0.733,
+   "recall of declining": 0.779
+  },
+  "fit 2.15": {
+   "right answers left": 94,
+   "could be answered": 168,
+   "wrong answers left there": 41,
+   "should be declined": 113,
+   "were declined": 93,
+   "precision of declining": 0.738,
+   "recall of declining": 0.823
+  },
+  "fit 2.2": {
+   "right answers left": 92,
+   "could be answered": 168,
+   "wrong answers left there": 39,
+   "should be declined": 113,
+   "were declined": 95,
+   "precision of declining": 0.72,
+   "recall of declining": 0.841
+  },
+  "fit 2.25": {
+   "right answers left": 90,
+   "could be answered": 168,
+   "wrong answers left there": 38,
+   "should be declined": 113,
+   "were declined": 97,
+   "precision of declining": 0.708,
+   "recall of declining": 0.858
+  },
+  "fit 2.3": {
+   "right answers left": 89,
+   "could be answered": 168,
+   "wrong answers left there": 36,
+   "should be declined": 113,
+   "were declined": 98,
+   "precision of declining": 0.695,
+   "recall of declining": 0.867
+  },
+  "fit 2.35": {
+   "right answers left": 89,
+   "could be answered": 168,
+   "wrong answers left there": 35,
+   "should be declined": 113,
+   "were declined": 101,
+   "precision of declining": 0.697,
+   "recall of declining": 0.894
+  },
+  "fit 2.4": {
+   "right answers left": 89,
+   "could be answered": 168,
+   "wrong answers left there": 34,
+   "should be declined": 113,
+   "were declined": 103,
+   "precision of declining": 0.696,
+   "recall of declining": 0.912
+  },
+  "model": {
+   "right answers left": 99,
+   "could be answered": 168,
+   "wrong answers left there": 51,
+   "should be declined": 113,
+   "were declined": 79,
+   "precision of declining": 0.814,
+   "recall of declining": 0.699
+  }
+ },
+ "chosen": "words 0.45 or model",
+ "new questions": {
+  "as it is": {
+   "right answers left": 86,
+   "could be answered": 140,
+   "wrong answers left there": 44,
+   "should be declined": 95,
+   "were declined": 54,
+   "precision of declining": 0.844,
+   "recall of declining": 0.568
+  },
+  "words 0.45 or model": {
+   "right answers left": 80,
+   "could be answered": 140,
+   "wrong answers left there": 31,
+   "should be declined": 95,
+   "were declined": 73,
+   "precision of declining": 0.716,
+   "recall of declining": 0.768
+  },
+  "fit 2.15": {
+   "right answers left": 80,
+   "could be answered": 140,
+   "wrong answers left there": 34,
+   "should be declined": 95,
+   "were declined": 79,
+   "precision of declining": 0.752,
+   "recall of declining": 0.832
+  }
+ },
+ "new questions, none left out": {
+  "as it is": {
+   "right answers left": 88,
+   "could be answered": 146,
+   "wrong answers left there": 47,
+   "should be declined": 106,
+   "were declined": 58,
+   "precision of declining": 0.841,
+   "recall of declining": 0.547
+  },
+  "words 0.45 or model": {
+   "right answers left": 82,
+   "could be answered": 146,
+   "wrong answers left there": 34,
+   "should be declined": 106,
+   "were declined": 79,
+   "precision of declining": 0.725,
+   "recall of declining": 0.745
+  },
+  "fit 2.15": {
+   "right answers left": 82,
+   "could be answered": 146,
+   "wrong answers left there": 37,
+   "should be declined": 106,
+   "were declined": 89,
+   "precision of declining": 0.767,
+   "recall of declining": 0.84
+  }
+ },
+ "as a warning": {
+  "practice, with_access": {
+   "asked": 177,
+   "declined": 26,
+   "before": {
+    "wrong without a warning": 40,
+    "wrong with a warning": 12,
+    "right without a warning": 93,
+    "right with a warning": 6
+   },
+   "now": {
+    "wrong without a warning": 33,
+    "wrong with a warning": 19,
+    "right without a warning": 88,
+    "right with a warning": 11
+   }
+  },
+  "practice, without_access": {
+   "asked": 104,
+   "declined": 59,
+   "before": {
+    "wrong without a warning": 33,
+    "wrong with a warning": 7,
+    "right without a warning": 5,
+    "right with a warning": 0
+   },
+   "now": {
+    "wrong without a warning": 12,
+    "wrong with a warning": 28,
+    "right without a warning": 4,
+    "right with a warning": 1
+   }
+  },
+  "new questions, with_access": {
+   "asked": 146,
+   "declined": 16,
+   "before": {
+    "wrong without a warning": 31,
+    "wrong with a warning": 13,
+    "right without a warning": 80,
+    "right with a warning": 6
+   },
+   "now": {
+    "wrong without a warning": 22,
+    "wrong with a warning": 22,
+    "right without a warning": 74,
+    "right with a warning": 12
+   }
+  },
+  "new questions, without_access": {
+   "asked": 89,
+   "declined": 48,
+   "before": {
+    "wrong without a warning": 27,
+    "wrong with a warning": 12,
+    "right without a warning": 1,
+    "right with a warning": 1
+   },
+   "now": {
+    "wrong without a warning": 10,
+    "wrong with a warning": 29,
+    "right without a warning": 0,
+    "right with a warning": 2
+   }
+  }
+ }
+}

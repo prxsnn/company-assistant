@@ -1,13 +1,13 @@
 {
   "documents": 511962,
-  "distinct reader lists": 84632,
+  "distinct reader lists": 84675,
   "people": 167,
   "readable by everyone": 0.4509,
   "share each person can read": {
-    "ava_chen": 0.7257,
-    "noah_patel": 0.5726,
-    "marissa_cole": 0.731,
-    "laura_bennett": 0.7623,
+    "ava_chen": 0.7252,
+    "noah_patel": 0.5724,
+    "marissa_cole": 0.7309,
+    "laura_bennett": 0.7618,
     "nobody": 0.0
   },
   "groups": {

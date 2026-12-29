@@ -9,6 +9,7 @@ import json
 import shutil
 import sys
 import time
+from importlib import import_module
 from pathlib import Path
 
 import numpy as np
@@ -22,7 +23,10 @@ from company_assistant.permissions import COMPANY, Permissions
 from company_assistant.questions import recall
 from company_assistant.rerank import LARGE, SMALL, Reranker
 
+FIRST = import_module("02_search").FIRST
+
 DATA, INDEX = Path("data/wixqa"), Path("index-wix")
+OUT = Path("results/real_questions.json")
 SETS = {"written by customers": "wixqa_expertwritten", "shortened chats": "wixqa_simulated"}
 
 
@@ -36,15 +40,18 @@ def main(with_large: bool) -> None:
     everyone = Permissions([[COMPANY]], np.zeros(len(rows), dtype=np.int32), {"reader": reader})
     library = Library(INDEX / "documents.db", Lexical.load(INDEX / "bm25"), everyone)
     dense = Dense.load(INDEX / "dense")
-    steps = {"keywords": (None, None), "+ meaning": (dense, None), "+ small model": (dense, SMALL)}
+    steps = {"keywords": (None, None), "+ meaning": (dense, None), "+ small model": (dense, FIRST)}
+    steps["+ new small model"] = (dense, SMALL)
     if with_large:
         steps["+ large model"] = (dense, LARGE)
-    out = {}
+    out = json.loads(OUT.read_text()) if OUT.exists() else {}
     for label, folder in SETS.items():
         table = pd.read_json(DATA / folder / "test.jsonl", lines=True)
         gold = [[place[i] for i in ast.literal_eval(str(ids))] for ids in table["article_ids"]]
-        out[label] = {"questions": len(table)}
+        out.setdefault(label, {"questions": len(table)})
         for name, (library.dense, size) in steps.items():
+            if name in out[label]:
+                continue  # finished in an earlier run
             library.reranker = Reranker(size) if size else None
             begin, values = time.time(), []
             for question, right in zip(table["question"], gold, strict=True):
@@ -53,7 +60,7 @@ def main(with_large: bool) -> None:
             values = np.array(values).mean(0).round(4).tolist()
             out[label][name] = dict(zip(("recall@1", "recall@5", "recall@10"), values, strict=True))
             print(label, name, out[label][name], round(time.time() - begin), "s", flush=True)
-            Path("results/real_questions.json").write_text(json.dumps(out, indent=1))
+            OUT.write_text(json.dumps(out, indent=1))
 
 
 if __name__ == "__main__":

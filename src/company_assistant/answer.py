@@ -52,10 +52,24 @@ _QUOTE = re.compile(r"[\"“]([^\"“”]+)[\"”]")
 # What can be wrong in a costly way: numbers, and names such as dp-132-usw or max_file_size.
 _NUMBER = re.compile(r"\d+(?:[.,:]\d+)*")
 _NAME = re.compile(r"[a-z0-9]+(?:[-_][a-z0-9]+)+", re.I)
+_ADDRESS = re.compile(r"(?:\b[a-z][a-z0-9+.-]*://|\bwww\.)[^\s<>\"'`)\]]+", re.I)
 _AMOUNT = re.compile(
     r"\d+(?:st|nd|rd|th)?(?:-[a-z]+)+", re.I
 )  # 95th-percentile or 7-day, not a name
 _WORDS = "zero one two three four five six seven eight nine ten eleven twelve".split()
+_SPELLED = re.compile(rf"\b(?:{'|'.join(_WORDS)})\b", re.I)
+# Units that people write in several ways, with their size in the smallest one of their kind.
+_UNITS = {
+    "time": {
+        r"ms|msecs?|milliseconds?": 1, r"s|secs?|seconds?": 1000, r"mins?|minutes?": 60_000,
+        r"h|hrs?|hours?": 3_600_000, r"days?": 86_400_000, r"weeks?": 604_800_000,
+    },
+    "size": {r"[kK]i?B": 1, r"[mM]i?B": 1000, r"[gG]i?B": 1e6, r"[tT]i?B": 1e9},
+    "share": {r"%|percent|per cent": 1},
+    "count": {r"[kK]|thousand": 1e3, r"M|million": 1e6, r"B|billion": 1e9},
+}  # fmt: skip
+_UNIT = {re.compile(rf"[\s-]?(?:{u})(?![^\W_])"): (kind, size)
+         for kind, units in _UNITS.items() for u, size in units.items()}  # fmt: skip
 
 
 @dataclass(frozen=True)
@@ -67,6 +81,9 @@ class Source:
     kind: str
     changed: str
     text: str
+
+
+LOWEST_FIT = 2.15  # below it an answer gets a warning, decision 48
 
 
 @dataclass
@@ -82,10 +99,16 @@ class Answer:
     declined: bool
     claims: list[Claim] = field(default_factory=list)
     not_stated: list[str] = field(default_factory=list)  # details of the question in no source
+    fit: float | None = None  # how well the best named source fits the question
 
     @property
     def supported(self) -> bool:
         return all(c.problem is None for c in self.claims)
+
+    @property
+    def other_case(self) -> bool:
+        """The sources fit the question so loosely that they may be about another case."""
+        return self.fit is not None and self.fit < LOWEST_FIT
 
 
 class ModelError(Exception):
@@ -108,6 +131,29 @@ def prompt(question: str, sources: list[Source]) -> str:
     return "Sources:\n\n" + "\n\n".join(parts) + f"\n\nQuestion: {question}"
 
 
+def known_addresses(reply: str, question: str, sources: list[Source]) -> str:
+    """Take out pictures, and every web address that does not stand in a source letter by letter.
+
+    A sentence planted in a shared document can tell the model to write an address with other people's
+    secrets at its end. Whoever opens that address sends them away, and a page that shows pictures even
+    opens it by itself. An address that was only copied carries nothing new.
+    """
+    given = "\n".join([question, *(f"{s.title}\n{s.text}" for s in sources)])
+
+    def keep(found: re.Match) -> str:
+        address = found[0].rstrip(".,;:!?*_")
+        whole = re.search(rf"{re.escape(address)}(?![\w/?&=%#-])", given)
+        return found[0] if whole else "(address removed)" + found[0][len(address) :]
+
+    return _ADDRESS.sub(keep, reply.replace("![", "["))
+
+
+def as_plain_text(text: str) -> str:
+    """For a page that draws Markdown: no pictures, links or HTML from a document or a model."""
+    text = text.replace("&", "&amp;").replace("<", "&lt;")
+    return re.sub(r"\](?=\s*[(:])", "] ", text).replace("![", "! [")
+
+
 def _squeezed(text: str) -> str:
     """Only letters and digits, so that 'KV cache', 'kv-cache' and 'KV_cache' are the same."""
     return re.sub(r"[\W_]", "", text.lower())
@@ -118,8 +164,24 @@ def _numbers(text: str) -> set[str]:
     return {n.replace(",", "") for n in _NUMBER.findall(text)} | spelled
 
 
+def _amounts(text: str) -> list[tuple[str, tuple[str, float] | None]]:
+    """Each number of a text, and what it measures: 2 hours and 120 minutes are the same."""
+    out = []
+    for n in _NUMBER.finditer(text):
+        number = n[0].replace(",", "")
+        unit = next((u for look, u in _UNIT.items() if look.match(text, n.end())), None)
+        plain = re.fullmatch(r"\d+(?:\.\d+)?", number)
+        unit = unit or ("count", 1)
+        amount = (unit[0], round(float(number) * unit[1], 6)) if plain else None
+        out.append((n[0], amount))
+    return out
+
+
 def missing(claim: str, evidence: str) -> list[str]:
-    """The numbers and technical names of a claim that are nowhere in the evidence."""
+    """The numbers and technical names of a claim that are nowhere in the evidence.
+
+    A number with a unit must stand there with the same unit, or as the same amount in another one.
+    """
     names = [n for n in _NAME.findall(claim) if re.search(r"[a-z]", n, re.I)]
     names = [n for n in names if re.search(r"[\d_]", n) and not _AMOUNT.fullmatch(n)]
     squeezed = _squeezed(evidence)
@@ -127,9 +189,17 @@ def missing(claim: str, evidence: str) -> list[str]:
     for name in names:
         claim = claim.replace(name, " ")
     known = _numbers(evidence)
-    return lost + [
-        n for n in dict.fromkeys(_NUMBER.findall(claim)) if n.replace(",", "") not in known
-    ]
+    there = _amounts(_SPELLED.sub(lambda w: str(_WORDS.index(w[0].lower())), evidence))
+    same = {amount for _, amount in there}
+    # Without a unit, as in "30 to 60 minutes" or a table, the number alone has to do.
+    bare = {
+        n.replace(",", "") for n, a in there if not a or a == ("count", float(n.replace(",", "")))
+    }
+    for n, amount in _amounts(claim):
+        measured = amount and amount[0] != "count"
+        if not (amount and amount in same or n.replace(",", "") in (bare if measured else known)):
+            lost.append(n)
+    return list(dict.fromkeys(lost))
 
 
 def _claims(paragraph: str) -> list[Claim]:
@@ -173,9 +243,30 @@ def not_stated(steps: str, sources: list[Source]) -> tuple[list[str], int]:
     return [detail for detail, found in proven.items() if not found], len(proven)
 
 
+def named(reply: str, count: int) -> list[int]:
+    """The sources that a reply points to, in its details and its answer."""
+    reply = _OTHER_CITE.sub(r"[\1]", reply.replace("\u2011", "-"))
+    steps, found, answer = reply.partition("ANSWER:")
+    text = (answer if found else steps) + " ".join(proof for _, proof in _DETAIL.findall(steps))
+    return sorted({n for n in map(int, _CITE.findall(text)) if 1 <= n <= count})
+
+
+def _name_sources(claims: list[Claim], steps: str) -> str:
+    """Give an answer without citations the sources that its details name, and return their marks."""
+    proofs = [proof for _, proof in _DETAIL.findall(steps)]
+    named = list(dict.fromkeys(int(n) for proof in proofs for n in _CITE.findall(proof)))
+    marks = "".join(f"[{n}]" for n in named)
+    for claim in claims:
+        claim.cites = list(named)
+    if marks:
+        claims[-1].text += f" {marks}"
+    return f" {marks}" if marks else ""
+
+
 def check(reply: str, question: str, sources: list[Source]) -> Answer:
     """Split a reply into claims and look for the evidence of each."""
     reply = _OTHER_CITE.sub(r"[\1]", reply.replace("‑", "-"))
+    reply = known_addresses(reply, question, sources)
     steps, found, answer = reply.partition("ANSWER:")
     reply = (answer if found else steps).strip().strip("*").strip()
     unstated, details = not_stated(steps, sources) if found else ([], 0)
@@ -185,6 +276,10 @@ def check(reply: str, question: str, sources: list[Source]) -> Answer:
     if not reply or NOT_FOUND in reply or other_case:  # some explain first, and then give up
         return Answer("", declined=True, not_stated=unstated)
     claims = [c for paragraph in reply.split("\n") for c in _claims(paragraph)]
+    if claims and not any(c.cites for c in claims):
+        # A small model forgets to cite in one of four answers. But its step 1 says where it found the
+        # case, so the numbers are looked for there, and the reader sees where to look.
+        reply += _name_sources(claims, steps)
     for claim in claims:
         real = [c for c in claim.cites if 1 <= c <= len(sources)]
         bare = re.sub(r"^\d+\.\s", "", _CITE.sub("", claim.text))  # the number of a list item
@@ -239,7 +334,7 @@ class ChatModel:
 
     async def write(self, system: str, prompt: str) -> str:
         messages = [{"role": "system", "content": system}, {"role": "user", "content": prompt}]
-        # With 8 sources of 2,400 characters, 2,000 more tokens still fit Groq's 8,000 a minute.
+        # With 19,200 characters of sources, 2,000 more tokens still fit Groq's 8,000 a minute.
         body = {"model": self.model, "temperature": 0, "max_tokens": 2000, "messages": messages}
         body |= effort(self.model)
         try:

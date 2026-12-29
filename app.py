@@ -16,10 +16,11 @@ os.environ.setdefault("GRADIO_ANALYTICS_ENABLED", "False")
 import gradio as gr
 
 from company_assistant.answer import NOTHING, ModelError
+from company_assistant.answer import as_plain_text as plain
 from company_assistant.app import assistant_from_environment
 from company_assistant.assistant import Reply
 from company_assistant.build import main as build
-from company_assistant.rerank import Reranker, TorchReranker
+from company_assistant.rerank import DEEP, NoGpu, Reranker, TorchReranker
 
 INDEX = Path(os.environ.get("INDEX", "index"))
 if not INDEX.exists():
@@ -30,17 +31,19 @@ if not INDEX.exists():
 class SharedGpu:
     """The large second look on a free shared GPU, and the small one when no GPU is free."""
 
+    look = DEEP
+
     def __init__(self):
         import spaces
 
-        self.large, self.small = spaces.GPU(duration=15)(TorchReranker().scores), Reranker()
+        self.large, self.instead = spaces.GPU(duration=15)(TorchReranker().scores), Reranker()
 
     def scores(self, query: str, passages: list[str]):
         try:
             return self.large(query, passages)
         except Exception as error:  # the daily minutes are used up, or the queue is too long
             print("no GPU:", type(error).__name__, flush=True)
-            return self.small.scores(query, passages)
+            raise NoGpu from error
 
 
 ASSISTANT = assistant_from_environment(SharedGpu() if os.environ.get("SPACES_ZERO_GPU") else None)
@@ -66,8 +69,8 @@ EXAMPLES = [
 ]
 INTRO = """# Company assistant
 Ask about {n:,} documents of a simulated company: chats, emails, tickets, code reviews and files.
-Each person gets an answer only from what **they** may open. Every sentence names its source, and every number in it is
-checked against that source."""
+Each person gets an answer only from what **they** may open. Each answer names its sources, and every number in it is
+checked against them."""
 
 
 def label(person: str) -> str:
@@ -83,16 +86,22 @@ def shown(reply: Reply) -> tuple[str, str]:
         body = NOTHING
     else:
         body = " ".join(
-            c.text + (f" ⚠️ *{c.problem}*" if c.problem else "") for c in reply.answer.claims
+            plain(c.text) + (f" ⚠️ *{plain(c.problem)}*" if c.problem else "")
+            for c in reply.answer.claims
         )
+        if reply.answer.other_case:
+            body = (
+                "⚠️ *The best source here fits the question only loosely. "
+                f"It may be about another case.*\n\n{body}"
+            )
         if reply.answer.not_stated:
-            lost = ", ".join(f"“{d}”" for d in reply.answer.not_stated)
+            lost = ", ".join(f"“{plain(d)}”" for d in reply.answer.not_stated)
             body = (
                 f"⚠️ *No source here states {lost}, so check that this is the right case.*\n\n{body}"
             )
         cited = {n for c in reply.answer.claims for n in c.cites}
         rows = [
-            f"{n}. **{s.title}** ({s.kind}{', ' + s.changed if s.changed else ''})"
+            f"{n}. **{plain(s.title)}** ({s.kind}{', ' + s.changed if s.changed else ''})"
             for n, s in enumerate(reply.sources, 1)
             if n in cited
         ]
@@ -101,7 +110,7 @@ def shown(reply: Reply) -> tuple[str, str]:
     for s in reply.trace:
         what = ", ".join(s.get("words", s.get("problems", [])))
         lines.append(
-            f"- **{s['step']}** {s.get('seconds', '')} {'s' if 'seconds' in s else ''} {what}"
+            f"- **{s['step']}** {s.get('seconds', '')} {'s' if 'seconds' in s else ''} {plain(what)}"
         )
     return head + body, "\n".join(lines)
 

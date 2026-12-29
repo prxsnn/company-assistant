@@ -40,6 +40,7 @@ Good to know before you share the link:
   when all models of the first key are over their limit. Free models there can be down for hours: on December 24, 2026, the one used in
   the experiments was.
 - The GPU has free minutes for each visitor. When they are used up, the small model takes over on the CPU.
+- After an answer is written, one more small check runs on the CPU, about a second. The variable `FIT_CHECK` set to `off` turns it off.
 - A Space without visitors goes to sleep and builds the index again when it wakes up. Open it before an interview.
 - If the start takes too long, set the *variable* `DOCUMENTS` to `100000`.
 - The Space pins PyTorch 2.13.0, since ZeroGPU supports only some versions.

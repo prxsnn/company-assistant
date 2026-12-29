@@ -65,7 +65,14 @@ folders:
   jira/ops-requests: [engineering, it, leadership]
   jira/internal-support: [company]
 
-# A page marked "restricted" is for the team that owns it, not for the whole folder.
+# Labels on the document itself. People write them freely: "restricted", "restricted (security/legal)", "private",
+# "team-only". Only the labels in this list ask for nothing. Every other one closes the document, so a new spelling
+# can hide too much, but never show too much.
+label_fields: [confidentiality, visibility, confidential, sensitive, sensitivity]
+open_labels: ["", "none", "false", "no", "internal", "public", "company", "company-internal", "org-wide", "cross-functional",
+  "customer-visible", "customer-facing", "non-sensitive", "normal", "low"]
+
+# A closed document is for these groups and the team that owns it, as far as its folder lets them in.
 restricted: [security, legal, leadership]
 owner_teams:
   engineering: engineering

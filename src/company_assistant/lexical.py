@@ -40,34 +40,65 @@ def build(
     }
 
 
+def rare(frequency: int, size: int) -> float:
+    """How much a term says when it stands in so many of the documents. A term that is nowhere yet, such
+    as the name of a new project, is the rarest of all."""
+    return float(np.log1p((size - frequency + 0.5) / (frequency + 0.5)))
+
+
+class View:
+    """The index as one person sees it.
+
+    How rare a word is, is counted only over the documents that this person may read. Counted over all of
+    them, the order of the results would say a little about the hidden ones.
+    """
+
+    def __init__(self, index: Lexical, allowed: np.ndarray):
+        self.index, self.allowed, self.size = index, allowed, int(allowed.sum())
+        self.known: dict[int, float] = {}
+
+    def rarity(self, term: int) -> float:
+        if term not in self.known:
+            documents = self.index.documents[self.index.part(term)]
+            self.known[term] = rare(int(self.allowed[documents].sum()), self.size)
+        return self.known[term]
+
+
 class Lexical:
     def __init__(self, arrays: dict[str, np.ndarray], size: int, mean: float):
         self.vocabulary, self.starts = arrays["vocabulary"], arrays["starts"]
         self.documents, self.weights = arrays["documents"], arrays["weights"]
         self.size, self.mean = size, mean
 
-    def scores(self, query: str) -> np.ndarray:
-        """BM25 score of every document."""
-        total = np.zeros(self.size, dtype=np.float32)
-        for term, repeat in terms(query).items():
-            place = np.searchsorted(self.vocabulary, np.uint64(term))
-            if place == len(self.vocabulary) or self.vocabulary[place] != np.uint64(term):
-                continue
-            part = slice(self.starts[place], self.starts[place + 1])
-            total[self.documents[part]] += repeat * self.weights[part]
-        return total
+    def part(self, term: int) -> slice:
+        """The place of a term in the posting list. Empty for a term that is nowhere."""
+        place = np.searchsorted(self.vocabulary, np.uint64(term))
+        if place == len(self.vocabulary) or self.vocabulary[place] != np.uint64(term):
+            return slice(0, 0)
+        return slice(self.starts[place], self.starts[place + 1])
 
     def rarity(self, term: int) -> float:
-        """How much a term says about a document. A term that is nowhere yet, such as the name of a
-        new project, is the rarest of all."""
-        place = np.searchsorted(self.vocabulary, np.uint64(term))
-        known = place < len(self.vocabulary) and self.vocabulary[place] == np.uint64(term)
-        frequency = self.starts[place + 1] - self.starts[place] if known else 0
-        return float(np.log1p((self.size - frequency + 0.5) / (frequency + 0.5)))
+        """How much a term says about a document, counted over all of them."""
+        part = self.part(term)
+        return rare(int(part.stop - part.start), self.size)
 
-    def text_scores(self, query: str, counted: list[Counter[int]]) -> np.ndarray:
+    def seen_by(self, allowed: np.ndarray) -> View:
+        return View(self, allowed)
+
+    def scores(self, query: str, view: View | None = None) -> np.ndarray:
+        """BM25 score of every document, for everybody or as one person sees it."""
+        total = np.zeros(self.size, dtype=np.float32)
+        for term, repeat in terms(query).items():
+            part = self.part(term)
+            share = view.rarity(term) / self.rarity(term) if view else 1.0
+            total[self.documents[part]] += repeat * share * self.weights[part]
+        return total
+
+    def text_scores(
+        self, query: str, counted: list[Counter[int]], view: View | None = None
+    ) -> np.ndarray:
         """The same score for documents that are not in the index yet, from their counted terms."""
-        wanted = {t: n * self.rarity(t) for t, n in terms(query).items()}
+        wanted = {t: n * (view or self).rarity(t) for t, n in terms(query).items()}
         out = np.zeros(len(counted), dtype=np.float32)
         for i, counts in enumerate(counted):
             slowdown = K1 * (1 - B + B * sum(counts.values()) / self.mean)

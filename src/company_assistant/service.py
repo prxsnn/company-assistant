@@ -135,7 +135,7 @@ def create_app(assistant: Assistant, tokens: Tokens, admin_key: str, audit: Path
                 503, "the language model did not answer, please try again"
             ) from error
         answer = reply.answer
-        sure = answer.supported and not answer.not_stated
+        sure = answer.supported and not answer.not_stated and not answer.other_case
         result = "declined" if answer.declined else "answered" if sure else "flagged"
         asked.labels(result).inc()
         for step in reply.trace:
@@ -147,6 +147,7 @@ def create_app(assistant: Assistant, tokens: Tokens, admin_key: str, audit: Path
             "answer": answer.text or NOTHING,
             "declined": answer.declined,
             "not_stated": answer.not_stated,
+            "maybe_other_case": answer.other_case,
             "claims": [vars(c) for c in answer.claims],
             "sources": [
                 {

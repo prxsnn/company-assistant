@@ -1,0 +1,85 @@
+{
+ "search, 282 test questions": {
+  "questions": 282,
+  "recall@8": {
+   "50 documents": 0.781,
+   "200 documents": 0.817,
+   "range of the gain": [
+    0.01,
+    0.063
+   ]
+  },
+  "recall@10": {
+   "50 documents": 0.798,
+   "200 documents": 0.822,
+   "range of the gain": [
+    0.003,
+    0.048
+   ]
+  },
+  "precision@8": {
+   "50 documents": 0.133,
+   "200 documents": 0.14,
+   "range of the gain": [
+    0.002,
+    0.011
+   ]
+  },
+  "best possible precision@8": {
+   "50 documents": 0.197,
+   "200 documents": 0.197,
+   "range of the gain": [
+    0.0,
+    0.0
+   ]
+  },
+  "MRR": {
+   "50 documents": 0.745,
+   "200 documents": 0.807,
+   "range of the gain": [
+    0.031,
+    0.093
+   ]
+  },
+  "nDCG@10": {
+   "50 documents": 0.73,
+   "200 documents": 0.785,
+   "range of the gain": [
+    0.03,
+    0.08
+   ]
+  },
+  "first result is right": {
+   "50 documents": 0.695,
+   "200 documents": 0.762,
+   "range of the gain": [
+    0.021,
+    0.11
+   ]
+  },
+  "every document in the 8": {
+   "50 documents": 0.73,
+   "200 documents": 0.77,
+   "range of the gain": [
+    0.011,
+    0.067
+   ]
+  }
+ },
+ "declining": {
+  "could be answered": {
+   "declined": 18,
+   "right": 102,
+   "wrong": 54
+  },
+  "could not be answered": {
+   "declined": 74,
+   "right": 5,
+   "wrong": 42
+  },
+  "precision of declining": 0.804,
+  "recall of declining": 0.612,
+  "F1 of declining": 0.695,
+  "answers that could be right but were declined": 0.103
+ }
+}

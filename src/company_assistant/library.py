@@ -18,15 +18,14 @@ from pathlib import Path
 
 import numpy as np
 
-from .dense import Dense
-from .lexical import Lexical, top
+from .dense import PASSAGE, Dense
+from .lexical import Lexical, View, top
 from .permissions import Permissions
-from .rerank import Reranker, TorchReranker, best_passage
+from .rerank import NoGpu, Reranker, TorchReranker, best_passage
 from .text import clean, terms
 
 FOUND = 500  # documents that keyword search hands on
-RERANKED = 50
-MEANING, SECOND_LOOK, EXTRA = 0.2, 0.5, 0.2  # shares of the score, chosen on the dev questions
+MEANING, EXTRA = 0.2, 0.2  # shares of the score, chosen on the dev questions
 
 
 @dataclass(frozen=True)
@@ -63,9 +62,12 @@ class Library:
         reranker: Reranker | TorchReranker | None = None,
     ):
         self.lexical, self.dense, self.reranker = lexical, dense, reranker
+        self.judge: Reranker | None = None  # for `fit`
         self.permissions = permissions
         self.lock = threading.Lock()
         self.db = sqlite3.connect(database, check_same_thread=False)
+        # Without this, SQLite only marks the space of a removed text as free, and the text stays in the file.
+        self.db.execute("PRAGMA secure_delete = ON")
         with self.db:
             self.db.execute(
                 "CREATE TABLE IF NOT EXISTS changes (number INTEGER PRIMARY KEY, id TEXT, "
@@ -101,10 +103,11 @@ class Library:
             allowed = self.permissions.allowed(person) & self.alive
             recent, recent_text = list(self.recent), list(self.recent_text)
         lap("permissions")
-        words = self._keyword(question, recent)
+        view = self.lexical.seen_by(allowed[: self.lexical.size])
+        words = self._keyword(question, recent, view)
         extra = " ".join(extra_terms)
         if extra:
-            words += EXTRA * self._keyword(extra, recent)
+            words += EXTRA * self._keyword(extra, recent, view)
         found = top(words, FOUND, allowed)
         lap("keywords")
         if not len(found):
@@ -117,33 +120,42 @@ class Library:
         order = np.argsort(-score, kind="stable")
         found, score = found[order], score[order]
         if self.reranker and second_look:
-            head = min(RERANKED, len(found))
-            rows = [self._row(int(n)) for n in found[:head]]
-            texts = [f"{r[2][:200]}\n{best_passage(self.lexical, question, r[3])}" for r in rows]
-            again = spread(self.reranker.scores(question, texts))
-            mixed = (1 - SECOND_LOOK) * spread(score[:head]) + SECOND_LOOK * again
-            order = np.argsort(-mixed, kind="stable")
-            found, score = found[order], mixed[order]
+            try:
+                found, score = self._look_again(self.reranker, question, view, found, score)
+            except NoGpu:
+                found, score = self._look_again(self.reranker.instead, question, view, found, score)
             lap("second look")
-        hits = [self.hit(int(n), float(s)) for n, s in zip(found[:k], score, strict=False)]
+        # Asked again, because access may have been taken away while the search was running.
+        hits = [
+            self.hit(int(n), float(s))
+            for n, s in zip(found[:k], score, strict=False)
+            if self.may_read(person, int(n))
+        ]
         return Found(hits, int(allowed.sum()), ms)
 
     def text(self, person: str, number: int) -> str | None:
         """The current text, or None. Asks about permission again, right before the text is used."""
+        return self._row(number)[3] if self.may_read(person, number) else None
+
+    def may_read(self, person: str, number: int) -> bool:
         with self.lock:
-            if not self.alive[number] or not self.permissions.may_read(person, number):
-                return None
-        return self._row(number)[3]
+            return bool(self.alive[number]) and self.permissions.may_read(person, number)
+
+    def seen_by(self, person: str) -> View:
+        """How rare each word is among the documents that this person may read."""
+        with self.lock:
+            allowed = self.permissions.allowed(person) & self.alive
+        return self.lexical.seen_by(allowed[: self.lexical.size])
 
     def hit(self, number: int, score: float) -> Hit:
         id_, source, title, _, changed, status = self._row(number)
         return Hit(number, id_, source, title, changed, status, round(score, 4))
 
-    def _keyword(self, query: str, recent: list[Counter[int]]) -> np.ndarray:
-        scores = self.lexical.scores(query)
+    def _keyword(self, query: str, recent: list[Counter[int]], view: View) -> np.ndarray:
+        scores = self.lexical.scores(query, view)
         if not recent:
             return scores
-        return np.concatenate([scores, self.lexical.text_scores(query, recent)])
+        return np.concatenate([scores, self.lexical.text_scores(query, recent, view)])
 
     def _meaning(self, question: str, found: np.ndarray, recent: list[str]) -> np.ndarray:
         out = np.zeros(len(found), dtype=np.float32)
@@ -155,6 +167,40 @@ class Library:
             out[~old] = self.dense.text_scores(question, texts)
         return out
 
+    def _look_again(self, reranker, question: str, view: View, found, score):
+        """Read the best passages of the first documents together with the question, and sort again."""
+        look = reranker.look
+        found, score = found[: look.documents], score[: look.documents]
+        texts = self._passages(question, view, found, look.nearest)
+        again = np.asarray(reranker.scores(question, texts)).reshape(-1, len(found)).max(0)
+        mixed = (1 - look.share) * spread(score) + look.share * spread(again)
+        order = np.argsort(-mixed, kind="stable")
+        return found[order], mixed[order]
+
+    def _passages(self, question: str, view: View, found: np.ndarray, nearest: bool) -> list[str]:
+        """The best passage of each document by words, and then of each the one nearest in meaning."""
+        rows = [self._row(int(n)) for n in found]
+        texts = [f"{r[2][:200]}\n{best_passage(view, question, r[3])}" for r in rows]
+        if nearest and self.dense:
+            old = found < self.lexical.size
+            begin = np.zeros(len(found), dtype=int)
+            begin[old] = self.dense.nearest(question, found[old])
+            for i in np.flatnonzero(~old):
+                begin[i] = self.dense.nearest_in(question, rows[i][3])
+            texts += [
+                f"{r[2][:200]}\n{r[3][b : b + PASSAGE]}" for r, b in zip(rows, begin, strict=True)
+            ]
+        return texts
+
+    def fit(self, person: str, question: str, numbers: list[int]) -> float | None:
+        """How well the best of these documents fits the question. The order of a search always has a
+        first place, also when nothing fits. This number says so."""
+        found = np.array([n for n in numbers if self.may_read(person, n)], dtype=int)
+        if self.judge is None or not len(found):
+            return None
+        texts = self._passages(question, self.seen_by(person), found, nearest=True)
+        return round(float(self.judge.scores(question, texts).max()), 3)
+
     def _row(self, number: int) -> tuple[str, str, str, str, str, str]:
         table = "documents" if number < self.lexical.size else "changes"
         query = f"SELECT id, source, title, text, changed, status FROM {table} WHERE number = ?"
@@ -163,23 +209,22 @@ class Library:
 
     # Writing
 
-    def numbers(self, id_: str) -> list[int]:
-        """All live copies of a document."""
-        with self.lock:
-            rows = self.db.execute("SELECT number FROM documents WHERE id = ?", (id_,)).fetchall()
-            rows += self.db.execute("SELECT number FROM changes WHERE id = ?", (id_,)).fetchall()
-            return [n for (n,) in rows if self.alive[n]]
+    def _numbers(self, id_: str) -> list[int]:
+        """All live copies of a document. Ask while holding the lock, or a second writer slips in between."""
+        rows = self.db.execute("SELECT number FROM documents WHERE id = ?", (id_,)).fetchall()
+        rows += self.db.execute("SELECT number FROM changes WHERE id = ?", (id_,)).fetchall()
+        return [n for (n,) in rows if self.alive[n]]
 
     def put(
         self, id_: str, source: str, title: str, text: str, changed: str, readers: list[str]
     ) -> int:
         """Add a document, or replace every older copy of it. It can be found at once."""
-        old = self.numbers(id_)
+        text = clean(source, text)
         with self.lock, self.db:
-            for number in old:
+            for number in self._numbers(id_):
                 self._store_removal(number)
             number = len(self.alive)
-            row = (number, id_, source, title, clean(source, text), changed, "")
+            row = (number, id_, source, title, text, changed, "")
             row += (json.dumps(sorted(readers)), 0)
             self.db.execute("INSERT INTO changes VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)", row)
             self._apply(*row)
@@ -187,16 +232,16 @@ class Library:
 
     def remove(self, id_: str) -> int:
         """Switch off every copy. The text of the copy itself is erased from the database."""
-        old = self.numbers(id_)
         with self.lock, self.db:
+            old = self._numbers(id_)
             for number in old:
                 self._store_removal(number)
         return len(old)
 
     def share(self, id_: str, readers: list[str]) -> int:
         """Replace the readers of a document."""
-        numbers = self.numbers(id_)
         with self.lock, self.db:
+            numbers = self._numbers(id_)
             for number in numbers:
                 new = json.dumps(sorted(readers))
                 self.db.execute(

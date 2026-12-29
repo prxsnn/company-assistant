@@ -1,0 +1,258 @@
+{
+ "dev, small": {
+  "questions": 188,
+  "second look": "small",
+  "needed documents among the 8": 0.7533,
+  "facts in the needed documents, as if the search were perfect": 0.7282,
+  "facts in view": {
+   "before: 2,400 characters of each document": {
+    "share": 0.3901,
+    "interval": [
+     0.334,
+     0.4452
+    ],
+    "characters": 18734
+   },
+   "now: the best pieces of all documents": {
+    "share": 0.5148,
+    "interval": [
+     0.4551,
+     0.5741
+    ],
+    "characters": 19049
+   },
+   "4,000 characters of each document": {
+    "share": 0.4508,
+    "interval": [
+     0.3956,
+     0.507
+    ],
+    "characters": 29700
+   },
+   "6,000 characters of each document": {
+    "share": 0.5143,
+    "interval": [
+     0.4572,
+     0.5714
+    ],
+    "characters": 40093
+   },
+   "4,800 characters of the first 4 documents": {
+    "share": 0.4663,
+    "interval": [
+     0.4087,
+     0.5236
+    ],
+    "characters": 16991
+   },
+   "best pieces, 9,600 characters together": {
+    "share": 0.4691,
+    "interval": [
+     0.4087,
+     0.5296
+    ],
+    "characters": 9582
+   },
+   "best pieces, 14,400 characters together": {
+    "share": 0.5014,
+    "interval": [
+     0.4411,
+     0.5607
+    ],
+    "characters": 14374
+   },
+   "best pieces, 28,800 characters together": {
+    "share": 0.5362,
+    "interval": [
+     0.4768,
+     0.594
+    ],
+    "characters": 27891
+   },
+   "best pieces of 400 characters": {
+    "share": 0.5208,
+    "interval": [
+     0.4614,
+     0.5796
+    ],
+    "characters": 19160
+   },
+   "best pieces of 1,200 characters": {
+    "share": 0.5165,
+    "interval": [
+     0.4576,
+     0.5764
+    ],
+    "characters": 18978
+   },
+   "best pieces, by the words of the question alone": {
+    "share": 0.452,
+    "interval": [
+     0.394,
+     0.5101
+    ],
+    "characters": 19092
+   },
+   "best pieces, the document counts 30%": {
+    "share": 0.5106,
+    "interval": [
+     0.4513,
+     0.57
+    ],
+    "characters": 19071
+   },
+   "best pieces, the document counts 70%": {
+    "share": 0.5138,
+    "interval": [
+     0.4542,
+     0.573
+    ],
+    "characters": 19013
+   },
+   "the whole text of all 8 documents": {
+    "share": 0.5653,
+    "interval": [
+     0.5066,
+     0.6235
+    ],
+    "characters": 53262
+   }
+  },
+  "now minus before": {
+   "difference": 0.1247,
+   "interval": [
+    0.0882,
+    0.1616
+   ],
+   "questions with more facts": 63,
+   "with fewer": 7,
+   "chance of this if the change did nothing": 2.2750760151658833e-12
+  },
+  "by type of question, before and now": {
+   "basic": [
+    70,
+    0.467,
+    0.578
+   ],
+   "completeness": [
+    8,
+    0.537,
+    0.519
+   ],
+   "conflicting_info": [
+    8,
+    0.258,
+    0.441
+   ],
+   "constrained": [
+    12,
+    0.175,
+    0.339
+   ],
+   "intra_document_reasoning": [
+    16,
+    0.458,
+    0.75
+   ],
+   "miscellaneous": [
+    8,
+    0.625,
+    0.75
+   ],
+   "project_related": [
+    16,
+    0.338,
+    0.503
+   ],
+   "semantic": [
+    50,
+    0.289,
+    0.37
+   ]
+  }
+ },
+ "test, small": {
+  "questions": 282,
+  "second look": "small",
+  "needed documents among the 8": 0.7304,
+  "facts in the needed documents, as if the search were perfect": 0.7269,
+  "facts in view": {
+   "before: 2,400 characters of each document": {
+    "share": 0.3616,
+    "interval": [
+     0.3173,
+     0.4073
+    ],
+    "characters": 18817
+   },
+   "now: the best pieces of all documents": {
+    "share": 0.4862,
+    "interval": [
+     0.4378,
+     0.5351
+    ],
+    "characters": 19032
+   },
+   "the whole text of all 8 documents": {
+    "share": 0.5344,
+    "interval": [
+     0.4862,
+     0.5832
+    ],
+    "characters": 52729
+   }
+  },
+  "now minus before": {
+   "difference": 0.1245,
+   "interval": [
+    0.0929,
+    0.1582
+   ],
+   "questions with more facts": 85,
+   "with fewer": 9,
+   "chance of this if the change did nothing": 1.1976554450525877e-16
+  },
+  "by type of question, before and now": {
+   "basic": [
+    105,
+    0.445,
+    0.6
+   ],
+   "completeness": [
+    12,
+    0.398,
+    0.401
+   ],
+   "conflicting_info": [
+    12,
+    0.097,
+    0.308
+   ],
+   "constrained": [
+    18,
+    0.218,
+    0.373
+   ],
+   "intra_document_reasoning": [
+    24,
+    0.418,
+    0.751
+   ],
+   "miscellaneous": [
+    12,
+    0.764,
+    0.764
+   ],
+   "project_related": [
+    24,
+    0.253,
+    0.361
+   ],
+   "semantic": [
+    75,
+    0.268,
+    0.306
+   ]
+  }
+ }
+}

@@ -2,34 +2,34 @@
   "questions": 470,
   "open to every employee": 108,
   "no permissions": {
-    "insiders": 285,
-    "recall@10 for insiders": 0.7295,
+    "insiders": 286,
+    "recall@10 for insiders": 0.7322,
     "results shown to insiders": 10.0,
-    "outsiders": 302,
-    "outsiders shown a forbidden document": 0.9735,
-    "outsiders shown the answer document": 0.7417
+    "outsiders": 303,
+    "outsiders shown a forbidden document": 0.9736,
+    "outsiders shown the answer document": 0.7426
   },
   "filter the best 10": {
-    "insiders": 285,
-    "recall@10 for insiders": 0.7295,
-    "results shown to insiders": 7.61,
-    "outsiders": 302,
+    "insiders": 286,
+    "recall@10 for insiders": 0.7322,
+    "results shown to insiders": 7.62,
+    "outsiders": 303,
     "outsiders shown a forbidden document": 0.0,
     "outsiders shown the answer document": 0.0
   },
   "filter the best 100": {
-    "insiders": 285,
-    "recall@10 for insiders": 0.7605,
-    "results shown to insiders": 9.92,
-    "outsiders": 302,
+    "insiders": 286,
+    "recall@10 for insiders": 0.7649,
+    "results shown to insiders": 9.93,
+    "outsiders": 303,
     "outsiders shown a forbidden document": 0.0,
     "outsiders shown the answer document": 0.0
   },
   "filter before choosing": {
-    "insiders": 285,
-    "recall@10 for insiders": 0.764,
+    "insiders": 286,
+    "recall@10 for insiders": 0.7684,
     "results shown to insiders": 10.0,
-    "outsiders": 302,
+    "outsiders": 303,
     "outsiders shown a forbidden document": 0.0,
     "outsiders shown the answer document": 0.0
   }

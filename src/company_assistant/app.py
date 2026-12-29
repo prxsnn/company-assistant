@@ -14,7 +14,7 @@ from fastapi import FastAPI
 from .answer import ChatModel, Fallback
 from .assistant import Assistant
 from .library import Library
-from .rerank import LARGE, SMALL, Reranker
+from .rerank import FULL, LARGE, SMALL, Reranker
 from .service import Tokens, create_app
 
 # The start of a key tells the service. Free models are often down or over their limit, so there are
@@ -45,8 +45,10 @@ def assistant_from_environment(reranker=None) -> Assistant:
     if reranker is None and env.get("SECOND_LOOK", "small") != "off":
         reranker = Reranker(LARGE if env.get("SECOND_LOOK") == "large" else SMALL)
     library = Library.load(Path(env.get("INDEX", "index")), reranker)
+    if env.get("FIT_CHECK", "on") != "off":
+        library.judge = Reranker(FULL)
     writer = Fallback(models("MODEL") + (models("SECOND") if env.get("SECOND_KEY") else []))
-    return Assistant(library, writer, window=int(env.get("WINDOW", "2400")))
+    return Assistant(library, writer, room=int(env.get("ROOM", "19200")))
 
 
 def from_environment() -> FastAPI:

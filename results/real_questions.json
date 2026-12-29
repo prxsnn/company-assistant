@@ -15,6 +15,11 @@
    "recall@1": 0.28,
    "recall@5": 0.6083,
    "recall@10": 0.7342
+  },
+  "+ new small model": {
+   "recall@1": 0.2925,
+   "recall@5": 0.64,
+   "recall@10": 0.7575
   }
  },
  "shortened chats": {
@@ -33,6 +38,11 @@
    "recall@1": 0.2625,
    "recall@5": 0.5683,
    "recall@10": 0.7067
+  },
+  "+ new small model": {
+   "recall@1": 0.27,
+   "recall@5": 0.6058,
+   "recall@10": 0.7267
   }
  }
 }

@@ -33,6 +33,16 @@ class Dense:
         begin = np.concatenate([[0], np.cumsum(last - first)[:-1]])
         return np.maximum.reduceat(near, begin) / SCALE
 
+    def nearest(self, query: str, documents: np.ndarray) -> list[int]:
+        """Where in each of these documents the passage nearest in meaning begins."""
+        asked = self.encode([query])[0]
+        parts = (self.vectors[self.starts[d] : self.starts[d + 1]] for d in documents)
+        return [int(np.argmax(v.astype(np.float32) @ asked)) * STEP for v in parts]
+
+    def nearest_in(self, query: str, text: str) -> int:
+        """The same for a text that is not in the index yet."""
+        return int(np.argmax(self.encode(passages(text)) @ self.encode([query])[0])) * STEP
+
     def text_scores(self, query: str, texts: list[str]) -> np.ndarray:
         """The same for documents that are not in the index yet."""
         q = self.encode([query])[0]

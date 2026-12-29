@@ -1,0 +1,61 @@
+{
+ "start, seconds": 1.8,
+ "access taken away": {
+  "p50 ms": 2.9,
+  "p95 ms": 6.4,
+  "changes": 100,
+  "still shown in the next search": 0
+ },
+ "access given back": {
+  "p50 ms": 2.9,
+  "p95 ms": 6.6,
+  "changes": 100,
+  "not found in the next search": 0
+ },
+ "edited": {
+  "p50 ms": 5.0,
+  "p95 ms": 9.4,
+  "changes": 100,
+  "found by its new word": 99,
+  "old version also shown": 0
+ },
+ "deleted": {
+  "p50 ms": 2.9,
+  "p95 ms": 13.2,
+  "changes": 100,
+  "still shown in the next search": 0,
+  "text still in the database file": "0 of 100"
+ },
+ "access taken away while 8 people search": {
+  "p50 ms": 22.4,
+  "p95 ms": 44.6,
+  "changes": 100,
+  "searches": 480,
+  "began after the change": 284,
+  "of those, showed the document": 0,
+  "were running during the change": 9,
+  "of those, showed the document ": 0
+ },
+ "killed while writing, started again": {
+  "start, seconds": 1.9,
+  "confirmed changes before": 924,
+  "documents checked": 39,
+  "changes lost": 0,
+  "earlier removed or closed documents checked": 200,
+  "shown again": 0
+ },
+ "search time with new documents waiting for a rebuild": {
+  "0 new documents": {
+   "p50 ms": 36.4,
+   "p95 ms": 66.9
+  },
+  "1000 new documents": {
+   "p50 ms": 43.7,
+   "p95 ms": 77.0
+  },
+  "5000 new documents": {
+   "p50 ms": 75.5,
+   "p95 ms": 122.4
+  }
+ }
+}

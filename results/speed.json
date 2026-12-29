@@ -1,68 +1,103 @@
 {
  "second look off": {
   "1": {
-   "p50 ms": 32,
-   "p95 ms": 51,
-   "searches per second": 29.6,
+   "p50 ms": 47,
+   "p95 ms": 72,
+   "searches per second": 21.2,
    "median ms of each step": {
-    "permissions": 2.4,
-    "keywords": 23.0,
-    "meaning": 2.2
+    "permissions": 2.8,
+    "keywords": 36.6,
+    "meaning": 2.4
    }
   },
   "4": {
-   "p50 ms": 130,
-   "p95 ms": 207,
-   "searches per second": 29.3,
+   "p50 ms": 123,
+   "p95 ms": 196,
+   "searches per second": 28.1,
    "median ms of each step": {
-    "permissions": 4.0,
-    "keywords": 87.5,
-    "meaning": 9.8
+    "permissions": 5.1,
+    "keywords": 84.1,
+    "meaning": 11.3
    }
   },
   "16": {
-   "p50 ms": 516,
-   "p95 ms": 621,
-   "searches per second": 30.8,
+   "p50 ms": 568,
+   "p95 ms": 690,
+   "searches per second": 25.9,
    "median ms of each step": {
-    "permissions": 7.0,
-    "keywords": 89.7,
-    "meaning": 12.6
+    "permissions": 5.8,
+    "keywords": 113.6,
+    "meaning": 13.8
    }
   }
  },
  "second look small": {
   "1": {
-   "p50 ms": 1323,
-   "p95 ms": 1462,
-   "searches per second": 0.8,
+   "p50 ms": 1057,
+   "p95 ms": 1158,
+   "searches per second": 0.9,
    "median ms of each step": {
-    "permissions": 3.0,
-    "keywords": 32.2,
-    "meaning": 3.2,
-    "second look": 1272.8
+    "permissions": 2.8,
+    "keywords": 34.4,
+    "meaning": 2.8,
+    "second look": 1007.8
    }
   },
   "4": {
-   "p50 ms": 5184,
-   "p95 ms": 5857,
-   "searches per second": 0.8,
+   "p50 ms": 4012,
+   "p95 ms": 4531,
+   "searches per second": 1.0,
    "median ms of each step": {
-    "permissions": 4.8,
-    "keywords": 75.8,
-    "meaning": 17.5,
-    "second look": 4951.0
+    "permissions": 3.3,
+    "keywords": 57.6,
+    "meaning": 13.2,
+    "second look": 3883.6
    }
   },
   "16": {
-   "p50 ms": 18969,
-   "p95 ms": 20223,
-   "searches per second": 0.8,
+   "p50 ms": 15162,
+   "p95 ms": 16183,
+   "searches per second": 1.0,
    "median ms of each step": {
-    "permissions": 3.3,
-    "keywords": 61.2,
-    "meaning": 20.4,
-    "second look": 4653.3
+    "permissions": 3.1,
+    "keywords": 75.6,
+    "meaning": 15.8,
+    "second look": 3740.8
+   }
+  }
+ },
+ "second look small, Ettin 17M": {
+  "1": {
+   "p50 ms": 2764,
+   "p95 ms": 3145,
+   "searches per second": 0.4,
+   "median ms of each step": {
+    "permissions": 2.3,
+    "keywords": 29.0,
+    "meaning": 3.4,
+    "second look": 2737.8
+   }
+  },
+  "4": {
+   "p50 ms": 9331,
+   "p95 ms": 11159,
+   "searches per second": 0.4,
+   "median ms of each step": {
+    "permissions": 3.0,
+    "keywords": 64.7,
+    "meaning": 12.4,
+    "second look": 9179.8
+   }
+  },
+  "16": {
+   "p50 ms": 38384,
+   "p95 ms": 41456,
+   "searches per second": 0.4,
+   "median ms of each step": {
+    "permissions": 3.4,
+    "keywords": 75.3,
+    "meaning": 15.3,
+    "second look": 9288.0
    }
   }
  }

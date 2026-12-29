@@ -152,7 +152,7 @@
 {
 "question_id": "qst_0022",
 "kind": "insider",
-"person": "kevin_osei"
+"person": "alex_martinez"
 },
 {
 "question_id": "qst_0022",
@@ -2522,7 +2522,7 @@
 {
 "question_id": "qst_0342",
 "kind": "insider",
-"person": "priya_natarajan"
+"person": "aisha_rahman"
 },
 {
 "question_id": "qst_0342",
@@ -2583,6 +2583,16 @@
 "question_id": "qst_0359",
 "kind": "outsider",
 "person": "rohan_mehta"
+},
+{
+"question_id": "qst_0364",
+"kind": "insider",
+"person": "maya_srinivasan"
+},
+{
+"question_id": "qst_0364",
+"kind": "outsider",
+"person": "markus_klein"
 },
 {
 "question_id": "qst_0368",
@@ -2777,7 +2787,7 @@
 {
 "question_id": "qst_0422",
 "kind": "insider",
-"person": "priya_natarajan"
+"person": "michael_grant"
 },
 {
 "question_id": "qst_0422",
@@ -2817,7 +2827,7 @@
 {
 "question_id": "qst_0430",
 "kind": "insider",
-"person": "lauren_bishop"
+"person": "hannah_schmitt"
 },
 {
 "question_id": "qst_0430",

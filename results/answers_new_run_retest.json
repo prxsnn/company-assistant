@@ -1,0 +1,35 @@
+{
+ "gpu": "Tesla T4, 15360 MiB\nTesla T4, 15360 MiB",
+ "ollama": "0.40.26",
+ "parallel": 2,
+ "context": 10240,
+ "on_gpu": 1.0,
+ "tokens_a_second": 51.492321500609094,
+ "model": [
+  {
+   "name": "gpt-oss:20b",
+   "model": "gpt-oss:20b",
+   "modified_at": "2026-12-28T21:00:45.367067431Z",
+   "size": 13793441566,
+   "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+   "details": {
+    "parent_model": "dhiltgen/gpt-oss:20b-llamacpp",
+    "format": "gguf",
+    "family": "gpt-oss",
+    "families": [
+     "gpt-oss"
+    ],
+    "parameter_size": "20.9B",
+    "quantization_level": "MXFP4",
+    "context_length": 131072,
+    "embedding_length": 2880,
+    "runner": "llamacpp"
+   },
+   "capabilities": [
+    "completion",
+    "tools",
+    "thinking"
+   ]
+  }
+ ]
+}

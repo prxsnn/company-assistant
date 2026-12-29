@@ -1,0 +1,36 @@
+{
+ "practice questions with documents": 188,
+ "test questions with documents": 282,
+ "test questions that share a document with practice": 3,
+ "most words in common with a practice question": 0.325,
+ "recall@10, all and without shared documents": {
+  "keywords": [
+   0.6914,
+   0.6922
+  ],
+  "+ meaning": [
+   0.7171,
+   0.7176
+  ],
+  "+ extra words": [
+   0.7442,
+   0.7451
+  ],
+  "+ second look": [
+   0.738,
+   0.7411
+  ],
+  "all, small model": [
+   0.7521,
+   0.7554
+  ],
+  "all, large model": [
+   0.7766,
+   0.7778
+  ],
+  "all, new small model": [
+   0.7873,
+   0.7886
+  ]
+ }
+}

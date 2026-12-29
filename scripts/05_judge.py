@@ -41,7 +41,12 @@ async def main(name: str, model: str) -> None:
     options = {"max_tokens": 3000, **effort(model)} if small else {"reasoning": {"effort": "low"}}
     batch = Batch(model, size, 20, lambda line: print(line[:300], flush=True), **options)
     for r in rows:
-        if r["declined"]:
+        if "failed" in r:  # the model gave no usable reply, and nobody counts that as an answer
+            r.update(declined=False, problems=[], answer="")
+            grades[r["question_id"]] = {
+                "reason": "no reply", "aligned": "no", "facts": 0, "share": 0.0, "judge": "rule",
+            }  # fmt: skip
+        elif r["declined"]:
             # The benchmark says that a plain "not answerable" is right for these questions.
             right = r["type"] == "info_not_found"
             grades[r["question_id"]] = {

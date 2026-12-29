@@ -13,16 +13,25 @@ import numpy as np
 
 from company_assistant import questions
 from company_assistant.library import FOUND, Library
-from company_assistant.rerank import LARGE, SMALL, Reranker
+from company_assistant.rerank import LARGE, ONCE, SMALL, Reranker, Size
+
+FIRST = Size(  # the small model until decision 46
+    "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "onnx/model_qint8_avx512_vnni.onnx",
+    320,
+    "[PAD]",
+    look=ONCE,
+)
 
 # name: (search by meaning, extra words, second look)
 STEPS = {
     "keywords": (False, False, None),
     "+ meaning": (True, False, None),
     "+ extra words": (True, True, None),
-    "+ second look": (True, False, SMALL),
-    "all, small model": (True, True, SMALL),
+    "+ second look": (True, False, FIRST),
+    "all, small model": (True, True, FIRST),
     "all, large model": (True, True, LARGE),
+    "all, new small model": (True, True, SMALL),
 }
 
 
@@ -34,6 +43,9 @@ class Everyone:
 
     def allowed(self, person: str) -> np.ndarray:
         return self.all
+
+    def may_read(self, person: str, number: int) -> bool:
+        return True
 
 
 def interval(values: np.ndarray) -> list[float]:

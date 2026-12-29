@@ -1,0 +1,35 @@
+{
+ "documents": 511962,
+ "people": 167,
+ "pairs compared": 85497654,
+ "pairs that may read": 50408463,
+ "shipped lists let in too many": {
+  "pairs": 0,
+  "documents": 0
+ },
+ "shipped lists keep out too many": {
+  "pairs": 6,
+  "documents": 6
+ },
+ "documents with a label that closes them": 717,
+ "of those, open to the whole company": 0,
+ "of those, readers that the folder keeps out": 0,
+ "emails": 121390,
+ "emails open to more than the employees on them": 0,
+ "without a usable record, readable by nobody": 3,
+ "readable by no employee": 4740,
+ "closing labels": {
+  "restricted": 608,
+  "private": 33,
+  "restricted (security/legal/customer-sensitive)": 23,
+  "restricted (customer-sensitive)": 10,
+  "team-only": 9,
+  "restricted (security/customer-sensitive)": 4,
+  "team-internal": 2,
+  "restricted (finance/customer-sensitive)": 1,
+  "restricted (legal/customer-sensitive)": 1,
+  "restricted (security)": 1,
+  "restricted (finance)": 1,
+  "internal-confidential": 1
+ }
+}

@@ -64,8 +64,8 @@ def search() -> None:
         "keywords": "Keywords",
         "+ meaning": "+ meaning",
         "+ extra words": "+ extra words from a model",
-        "all, small model": "+ second look, small model",
-        "all, large model": "+ second look, large model",
+        "all, small model": "+ second look, model of 2021",
+        "all, new small model": "or second look, model of 2026",
     }
     steps = {labels[k]: v["recall@10"] for k, v in data["steps"].items() if k in labels}
     figure, axis = plt.subplots(figsize=(8, 3))

@@ -1,7 +1,11 @@
 """What people see of documents they may not read, with three ways to apply permissions.
 
 For every question two employees ask it: one who may read all of its documents, and one who may read
-none of them. Both are drawn at random with a fixed seed.
+none of them. Both are drawn at random with a fixed seed. The names are in results/people_for_questions.json.
+When the reader lists change, a person who still fits stays, so that older results can be compared.
+
+This asks the same reader lists as the filter, so it tests the filter and not the lists. The lists have
+their own test, 21_permission_audit.py.
 """
 
 import json
@@ -33,6 +37,9 @@ def main() -> None:
     people = sorted(library.permissions.people)
     masks = {p: library.permissions.allowed(p) for p in people}
     rng = np.random.default_rng(42)
+    names = Path("results/people_for_questions.json")
+    saved = json.loads(names.read_text()) if names.exists() else []
+    known = {(p["question_id"], p["kind"]): p["person"] for p in saved}
     ways = ("no permissions", "filter the best 10", "filter the best 100", "filter before choosing")
     recalls, counts = {w: [] for w in ways}, {w: [] for w in ways}
     leaked = {w: [] for w in ways}
@@ -46,7 +53,9 @@ def main() -> None:
         for kind, group in (("insider", may), ("outsider", may_not)):
             if not group or (kind == "insider" and not may_not):
                 continue
-            person = str(rng.choice(group))
+            person = known.get((q.question_id, kind))
+            if person not in group:
+                person = str(rng.choice(group))
             mask = masks[person]
             before = library.search(person, q.question, TOP).hits
             lists = {
@@ -76,7 +85,7 @@ def main() -> None:
             "outsiders shown the answer document": round(float(seen[:, 1].mean()), 4),
         }
     Path("results/leaks.json").write_text(json.dumps(out, indent=2))
-    Path("results/people_for_questions.json").write_text(json.dumps(pairs, indent=0))
+    names.write_text(json.dumps(pairs, indent=0))
     print(json.dumps(out, indent=1))
 
 

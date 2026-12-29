@@ -17,8 +17,10 @@ def load(ids: list[str]) -> pd.DataFrame:
     place: dict[str, list[int]] = {}
     for number, name in enumerate(ids):
         place.setdefault(name, []).append(number)
+    # One question names the same document twice, and it must not count twice.
     table["gold"] = [
-        [n for name in names for n in place[name]] for names in table["expected_doc_ids"]
+        [n for name in dict.fromkeys(names) for n in place[name]]
+        for names in table["expected_doc_ids"]
     ]
     rng = np.random.default_rng(SEED)
     table["part"] = "test"

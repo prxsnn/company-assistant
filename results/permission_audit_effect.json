@@ -1,0 +1,18 @@
+{
+ "questions asked": {
+  "insider": 285,
+  "outsider": 302
+ },
+ "of those, shown a page that its label closes": {
+  "insider": 8,
+  "outsider": 11
+ },
+ "questions of the answer test": {
+  "with_access": 189,
+  "without_access": 107
+ },
+ "of those, the model read such a page": {
+  "with_access": 5,
+  "without_access": 3
+ }
+}

@@ -38,14 +38,27 @@ class Rules:
         folder = max(
             (f for f in self.folders[source] if path.startswith(f"{f}/")), key=len, default=None
         )
-        groups = [] if folder is None else self.config["folders"][folder]
-        if str(record.get("confidentiality", "")).lower() == "restricted":
-            owner = self.config["owner_teams"].get(record.get("owner_team"))
-            groups = [*self.config["restricted"], *([owner] if owner else [])]
-        readers = {g for g in groups if g != NAMED}
+        groups = set([] if folder is None else self.config["folders"][folder])
+        if self.closed(record):
+            few = {
+                *self.config["restricted"],
+                self.config["owner_teams"].get(record.get("owner_team")),
+            }
+            # A label may only take readers away. Someone the folder keeps out does not get in through it.
+            groups = few - {None} if COMPANY in groups else groups & few
+        readers = groups - {NAMED}
         if COMPANY in readers:
             return (COMPANY,)
         return tuple(sorted(readers | {f"@{p}" for p in named_people(record)}))
+
+    def closed(self, record: dict) -> bool:
+        """Does a label on the document ask for fewer readers than its folder has?
+
+        The labels are free text, such as "restricted (security/legal)". So the list in the file names the
+        labels that ask for nothing, and every other one closes the document, also one nobody has seen yet.
+        """
+        labels = (record.get(field) for field in self.config["label_fields"])
+        return any(str(v or "").strip().lower() not in self.config["open_labels"] for v in labels)
 
     def groups_of(self, department: str, title: str) -> set[str]:
         found = {g for g, members in self.config["groups"].items() if department in members}

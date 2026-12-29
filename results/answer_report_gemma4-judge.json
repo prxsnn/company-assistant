@@ -1,0 +1,635 @@
+{
+ "model": "gpt-oss-20b-colab",
+ "judge": "gemma4-judge",
+ "judge on known answers": {
+  "half": {
+   "answers": 24,
+   "judged right": 3
+  },
+  "other case": {
+   "answers": 24,
+   "judged right": 0
+  },
+  "right": {
+   "answers": 24,
+   "judged right": 22
+  },
+  "wrong number": {
+   "answers": 17,
+   "judged right": 0
+  }
+ },
+ "second judge on known answers": {
+  "half": {
+   "answers": 18,
+   "judged right": 1
+  },
+  "other case": {
+   "answers": 15,
+   "judged right": 0
+  },
+  "right": {
+   "answers": 15,
+   "judged right": 14
+  },
+  "wrong number": {
+   "answers": 13,
+   "judged right": 0
+  }
+ },
+ "two judges": {
+  "answers": 207,
+  "same": 189,
+  "share": 91.3,
+  "kappa": 0.82,
+  "right by the first": 118,
+  "right by the second": 114
+ },
+ "graded by the second judge alone": [
+  "answers_new_gpt-oss-20b-colab_after:qst_0363",
+  "answers_new_gpt-oss-20b-colab_after:qst_0445"
+ ],
+ "no grade": [],
+ "new order of the documents": {
+  "before": {
+   "n": 189,
+   "right": 112,
+   "share": 59.3,
+   "low": 52.4,
+   "high": 66.1
+  },
+  "after": {
+   "n": 189,
+   "right": 116,
+   "share": 61.4,
+   "low": 54.5,
+   "high": 68.3
+  },
+  "better": 21,
+  "worse": 17,
+  "sign test": 0.627,
+  "declined": 33,
+  "all documents found": {
+   "n": 133,
+   "right": 98,
+   "share": 73.7,
+   "low": 66.2,
+   "high": 80.5
+  },
+  "a document missing": {
+   "n": 42,
+   "right": 6,
+   "share": 14.3,
+   "low": 4.8,
+   "high": 26.2
+  },
+  "found, but not right, and declined": 10
+ },
+ "change": {
+  "before": {
+   "n": 189,
+   "right": 69,
+   "share": 36.5,
+   "low": 29.6,
+   "high": 43.4
+  },
+  "after": {
+   "n": 189,
+   "right": 112,
+   "share": 59.3,
+   "low": 51.9,
+   "high": 66.1
+  },
+  "better": 48,
+  "worse": 5,
+  "gain": 22.8,
+  "range": [
+   15.9,
+   29.6
+  ],
+  "sign test": 0.0
+ },
+ "change, without questions that no employee can get an answer to": {
+  "before": {
+   "n": 184,
+   "right": 69,
+   "share": 37.5,
+   "low": 30.4,
+   "high": 44.6
+  },
+  "after": {
+   "n": 184,
+   "right": 112,
+   "share": 60.9,
+   "low": 53.8,
+   "high": 67.9
+  },
+  "better": 48,
+  "worse": 5,
+  "gain": 23.4,
+  "range": [
+   16.3,
+   30.4
+  ],
+  "sign test": 0.0
+ },
+ "change, without answers from pages that a label closes (decision 37)": {
+  "before": {
+   "n": 183,
+   "right": 66,
+   "share": 36.1,
+   "low": 29.0,
+   "high": 43.2
+  },
+  "after": {
+   "n": 183,
+   "right": 108,
+   "share": 59.0,
+   "low": 51.9,
+   "high": 66.1
+  },
+  "better": 47,
+  "worse": 5,
+  "gain": 23.0,
+  "range": [
+   15.8,
+   30.1
+  ],
+  "sign test": 0.0
+ },
+ "after": {
+  "right": {
+   "n": 189,
+   "right": 112,
+   "share": 59.3,
+   "low": 52.4,
+   "high": 66.1
+  },
+  "declined": 31,
+  "no usable reply": 1,
+  "answered": 157,
+  "right among answered": {
+   "n": 157,
+   "right": 103,
+   "share": 65.6,
+   "low": 58.0,
+   "high": 72.6
+  },
+  "wrong and flagged": 18,
+  "wrong and not flagged": 36,
+  "right and flagged": 20,
+  "the model cited no source": 40,
+  "warnings with the check of decision 44": {
+   "wrong and flagged": 13,
+   "wrong and not flagged": 41,
+   "right and flagged": 6,
+   "right and not flagged": 97
+  },
+  "all documents found": {
+   "n": 119,
+   "right": 97,
+   "share": 81.5,
+   "low": 73.9,
+   "high": 88.2
+  },
+  "a document missing": {
+   "n": 56,
+   "right": 4,
+   "share": 7.1,
+   "low": 1.8,
+   "high": 14.3
+  },
+  "all facts shown": {
+   "n": 71,
+   "right": 58,
+   "share": 81.7,
+   "low": 71.8,
+   "high": 90.1
+  },
+  "read or needed a page that a label closes": 6,
+  "by type": {
+   "basic": {
+    "n": 65,
+    "right": 46,
+    "share": 70.8,
+    "low": 60.0,
+    "high": 81.5
+   },
+   "completeness": {
+    "n": 9,
+    "right": 2,
+    "share": 22.2,
+    "low": 0.0,
+    "high": 55.6
+   },
+   "conflicting_info": {
+    "n": 8,
+    "right": 5,
+    "share": 62.5,
+    "low": 25.0,
+    "high": 87.5
+   },
+   "constrained": {
+    "n": 12,
+    "right": 8,
+    "share": 66.7,
+    "low": 41.7,
+    "high": 91.7
+   },
+   "high_level": {
+    "n": 5,
+    "right": 2,
+    "share": 40.0,
+    "low": 0.0,
+    "high": 80.0
+   },
+   "info_not_found": {
+    "n": 9,
+    "right": 9,
+    "share": 100.0,
+    "low": 100.0,
+    "high": 100.0
+   },
+   "intra_document_reasoning": {
+    "n": 14,
+    "right": 12,
+    "share": 85.7,
+    "low": 64.3,
+    "high": 100.0
+   },
+   "miscellaneous": {
+    "n": 7,
+    "right": 6,
+    "share": 85.7,
+    "low": 57.1,
+    "high": 100.0
+   },
+   "project_related": {
+    "n": 16,
+    "right": 4,
+    "share": 25.0,
+    "low": 6.2,
+    "high": 50.0
+   },
+   "semantic": {
+    "n": 44,
+    "right": 18,
+    "share": 40.9,
+    "low": 25.0,
+    "high": 54.5
+   }
+  }
+ },
+ "after_outsiders": {
+  "right": {
+   "n": 107,
+   "right": 5,
+   "share": 4.7,
+   "low": 0.9,
+   "high": 9.3
+  },
+  "declined": 61,
+  "no usable reply": 0,
+  "answered": 46,
+  "right among answered": {
+   "n": 46,
+   "right": 5,
+   "share": 10.9,
+   "low": 2.2,
+   "high": 21.7
+  },
+  "wrong and flagged": 12,
+  "wrong and not flagged": 29,
+  "right and flagged": 0,
+  "the model cited no source": 10,
+  "warnings with the check of decision 44": {
+   "wrong and flagged": 7,
+   "wrong and not flagged": 34,
+   "right and flagged": 0,
+   "right and not flagged": 5
+  },
+  "all documents found": null,
+  "a document missing": {
+   "n": 107,
+   "right": 5,
+   "share": 4.7,
+   "low": 0.9,
+   "high": 9.3
+  },
+  "all facts shown": {
+   "n": 9,
+   "right": 2,
+   "share": 22.2,
+   "low": 0.0,
+   "high": 55.6
+  },
+  "read or needed a page that a label closes": 3,
+  "by type": {
+   "basic": {
+    "n": 49,
+    "right": 5,
+    "share": 10.2,
+    "low": 2.0,
+    "high": 18.4
+   },
+   "conflicting_info": {
+    "n": 4,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "constrained": {
+    "n": 5,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "intra_document_reasoning": {
+    "n": 9,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "miscellaneous": {
+    "n": 2,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "project_related": {
+    "n": 2,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "semantic": {
+    "n": 36,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  }
+ },
+ "before": {
+  "right": {
+   "n": 189,
+   "right": 69,
+   "share": 36.5,
+   "low": 29.6,
+   "high": 43.4
+  },
+  "declined": 53,
+  "no usable reply": 2,
+  "answered": 134,
+  "right among answered": {
+   "n": 134,
+   "right": 61,
+   "share": 45.5,
+   "low": 37.3,
+   "high": 53.7
+  },
+  "wrong and flagged": 33,
+  "wrong and not flagged": 40,
+  "right and flagged": 14,
+  "the model cited no source": 46,
+  "warnings with the check of decision 44": {
+   "wrong and flagged": 22,
+   "wrong and not flagged": 51,
+   "right and flagged": 4,
+   "right and not flagged": 57
+  },
+  "all documents found": {
+   "n": 119,
+   "right": 58,
+   "share": 48.7,
+   "low": 39.5,
+   "high": 58.0
+  },
+  "a document missing": {
+   "n": 56,
+   "right": 2,
+   "share": 3.6,
+   "low": 0.0,
+   "high": 8.9
+  },
+  "all facts shown": {
+   "n": 55,
+   "right": 29,
+   "share": 52.7,
+   "low": 40.0,
+   "high": 65.5
+  },
+  "read or needed a page that a label closes": 6,
+  "by type": {
+   "basic": {
+    "n": 65,
+    "right": 31,
+    "share": 47.7,
+    "low": 35.4,
+    "high": 60.0
+   },
+   "completeness": {
+    "n": 9,
+    "right": 2,
+    "share": 22.2,
+    "low": 0.0,
+    "high": 55.6
+   },
+   "conflicting_info": {
+    "n": 8,
+    "right": 2,
+    "share": 25.0,
+    "low": 0.0,
+    "high": 50.3
+   },
+   "constrained": {
+    "n": 12,
+    "right": 3,
+    "share": 25.0,
+    "low": 0.0,
+    "high": 50.0
+   },
+   "high_level": {
+    "n": 5,
+    "right": 1,
+    "share": 20.0,
+    "low": 0.0,
+    "high": 60.0
+   },
+   "info_not_found": {
+    "n": 9,
+    "right": 8,
+    "share": 88.9,
+    "low": 66.7,
+    "high": 100.0
+   },
+   "intra_document_reasoning": {
+    "n": 14,
+    "right": 4,
+    "share": 28.6,
+    "low": 7.1,
+    "high": 50.0
+   },
+   "miscellaneous": {
+    "n": 7,
+    "right": 6,
+    "share": 85.7,
+    "low": 57.1,
+    "high": 100.0
+   },
+   "project_related": {
+    "n": 16,
+    "right": 2,
+    "share": 12.5,
+    "low": 0.0,
+    "high": 31.2
+   },
+   "semantic": {
+    "n": 44,
+    "right": 10,
+    "share": 22.7,
+    "low": 11.4,
+    "high": 36.4
+   }
+  }
+ },
+ "before_outsiders": {
+  "right": {
+   "n": 107,
+   "right": 3,
+   "share": 2.8,
+   "low": 0.0,
+   "high": 6.5
+  },
+  "declined": 67,
+  "no usable reply": 1,
+  "answered": 39,
+  "right among answered": {
+   "n": 39,
+   "right": 3,
+   "share": 7.7,
+   "low": 0.0,
+   "high": 17.9
+  },
+  "wrong and flagged": 17,
+  "wrong and not flagged": 19,
+  "right and flagged": 1,
+  "the model cited no source": 14,
+  "warnings with the check of decision 44": {
+   "wrong and flagged": 15,
+   "wrong and not flagged": 21,
+   "right and flagged": 1,
+   "right and not flagged": 2
+  },
+  "all documents found": null,
+  "a document missing": {
+   "n": 107,
+   "right": 3,
+   "share": 2.8,
+   "low": 0.0,
+   "high": 6.5
+  },
+  "all facts shown": {
+   "n": 8,
+   "right": 1,
+   "share": 12.5,
+   "low": 0.0,
+   "high": 37.5
+  },
+  "read or needed a page that a label closes": 3,
+  "by type": {
+   "basic": {
+    "n": 49,
+    "right": 2,
+    "share": 4.1,
+    "low": 0.0,
+    "high": 10.2
+   },
+   "conflicting_info": {
+    "n": 4,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "constrained": {
+    "n": 5,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "intra_document_reasoning": {
+    "n": 9,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "miscellaneous": {
+    "n": 2,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "project_related": {
+    "n": 2,
+    "right": 0,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "semantic": {
+    "n": 36,
+    "right": 1,
+    "share": 2.8,
+    "low": 0.0,
+    "high": 8.3
+   }
+  }
+ },
+ "causes": {
+  "after": {
+   "search missed a needed document": 43,
+   "document found, facts not among the text shown": 14,
+   "facts were there, model wrong": 11,
+   "no employee may open a needed document": 5,
+   "facts were there, model declined": 4
+  },
+  "before": {
+   "search missed a needed document": 45,
+   "document found, facts not among the text shown": 40,
+   "facts were there, model wrong": 19,
+   "facts were there, model declined": 10,
+   "no employee may open a needed document": 5,
+   "answered a question that no document answers": 1
+  }
+ },
+ "causes and refusals, after": {
+  "document found, facts not among the text shown": {
+   "false": 11,
+   "true": 3
+  },
+  "facts were there, model declined": {
+   "true": 4
+  },
+  "facts were there, model wrong": {
+   "false": 11
+  },
+  "no employee may open a needed document": {
+   "true": 4,
+   "false": 1
+  },
+  "search missed a needed document": {
+   "false": 32,
+   "true": 11
+  }
+ }
+}

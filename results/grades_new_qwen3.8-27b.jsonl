@@ -1,0 +1,270 @@
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0363", "reason": "Correct causes and core artifacts, but misses specific filenames and details.", "aligned": "yes", "facts": 8}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0445", "reason": "Misses specific SLO thresholds, notification timings, and Private rollout details.", "aligned": "no", "facts": 12}
+{"key": "known:item_083", "reason": "Matches gold answer exactly.", "aligned": "yes", "facts": 2}
+{"key": "known:item_042", "reason": "Misses the specific allowance for Japanese/Chinese tail latency.", "aligned": "no", "facts": 2}
+{"key": "known:item_032", "reason": "Candidate is a meta-list of requirements, not the actual answer.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0472", "reason": "Captures the core thesis of shifting from model ownership to serving.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0382", "reason": "Matches root cause, mitigation, and follow-ups accurately.", "aligned": "yes", "facts": 9}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0401", "reason": "Misses keysync root cause; mitigation details differ from gold.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0174", "reason": "Lists all required fields exactly as specified.", "aligned": "yes", "facts": 11}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0268", "reason": "Correctly identifies PR 4821 and KV compaction interaction.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0256", "reason": "Describes different mitigation (grace window) than gold (pin enforcement).", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0369", "reason": "Misses streaming-specific handling and specific alert thresholds.", "aligned": "no", "facts": 5}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0346", "reason": "Conflicts on private sharing rules and specific metric ranges.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0406", "reason": "Correctly identifies root cause and mitigation.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0388", "reason": "Correctly identifies race condition and PR 2147 fix.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0187", "reason": "Conflicts on traffic shift percentage and notification channels.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0309", "reason": "Missing specific status wording about linkcheck warnings.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0405", "reason": "Missing most required telemetry fields in the envelope.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0032", "reason": "Candidate matches gold answer and facts exactly.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0118", "reason": "Candidate covers all key steps and metrics from gold answer.", "aligned": "yes", "facts": 8}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0267", "reason": "Candidate describes a different fix (batch clamping) than gold (workspace watermark).", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0064", "reason": "Candidate timelines (72h/7d/30d) conflict with gold (7d/30d/90d).", "aligned": "no", "facts": 0}
+{"key": "known:item_028", "reason": "Candidate lists all four security features mentioned in gold answer.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0476", "reason": "Candidate aligns with core differentiation and fallback mechanisms.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0431", "reason": "Candidate omits specific region ordering and stability duration requirements.", "aligned": "no", "facts": 8}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0171", "reason": "Candidate correctly identifies the reordering of pin commit and cookie rotation.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0022", "reason": "Candidate accurately states the cap amount, exceptions, and determination method.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0050", "reason": "Candidate correctly identifies header names, format, and opt-in mechanism.", "aligned": "yes", "facts": 3}
+{"key": "known:item_046", "reason": "Candidate provides unrelated task list instead of technical explanation.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0393", "reason": "Candidate correctly identifies root cause, mitigation, and permanent fix.", "aligned": "yes", "facts": 5}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0456", "reason": "20:00 PST is equivalent to 8:00 PM PST.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0105", "reason": "Sev levels and times do not match gold answer.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0138", "reason": "Missing SAML requirement which is part of the non-negotiables.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0471", "reason": "Mission statement text differs significantly from gold answer.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0159", "reason": "Both options match the gold answer accurately.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0023", "reason": "All required review roles and names are listed correctly.", "aligned": "yes", "facts": 5}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0140", "reason": "Matches gold answer on 100ms TTL and purpose.", "aligned": "yes", "facts": 2}
+{"key": "known:item_007", "reason": "Matches gold answer on badge and 10s grace window.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0054", "reason": "Matches core decision and expansion conditions.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0220", "reason": "Misses specific parameter changes (prefetch_window, batch_trigger).", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0284", "reason": "Matches the specific phone number provided.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0230", "reason": "Misses critical detail about committing side effects after ACK.", "aligned": "no", "facts": 4}
+{"key": "known:item_072", "reason": "Candidate matches gold answer and all facts exactly.", "aligned": "yes", "facts": 6}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0335", "reason": "Candidate lists multiple windows instead of the single confirmed one.", "aligned": "no", "facts": 1}
+{"key": "known:item_024", "reason": "Candidate provides unrelated git commands instead of the formula.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0248", "reason": "Candidate cites wrong approvers and incorrect threshold logic.", "aligned": "no", "facts": 0}
+{"key": "known:item_065", "reason": "Candidate identifies the correct segment but misses specific counts.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0092", "reason": "Candidate provides incorrect region, time, and traffic ramp details.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0202", "reason": "Matches the gold answer date exactly.", "aligned": "yes", "facts": 1}
+{"key": "known:item_012", "reason": "Missing the specific identifier 'tokenized_actor_id' required by the query.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0154", "reason": "Matches the 70% completion and 5 integrations targets.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0066", "reason": "Matches the p95 latency goal of under 200 ms.", "aligned": "yes", "facts": 1}
+{"key": "known:item_086", "reason": "Answer discusses billing, not the requested QPS and session metrics.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0148", "reason": "Matches all three SDK versions exactly.", "aligned": "yes", "facts": 3}
+{"key": "known:item_020", "reason": "Candidate contains incorrect percentages and latency metrics.", "aligned": "no", "facts": 0}
+{"key": "known:item_051", "reason": "Candidate matches the formula and default weights exactly.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0122", "reason": "Candidate matches all specific details of the gold answer.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0011", "reason": "Candidate correctly states the 18-month validity period.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0171", "reason": "Candidate correctly describes the ordering change in the handshake.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0360", "reason": "Candidate uses wrong env var and incorrect metric source.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0150", "reason": "Matches gold answer exactly.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0046", "reason": "Matches gold answer exactly.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0202", "reason": "Matches gold answer exactly.", "aligned": "yes", "facts": 1}
+{"key": "known:item_058", "reason": "Version numbers in commands are incorrect.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0101", "reason": "Matches gold answer threshold.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0160", "reason": "Missing PR name and specific module details.", "aligned": "no", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0054", "reason": "Matches all key details: timing, scope, and expansion conditions.", "aligned": "yes", "facts": 3}
+{"key": "known:item_022", "reason": "Date is incorrect (3729-29-62 vs 2026-08-16).", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0030", "reason": "Correctly identifies tiers and gate mechanism; omits opt-in detail.", "aligned": "yes", "facts": 3}
+{"key": "known:item_016", "reason": "Performance metrics and tail latency values are incorrect.", "aligned": "no", "facts": 1}
+{"key": "known:item_075", "reason": "Lists unrelated features; misses all specific security features.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0049", "reason": "Correctly states the 3-7 business day lead time.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0018", "reason": "Candidate matches the specific metric name in the gold answer.", "aligned": "yes", "facts": 1}
+{"key": "known:item_043", "reason": "Candidate accurately reflects all percentages and the burst pool details.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0149", "reason": "Candidate provides an incorrect date and time compared to the gold answer.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0390", "reason": "Candidate correctly lists all mitigations and RCA artifacts without contradictions.", "aligned": "yes", "facts": 8}
+{"key": "known:item_063", "reason": "Candidate misses the Confluence path required by the query.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0382", "reason": "Candidate correctly identifies root cause, mitigation, and follow-up steps.", "aligned": "yes", "facts": 9}
+{"key": "known:item_023", "reason": "MTU value and canary nodes are incorrect.", "aligned": "no", "facts": 2}
+{"key": "known:item_084", "reason": "Answer is completely unrelated to the query.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0036", "reason": "Matches all required telemetry events and alert thresholds.", "aligned": "yes", "facts": 7}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0075", "reason": "Misses specific component name and parameter mentioned in gold.", "aligned": "no", "facts": 1}
+{"key": "known:item_039", "reason": "Answer is completely unrelated to the query.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0193", "reason": "Correctly identifies the standby person and context.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0286", "reason": "Matches gold answer on p50 latency target of 80ms.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0335", "reason": "Matches sponsor and confirmed meeting time window.", "aligned": "yes", "facts": 2}
+{"key": "known:item_011", "reason": "Contains all listed facts accurately.", "aligned": "yes", "facts": 5}
+{"key": "known:item_034", "reason": "Candidate answer is irrelevant to the query.", "aligned": "no", "facts": 0}
+{"key": "known:item_080", "reason": "Identifies the mitigation but omits the specific clamp value.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0467", "reason": "Confirms project existence, UI, backend, and deployment options.", "aligned": "yes", "facts": 6}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0360", "reason": "Contradicts gold on TTFS/activation measurement capability when telemetry is disabled.", "aligned": "no", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0121", "reason": "Dates do not match the gold answer of 2026-12-08.", "aligned": "no", "facts": 0}
+{"key": "known:item_053", "reason": "Matches all specific latency and concurrency targets in the gold answer.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0130", "reason": "Matches all latency goals and trial conditions mentioned in the gold answer.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0211", "reason": "Proposes client-side fixes instead of the required SSE passthrough or keepalive timeout.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0418", "reason": "Score ranges are incorrect and previous thresholds are missing.", "aligned": "no", "facts": 0}
+{"key": "known:item_077", "reason": "Candidate uses wrong percentile (p69) and incorrect default weights.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0161", "reason": "Candidate correctly lists the three priority steps in the correct order.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0397", "reason": "Candidate omits specific customer content types like embeddings and RAG passages.", "aligned": "no", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0062", "reason": "Candidate correctly identifies the endpoint and both query parameters.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0402", "reason": "Candidate correctly identifies cause, resolution, and key diagnostic artifacts.", "aligned": "yes", "facts": 11}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0456", "reason": "20:00 is equivalent to 8:00 PM and timezone matches.", "aligned": "yes", "facts": 2}
+{"key": "known:item_049", "reason": "Candidate discusses latency targets, not the requested mitigation for hallucinations.", "aligned": "no", "facts": 0}
+{"key": "known:item_021", "reason": "Candidate matches the gold answer and all listed facts exactly.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0427", "reason": "Candidate correctly states the final hash format and delivery time.", "aligned": "yes", "facts": 4}
+{"key": "known:item_026", "reason": "Candidate provides the formula but omits the default weights requested.", "aligned": "no", "facts": 1}
+{"key": "known:item_087", "reason": "Candidate lists all owners, due dates, and specific evidence gaps correctly.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0374", "reason": "Candidate omits collective timeouts and specific drain storm conditions.", "aligned": "no", "facts": 6}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0444", "reason": "Misses specific eval suites, quant details, and exact canary metrics.", "aligned": "no", "facts": 18}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0134", "reason": "Attributes cause to connection churn, not KV-cache eviction storm.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0118", "reason": "Misses specific profiling volume, SLO buffer math, and error rate cap.", "aligned": "no", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0304", "reason": "Misses the immediate notice requirement for high-severity incidents.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0290", "reason": "Incorrect documentation location; misses docstring and specific file path.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0304", "reason": "Misses the immediate notice requirement for high-severity incidents.", "aligned": "no", "facts": 2}
+{"key": "known:item_013", "reason": "Missing two of the four required evidence gaps.", "aligned": "no", "facts": 2}
+{"key": "known:item_027", "reason": "Contains all key mitigation details matching the gold answer.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0445", "reason": "Missing specific SLO thresholds and detailed approval/communication rules.", "aligned": "no", "facts": 12}
+{"key": "known:item_001", "reason": "Answer is irrelevant to the query about latency and usage thresholds.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0263", "reason": "Latency reduction range (30-40%) conflicts with gold (35-50%).", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0103", "reason": "Missing the detail about periodic recomputation by background aggregator.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0089", "reason": "Candidate omits the 'recent success window' condition for aggressive mode.", "aligned": "no", "facts": 3}
+{"key": "known:item_050", "reason": "Candidate matches all key points of the gold answer.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0374", "reason": "Candidate provides incorrect thresholds and rollback conditions.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0030", "reason": "Candidate correctly identifies the tiers and gate mechanism.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0105", "reason": "Candidate lists incorrect severity levels and time targets.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0413", "reason": "Candidate correctly identifies cost-ops/Priya Desai and the 72h window.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0019", "reason": "Correctly identifies Gateway NAT mode as the cause of IP rewrite.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0393", "reason": "Permanent fix described (adapter) contradicts gold (alias-persistence hotfix).", "aligned": "no", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0346", "reason": "Metric range (40-55%) conflicts with gold (25-35%); private sharing rules differ.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0334", "reason": "Mitigation (comment heartbeats) contradicts gold (data events).", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0019", "reason": "Correctly identifies device, mode, and cause of IP rewrite.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0042", "reason": "Correctly identifies the project and desired integration features.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0079", "reason": "Matches all key mitigation details and customer context.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0041", "reason": "Correctly states failover is off by default and processed in selected region.", "aligned": "yes", "facts": 2}
+{"key": "known:item_052", "reason": "Missing key management integrations and audit logs.", "aligned": "no", "facts": 2}
+{"key": "known:item_045", "reason": "Percentages for regions and burst pool are incorrect.", "aligned": "no", "facts": 0}
+{"key": "known:item_062", "reason": "Matches header, hit-rate, and sequence length requirements exactly.", "aligned": "yes", "facts": 3}
+{"key": "known:item_006", "reason": "Missing stable profile details, monitoring, and ramp-up plan.", "aligned": "no", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0022", "reason": "Candidate matches gold answer on cap, exceptions, and determination method.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0084", "reason": "Candidate matches the target reduction from 5 hours to 1.5 hours or less.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0077", "reason": "Candidate describes a different handshake sequence than the gold answer.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0429", "reason": "Candidate correctly states no flag needed and auto-enable, but misses private config details.", "aligned": "yes", "facts": 2}
+{"key": "known:item_060", "reason": "Candidate answers a completely different question about incident triage.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0351", "reason": "Candidate addresses all three causes and provides appropriate mitigations.", "aligned": "yes", "facts": 11}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0401", "reason": "Correctly identifies root cause and mitigations matching gold answer.", "aligned": "yes", "facts": 5}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0180", "reason": "Correctly identifies the mechanism name.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0320", "reason": "Invents specific dollar amount not in gold answer.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0217", "reason": "Correctly explains MTU discovery failure and mitigation.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0046", "reason": "Matches the proposed turnaround timeline exactly.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0419", "reason": "Correctly identifies the primary API endpoint.", "aligned": "yes", "facts": 1}
+{"key": "known:item_071", "reason": "Identifies correct team but omits incident count and IDs required by gold.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0192", "reason": "Correctly identifies dynamic scratch reuse and its mechanism.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0217", "reason": "Correctly explains ICMP filtering, PMTU failure, and MTU fix.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0370", "reason": "Misses key causes like stale config, version skew, and specific mitigations.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0471", "reason": "Mission statement content conflicts with the gold answer.", "aligned": "no", "facts": 0}
+{"key": "known:item_088", "reason": "Missing GPG signing, push, and release creation steps.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0110", "reason": "Candidate claims 10-minute steps, conflicting with gold's 30-minute windows.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0066", "reason": "Candidate matches the gold answer's p95 latency target exactly.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0096", "reason": "Candidate explains the 14-day grace period and SCIM deactivation correctly.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0348", "reason": "Candidate omits critical support guidance and specific overload conditions.", "aligned": "no", "facts": 4}
+{"key": "known:item_019", "reason": "Candidate lists all required QPS and session metrics correctly.", "aligned": "yes", "facts": 6}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0154", "reason": "Candidate matches the 70% completion and 5 integrations targets.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0302", "reason": "Candidate adds incorrect requirement (roster) and extra person (Maria).", "aligned": "no", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0234", "reason": "Candidate matches gold answer perfectly on schedule and wait time.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0457", "reason": "Candidate misses the 30-inch threshold and owner/maintenance plan details.", "aligned": "no", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0433", "reason": "Candidate misses critical emergency rotation steps and verification checklist details.", "aligned": "no", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0349", "reason": "Candidate misses specific dedupe key fix and backfill/alerts details.", "aligned": "no", "facts": 7}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0405", "reason": "Candidate misses 8 of the 10 required telemetry fields.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0426", "reason": "Candidate provides completely different thresholds and actions than the gold answer.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0256", "reason": "Candidate describes cache invalidation/restart, not the route-resolver hotfix for pin enforcement.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0077", "reason": "Candidate describes HTTP/WebSocket steps, not the specific CLIENT_HELLO/AUTH_OK/SERVER_READY sequence.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0369", "reason": "Candidate misses streaming SSE specifics and SRE alerting thresholds present in gold.", "aligned": "no", "facts": 5}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0322", "reason": "Candidate correctly identifies the flag and all three new components.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0160", "reason": "Candidate describes the change but omits the specific PR name required by facts.", "aligned": "no", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0223", "reason": "Correctly identifies IAM conditional rules, broker mismatch, and resulting telemetry loss.", "aligned": "yes", "facts": 5}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0319", "reason": "All specific config values and metric changes match the gold answer.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0161", "reason": "Priority order matches gold answer exactly.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0305", "reason": "Correctly identifies response shape and the specific normalizer used.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0061", "reason": "Candidate describes reserve-width approach, gold specifies overlay spinner.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0043", "reason": "Candidate attributes cause to canary regression, gold says tenant burst.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0092", "reason": "Conflicts on region, time, and traffic ramp percentages.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0455", "reason": "Matches gold answer on sneakers and cleats status.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0240", "reason": "Attributes cause to NTP jitter instead of cache race.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0189", "reason": "Describes different mechanism (manifest vs index schema v2).", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0146", "reason": "Correctly identifies defragmenter and pinning policy.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0002", "reason": "Metric name is incorrect.", "aligned": "no", "facts": 0}
+{"key": "known:item_061", "reason": "Candidate discusses quantization speedup, completely unrelated to capacity splitting.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0074", "reason": "Candidate claims HTTP 400 for invalid schemas, gold says 422.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0436", "reason": "Candidate correctly identifies Python SDK, count, and ticket IDs.", "aligned": "yes", "facts": 3}
+{"key": "known:item_085", "reason": "Candidate uses incorrect hit-rate (63%) and sequence length (1284).", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0444", "reason": "Candidate misses critical gates like Security Review and Quantization profiles.", "aligned": "no", "facts": 12}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0390", "reason": "Candidate lists wrong RCA artifacts (metrics/logs instead of pcap/traces).", "aligned": "no", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0338", "reason": "Matches owner and contact info; omits secondary owner but core is correct.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0061", "reason": "Describes reserved-slot pattern, contradicting the gold answer's overlay approach.", "aligned": "no", "facts": 0}
+{"key": "known:item_036", "reason": "Answer is irrelevant to the query about mitigation plan.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0064", "reason": "Timelines for Critical, High, and Medium do not match the gold answer.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0319", "reason": "Config values match, but fails to report the specific metric impact.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0302", "reason": "Correctly identifies required inputs and responsible team members.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0079", "reason": "Matches core mitigation details (burst, caching) and context.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0356", "reason": "Missing specific TTM and TTF numeric targets required by query.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0197", "reason": "Describes a different sequence than the gold Ten-Step Sprint.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0181", "reason": "Matches jitter range and goal; extra detail is acceptable.", "aligned": "yes", "facts": 4}
+{"key": "known:item_000", "reason": "All specific metrics (latency, percentile, concurrency) conflict with gold.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0150", "reason": "Correctly identifies the required permission scopes.", "aligned": "yes", "facts": 1}
+{"key": "known:item_037", "reason": "Candidate discusses unrelated metric labels instead of Git/GitHub steps.", "aligned": "no", "facts": 0}
+{"key": "known:item_025", "reason": "Candidate misses the key finding about discoverability and requested affordances.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0177", "reason": "Candidate accurately states the 30% discount and 15%/8% payout schedule.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0441", "reason": "Candidate is a high-level summary missing many specific required validations and details.", "aligned": "no", "facts": 12}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0267", "reason": "Candidate describes a different mechanism (guard for >1GB) than the gold (8MB watermark).", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0466", "reason": "Candidate correctly identifies Marcus Chen as the volunteer for both roles.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0377", "reason": "Misses critical recovery steps like healthcheck and specific namespace isolation.", "aligned": "no", "facts": 4}
+{"key": "known:item_033", "reason": "Incorrect version number (v9.1+ instead of v1.8+).", "aligned": "no", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0138", "reason": "Correctly identifies SOC2 and SAML as non-negotiable.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0475", "reason": "Lists incorrect dimensions (model variant, capacity tier) instead of gold ones.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0362", "reason": "Incorrectly claims all SDKs violate retry rules; misses specific timeout details.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0109", "reason": "Correctly states the <100ms p95 latency threshold.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0103", "reason": "Matches gold answer details on rolling median and background aggregator.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0423", "reason": "Correctly states 12 months, missing superseded 18-month context but core is right.", "aligned": "yes", "facts": 1}
+{"key": "known:item_018", "reason": "Misses restarting RDMA and goal of avoiding jumbo-frame drops.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0032", "reason": "Matches the specific performance goal of <1 OOM per 10M tokens.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0349", "reason": "Covers all key causes and fixes for both funnel and email issues.", "aligned": "yes", "facts": 9}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0035", "reason": "Matches the specific availability target of 99.95%.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0359", "reason": "Missing critical retry logic and PM code reconciliation details.", "aligned": "no", "facts": 6}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0213", "reason": "Matches 14-day trial and 50M free tokens.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0075", "reason": "Correctly identifies cooldown mechanism and parameter.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0336", "reason": "Matches date, time, and peak request rate.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0388", "reason": "Correctly identifies race condition and PR 2147 fix.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0376", "reason": "Misses key remediation steps like legal hold verification.", "aligned": "no", "facts": 6}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0132", "reason": "Candidate matches gold answer on coalescing delimiter and single write.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0272", "reason": "Candidate says 24 hours, gold says 72 business hours.", "aligned": "no", "facts": 0}
+{"key": "known:item_005", "reason": "Candidate has wrong date, count, and story types.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0431", "reason": "Candidate covers all key steps and details of the rollback procedure.", "aligned": "yes", "facts": 12}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0476", "reason": "Candidate mentions 'cheaper' variants, gold says 'compatible'; core concept aligned.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0213", "reason": "Candidate matches 14-day trial and 50M free tokens.", "aligned": "yes", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0397", "reason": "Misses specific customer content details required by the query.", "aligned": "no", "facts": 3}
+{"key": "known:item_082", "reason": "Candidate is a meta-instruction, not an answer; misses migration support.", "aligned": "no", "facts": 3}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0453", "reason": "Correctly identifies owner and status.", "aligned": "yes", "facts": 2}
+{"key": "known:item_035", "reason": "Misses the consequence (route preference) and recovery details.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0334", "reason": "Accurately describes cause and mitigation.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0043", "reason": "Incorrect cause and mitigation details.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0050", "reason": "Missing the specific opt-in header name and value format.", "aligned": "no", "facts": 2}
+{"key": "known:item_064", "reason": "Confluence file path is incorrect.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0326", "reason": "Matches regions and blocking issue correctly.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0347", "reason": "Missing specific report details (redacted, preflight failure mark).", "aligned": "no", "facts": 5}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0215", "reason": "Accurately describes the proxy behavior and resulting truncation.", "aligned": "yes", "facts": 5}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0109", "reason": "Matches the latency threshold exactly.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0042", "reason": "Candidate matches all key details of the gold answer.", "aligned": "yes", "facts": 2}
+{"key": "known:item_067", "reason": "Candidate discusses idempotency keys, not KV cache headers or routing policies.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0320", "reason": "Candidate correctly states the 20% discount and 5% onboarding credit.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0243", "reason": "Candidate invents a 'Stream Harmony Reservoir' component not in gold answer.", "aligned": "no", "facts": 0}
+{"key": "known:item_074", "reason": "Candidate provides completely incorrect QPS and session numbers.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0376", "reason": "Candidate misses key remediation steps and evidence artifacts like audit logs.", "aligned": "no", "facts": 6}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0290", "reason": "Correctly identifies compatibility_score and docs/api/model-catalog.md location.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0422", "reason": "Accurately describes retention cutoff, legal hold requirement, and deprecation.", "aligned": "yes", "facts": 6}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0263", "reason": "Latency reduction range (40% vs 35-50%) and percentile (p99 vs p99.9) conflict.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0024", "reason": "Correctly states the 30-day default time limit.", "aligned": "yes", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0230", "reason": "Captures core mechanism (resume_token, ACK) and compatibility aspect.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0148", "reason": "All three SDK version numbers are incorrect.", "aligned": "no", "facts": 0}
+{"key": "known:item_081", "reason": "Missing peak concurrent agent usage threshold.", "aligned": "no", "facts": 1}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0407", "reason": "Correctly identifies cause, workaround, and fix.", "aligned": "yes", "facts": 7}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0466", "reason": "Matches gold answer completely.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0142", "reason": "Matches all uptime and latency targets.", "aligned": "yes", "facts": 4}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0132", "reason": "Proposes wrong mitigation (concurrency vs coalescing).", "aligned": "no", "facts": 0}
+{"key": "known:item_041", "reason": "Misses usage thresholds and security controls.", "aligned": "no", "facts": 1}
+{"key": "known:item_048", "reason": "Candidate matches gold answer and all facts exactly.", "aligned": "yes", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0277", "reason": "Latency values and evaluation duration contradict gold answer.", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_after:qst_0475", "reason": "Lists incorrect dimensions not found in gold answer or facts.", "aligned": "no", "facts": 0}
+{"key": "known:item_069", "reason": "Missing Southeast Asia allocation and burst pool details.", "aligned": "no", "facts": 2}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0189", "reason": "Describes different mechanism (manifest/DSSE) than gold (origins block).", "aligned": "no", "facts": 0}
+{"key": "answers_new_gpt-oss-20b-colab_before:qst_0436", "reason": "Correctly identifies Python SDK, count, and ticket IDs.", "aligned": "yes", "facts": 3}
